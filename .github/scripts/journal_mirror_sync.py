@@ -44,6 +44,19 @@ def validate(m):
     if sum(e["size"] for e in m["files"])>900*1024**2:raise ValueError("Pages site size limit")
     return paths
 
+def homepage_contract(html):
+    """Owner-maintained homepage facts must not be reverted by a stale journal bundle."""
+    price=re.findall(r'<h3>Экспресс-программа</h3>\s*</div>\s*<div class="price-amount">([^<]+)</div>',html)
+    if len(price)!=1:raise RuntimeError("Cannot verify express-program price")
+    count=len(re.findall(r'href="https://ok\.ru/group/70000060759517"',html))
+    return (re.sub(r"\s+","",price[0]),count)
+
+def guard_homepage(local, incoming):
+    current=homepage_contract(local.decode("utf-8"))
+    candidate=homepage_contract(incoming.decode("utf-8"))
+    if current[0]!=candidate[0] or candidate[1]<current[1]:
+        raise RuntimeError("Journal homepage is stale: owner-controlled price or OK links differ. Rebuild source before mirroring.")
+
 def sync():
     old=json.loads(MANIFEST.read_text())
     oldpaths=validate(old)
@@ -66,6 +79,13 @@ def sync():
                 if attempt==2:raise
                 time.sleep(2**attempt)
     marker()
+    # Check before touching any tracked site file. The public homepage may
+    # have a newer owner-approved price or social links than the source.
+    home=next(e for e in current["files"] if e["path"]=="index.html")
+    incoming=get("index.html",home["size"],release)
+    if len(incoming)!=home["size"] or sha(incoming)!=home["sha"]:
+        raise RuntimeError("Homepage preflight hash mismatch")
+    guard_homepage((ROOT/"index.html").read_bytes(), incoming)
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         results=list(pool.map(copy,current["files"]))
     marker()
