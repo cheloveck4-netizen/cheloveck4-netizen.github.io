@@ -1,4 +1,6 @@
 name: Journal mirror and Pages delivery
+# VK RSS is generated from confirmed MAX delivery state on the origin, not journal eligibility.
+# Late MAX deliveries are picked up by the second daily origin build and the regular mirror.
 on:
   push:
     branches: [main]
