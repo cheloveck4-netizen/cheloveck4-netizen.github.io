@@ -56,6 +56,110 @@ def guard_homepage(local,incoming):
     if current[0]!=candidate[0] or not required<=candidate[1]:
         raise RuntimeError('Journal homepage is stale: price or OK links differ. Rebuild source before mirroring.')
 
+# VK RSS is a derived public-only export. It does not change Pinterest or the journal.
+def vk_feed():
+    import datetime as dt
+    import email.utils
+    import html
+    import xml.etree.ElementTree as ET
+    from html.parser import HTMLParser
+    from urllib.parse import urljoin, urlsplit
+    domain = "https://xn--c1ajamhiblrj0b.online"
+    cutoff = dt.datetime.fromisoformat("2026-11-28T20:00:00+05:00")
+    media = "http://search.yahoo.com/mrss/"
+    atom = "http://www.w3.org/2005/Atom"
+    content = "http://purl.org/rss/1.0/modules/content/"
+    for prefix, ns in (("media", media), ("atom", atom), ("content", content)):
+        ET.register_namespace(prefix, ns)
+    class Article(HTMLParser):
+        def __init__(self, source):
+            super().__init__(convert_charrefs=True)
+            self.date = self.image = self.canonical = None
+            self.depth = 0
+            self.body = []
+            self.feed(source)
+            self.close()
+        def handle_starttag(self, tag, attrs):
+            a = dict(attrs)
+            if tag == "link" and a.get("rel") == "canonical":
+                self.canonical = a.get("href")
+            if tag == "meta" and a.get("property") == "og:image":
+                self.image = a.get("content")
+            if tag == "time" and self.date is None and a.get("datetime"):
+                self.date = dt.datetime.fromisoformat(a["datetime"])
+            if tag == "div" and "essay" in a.get("class", "").split():
+                self.depth = 1
+                return
+            if not self.depth:
+                return
+            if tag == "div":
+                self.depth += 1
+            if tag in {"p","h2","h3","h4","ul","ol","li","strong","em","b","i","blockquote","br"}:
+                self.body.append("<"+tag+">")
+            elif tag == "a":
+                url = urljoin(domain+"/", a.get("href",""))
+                if urlsplit(url).scheme in {"https","http"}:
+                    self.body.append('<a href="'+html.escape(url,quote=True)+'">')
+                else:
+                    self.body.append("<a>")
+        def handle_endtag(self, tag):
+            if not self.depth:
+                return
+            if tag == "div":
+                self.depth -= 1
+            elif tag in {"p","h2","h3","h4","ul","ol","li","strong","em","b","i","blockquote","a"}:
+                self.body.append("</"+tag+">")
+        def handle_data(self, data):
+            if self.depth:
+                self.body.append(html.escape(data))
+    root = ET.Element("rss", version="2.0")
+    channel = ET.SubElement(root,"channel")
+    for tag,value in (("title","Наталья Чернова — Записки нутрициолога"),("link",domain+"/articles/index.html"),("description","Новые опубликованные материалы авторского журнала"),("language","ru")):
+        ET.SubElement(channel,tag).text=value
+    ET.SubElement(channel,"{"+atom+"}link",href=domain+"/vk.xml",rel="self",type="application/rss+xml")
+    selected = []
+    seen = set()
+    for record in json.loads((ROOT/"assets/journal-index.json").read_text(encoding="utf-8")):
+        path = record["path"]
+        if not re.fullmatch(r"/articles/[a-z0-9-]+\.html",path):
+            continue
+        article = Article((ROOT/path.lstrip("/")).read_text(encoding="utf-8"))
+        if article.date is None or article.date.tzinfo is None:
+            continue
+        if article.date < cutoff or article.date > dt.datetime.now(dt.timezone.utc):
+            continue
+        link = domain+path
+        if article.canonical != link or link in seen or not article.body:
+            raise RuntimeError("Invalid VK feed article: "+path)
+        image = urljoin(domain+"/",article.image or "")
+        img = urlsplit(image)
+        if img.scheme!="https" or img.netloc!=urlsplit(domain).netloc or not re.fullmatch(r"/images/[A-Za-z0-9_./-]+\.(?:jpg|jpeg|png)",img.path) or ".." in img.path.split("/"):
+            raise RuntimeError("Invalid VK image: "+path)
+        image_file = ROOT/img.path.lstrip("/")
+        if not image_file.is_file():
+            raise RuntimeError("Missing VK image: "+path)
+        body = "".join(article.body)
+        markup = '<p><img src="'+html.escape(image,quote=True)+'" alt="'+html.escape(record["title"],quote=True)+'"/></p>'+body
+        mime = "image/png" if img.path.endswith(".png") else "image/jpeg"
+        item=ET.Element("item")
+        for tag,value in (("title",record["title"]),("link",link),("description",markup),("pubDate",email.utils.format_datetime(article.date.astimezone(dt.timezone.utc),usegmt=True))):
+            ET.SubElement(item,tag).text=value
+        ET.SubElement(item,"guid",isPermaLink="true").text=link
+        ET.SubElement(item,"{"+content+"}encoded").text=markup
+        ET.SubElement(item,"enclosure",url=image,type=mime,length=str(image_file.stat().st_size))
+        ET.SubElement(item,"{"+media+"}content",url=image,type=mime,medium="image")
+        selected.append((article.date,link,item))
+        seen.add(link)
+    for _,_,item in sorted(selected,key=lambda x:(x[0],x[1]),reverse=True)[:30]:
+        channel.append(item)
+    ET.indent(root)
+    data = ET.tostring(root, encoding="utf-8", xml_declaration=True)+b"\n"
+    check=ET.fromstring(data)
+    if len(check.findall("channel/item")) != min(30,len(selected)):
+        raise RuntimeError("VK feed validation failed")
+    (ROOT/"vk.xml").write_bytes(data)
+    print("VK RSS: verified published articles",min(30,len(selected)))
+
 def sync():
     old=json.loads(MANIFEST.read_text())
     oldpaths=validate(old)
@@ -93,6 +197,7 @@ def sync():
     if (ROOT/"CNAME").read_text().strip()!="xn--c1ajamhiblrj0b.online":raise RuntimeError("Unexpected domain")
     for path in oldpaths-paths:
         (ROOT/path).unlink(missing_ok=True)
+    vk_feed()
     (ROOT/MARKER).write_text(release+"\n")
     (ROOT/".nojekyll").touch()
     MANIFEST.write_text(json.dumps(current,ensure_ascii=False,indent=1)+"\n")
