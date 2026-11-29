@@ -1,0 +1,729 @@
+{
+  "schema": 1,
+  "date": "2026-11-30",
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "source": "Google Drive: Pinterest — Рулетка рецептов, visual review documents 031–120; candidate IDs inferred from GitHub recipe filenames; no visual verification yet",
+  "rules": "Do not import into live RSS before each image and exact recipe title/content match is checked. Existing GUIDs 011–030 remain unchanged. No new image uploads needed. No automatic publishing from this file.",
+  "pins": [
+    {
+      "pin": "031",
+      "media": "/media/pinterest/031.jpg",
+      "review_label": "Тамагояки",
+      "candidate_recipe_id": "g-japanese-tamagoyaki-rolled-dashi-omelette",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "032",
+      "media": "/media/pinterest/032.jpg",
+      "review_label": "Багрир",
+      "candidate_recipe_id": "g-moroccan-baghrir-thousand-hole-spongy-semolina-pancakes",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "033",
+      "media": "/media/pinterest/033.jpg",
+      "review_label": "Китайская лепёшка",
+      "candidate_recipe_id": "g-chinese-scallion-pancakes-cong-you-bing-crispy-flaky",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "034",
+      "media": "/media/pinterest/034.jpg",
+      "review_label": "Запечённый омлет",
+      "candidate_recipe_id": null,
+      "candidate_page_exists": null,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "035",
+      "media": "/media/pinterest/035.jpg",
+      "review_label": "Йогурт с гранолой",
+      "candidate_recipe_id": "g-parfait-racoros-cu-iaurt-grecesc-miere-si-granola",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "036",
+      "media": "/media/pinterest/036.jpg",
+      "review_label": "Испанские гренки",
+      "candidate_recipe_id": "g-spanish-torrijas-de-leche-cinnamon-caramelized-toast",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "037",
+      "media": "/media/pinterest/037.jpg",
+      "review_label": "Омлет с помидором",
+      "candidate_recipe_id": "g-frittata-cu-rosii-si-busuioc",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "038",
+      "media": "/media/pinterest/038.jpg",
+      "review_label": "Творожные тосты",
+      "candidate_recipe_id": null,
+      "candidate_page_exists": null,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "039",
+      "media": "/media/pinterest/039.jpg",
+      "review_label": "Арепы",
+      "candidate_recipe_id": "u-arepas",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "040",
+      "media": "/media/pinterest/040.jpg",
+      "review_label": "Тосты с кокосовым кремом",
+      "candidate_recipe_id": "u-kaya-toast",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "041",
+      "media": "/media/pinterest/041.jpg",
+      "review_label": "Кукурузная запеканка",
+      "candidate_recipe_id": "g-alivenci-moldovenesti-malai-branza-smantana",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "042",
+      "media": "/media/pinterest/042.jpg",
+      "review_label": "Нут с лимоном и зирой",
+      "candidate_recipe_id": "g-arabic-balila-warm-cumin-chickpeas-lemon-garlic",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "043",
+      "media": "/media/pinterest/043.jpg",
+      "review_label": "Овсяные квадратики",
+      "candidate_recipe_id": "g-batoane-coapte-de-ovaz-cu-scortisoara-si-mere",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "044",
+      "media": "/media/pinterest/044.jpg",
+      "review_label": "Овсяные кексы",
+      "candidate_recipe_id": "g-briose-pufoase-cu-afine-si-fulgi-de-ovaz",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "045",
+      "media": "/media/pinterest/045.jpg",
+      "review_label": "Английские оладьи",
+      "candidate_recipe_id": "g-british-crumpets-traditional-yeasted-griddle-honeycomb",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "046",
+      "media": "/media/pinterest/046.jpg",
+      "review_label": "Английские булочки",
+      "candidate_recipe_id": "g-british-traditional-scones-clotted-cream-jam",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "047",
+      "media": "/media/pinterest/047.jpg",
+      "review_label": "Чиа-пудинг с клубникой",
+      "candidate_recipe_id": "g-budinca-cremoasa-de-chia-cu-capsuni",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "048",
+      "media": "/media/pinterest/048.jpg",
+      "review_label": "Кокосовый чиа-пудинг",
+      "candidate_recipe_id": "g-budinca-exotica-de-chia-cu-mango-si-lapte-de-cocos",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "049",
+      "media": "/media/pinterest/049.jpg",
+      "review_label": "Пышный блин",
+      "candidate_recipe_id": "g-clatita-la-cuptor-dutch-baby-cu-lamaie-si-fructe",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "050",
+      "media": "/media/pinterest/050.jpg",
+      "review_label": "Гречневые блины",
+      "candidate_recipe_id": "g-clatite-din-faina-de-hrisca-cu-mere-coapte",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "051",
+      "media": "/media/pinterest/051.jpg",
+      "review_label": "Яблочные кексы",
+      "candidate_recipe_id": "g-briose-sanatoase-cu-piure-de-mere-si-ovaz",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "052",
+      "media": "/media/pinterest/052.jpg",
+      "review_label": "Картофельная лепёшка",
+      "candidate_recipe_id": "g-british-bubble-and-squeak-crispy-potato-cabbage",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "053",
+      "media": "/media/pinterest/053.jpg",
+      "review_label": "Хлебный пудинг",
+      "candidate_recipe_id": "g-british-bread-and-butter-pudding-raisins-vanilla",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "054",
+      "media": "/media/pinterest/054.jpg",
+      "review_label": "Шоколадный чиа-пудинг",
+      "candidate_recipe_id": "g-budinca-fina-de-ciocolata-cu-seminte-de-chia",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "055",
+      "media": "/media/pinterest/055.jpg",
+      "review_label": "Панкейки на йогурте",
+      "candidate_recipe_id": "g-clatite-americane-pufoase-cu-iaurt",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "056",
+      "media": "/media/pinterest/056.jpg",
+      "review_label": "Оладьи из батата",
+      "candidate_recipe_id": "g-clatite-aurii-cu-piure-de-cartof-dulce-si-scortisoara",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "057",
+      "media": "/media/pinterest/057.jpg",
+      "review_label": "Лимонные панкейки",
+      "candidate_recipe_id": "g-clatite-fragede-cu-ricotta-si-lamaie",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "058",
+      "media": "/media/pinterest/058.jpg",
+      "review_label": "Блинчики с творогом",
+      "candidate_recipe_id": "g-clatite-gratinate-umplute-cu-branza-dulce-si-stafide",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "059",
+      "media": "/media/pinterest/059.jpg",
+      "review_label": "Овсяные оладьи",
+      "candidate_recipe_id": "g-clatite-pufoase-de-ovaz-cu-banane",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "060",
+      "media": "/media/pinterest/060.jpg",
+      "review_label": "Молдавские вареники",
+      "candidate_recipe_id": "g-coltunasi-cu-branza-dulce-si-smantana",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "061",
+      "media": "/media/pinterest/061.jpg",
+      "review_label": "Кукурузный хлеб",
+      "candidate_recipe_id": "g-cornbread-skillet-golden-honey-southern",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "062",
+      "media": "/media/pinterest/062.jpg",
+      "review_label": "Хорватская лепёшка",
+      "candidate_recipe_id": "g-croatian-soparnik-chard-filled-thin-flatbread",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "063",
+      "media": "/media/pinterest/063.jpg",
+      "review_label": "Персики и черника",
+      "candidate_recipe_id": "g-desert-copt-de-piersici-si-afine",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "064",
+      "media": "/media/pinterest/064.jpg",
+      "review_label": "Фокачча",
+      "candidate_recipe_id": "g-focaccia-genovese-paine-liguriana-ulei-masline-rozmarin",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "065",
+      "media": "/media/pinterest/065.jpg",
+      "review_label": "Манная каша",
+      "candidate_recipe_id": "g-gris-cu-lapte-si-sirop-de-fructe-de-padure",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "066",
+      "media": "/media/pinterest/066.jpg",
+      "review_label": "Пирог с мангольдом",
+      "candidate_recipe_id": "g-italian-torta-pasqualina-flaky-chard-ricotta-pie",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "067",
+      "media": "/media/pinterest/067.jpg",
+      "review_label": "Нут с лавашем",
+      "candidate_recipe_id": "g-levantine-fatteh-crispy-pita-chickpeas-yogurt",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "068",
+      "media": "/media/pinterest/068.jpg",
+      "review_label": "Полента с грибами",
+      "candidate_recipe_id": "g-mamaliga-cremoasa-cu-ciuperci-sotate",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "069",
+      "media": "/media/pinterest/069.jpg",
+      "review_label": "Ливанская лепёшка",
+      "candidate_recipe_id": "g-manakish-zaatar-lebanese-baked-flatbread-wild-thyme",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "070",
+      "media": "/media/pinterest/070.jpg",
+      "review_label": "Омлет с грибами",
+      "candidate_recipe_id": "g-omleta-pufoasa-cu-ciuperci-si-patrunjel",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "071",
+      "media": "/media/pinterest/071.jpg",
+      "review_label": "Рисовый пудинг",
+      "candidate_recipe_id": "g-orez-cu-lapte-la-cuptor-cu-scortisoara",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "072",
+      "media": "/media/pinterest/072.jpg",
+      "review_label": "Яичница-болтунья",
+      "candidate_recipe_id": "g-oua-jumari-pufoase-cu-rosii-cherry-si-cepsoara",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "073",
+      "media": "/media/pinterest/073.jpg",
+      "review_label": "Банановый хлеб",
+      "candidate_recipe_id": "g-paine-aromata-de-banane-cu-ovaz",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "074",
+      "media": "/media/pinterest/074.jpg",
+      "review_label": "Румынские творожные клёцки",
+      "candidate_recipe_id": "g-papanasi-fierti-din-branza-de-vaci-cu-pesmet",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "075",
+      "media": "/media/pinterest/075.jpg",
+      "review_label": "Творожный пирог",
+      "candidate_recipe_id": "g-pasca-dulce-cu-branza-de-vaci-si-stafide",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "076",
+      "media": "/media/pinterest/076.jpg",
+      "review_label": "Персидский пудинг",
+      "candidate_recipe_id": "g-persian-sholeh-zard-saffron-rosewater-rice-pudding",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "077",
+      "media": "/media/pinterest/077.jpg",
+      "review_label": "Турецкая лепёшка",
+      "candidate_recipe_id": "g-pide-spinach-feta-turkish-boat-flatbread",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "078",
+      "media": "/media/pinterest/078.jpg",
+      "review_label": "Слоёный пирог",
+      "candidate_recipe_id": "g-placinta-dobrogeana-cu-telemea-si-iaurt",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "079",
+      "media": "/media/pinterest/079.jpg",
+      "review_label": "Кукурузный пирог",
+      "candidate_recipe_id": "g-prajitura-aurie-de-malai-cu-afine-la-tigaie",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "080",
+      "media": "/media/pinterest/080.jpg",
+      "review_label": "Запеканка",
+      "candidate_recipe_id": null,
+      "candidate_page_exists": null,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "081",
+      "media": "/media/pinterest/081.jpg",
+      "review_label": "Лепёшка с капустой",
+      "candidate_recipe_id": "g-romanian-placinta-pe-lespede-cu-varza-calita-ardeleneasca",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "082",
+      "media": "/media/pinterest/082.jpg",
+      "review_label": "Булочки с клюквой",
+      "candidate_recipe_id": "g-scones-fragede-cu-merisoare-si-coaja-de-portocala",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "083",
+      "media": "/media/pinterest/083.jpg",
+      "review_label": "Яйца по-шотландски",
+      "candidate_recipe_id": "g-scotch-eggs-crispy-baked-sausage-panko",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "084",
+      "media": "/media/pinterest/084.jpg",
+      "review_label": "Сербский пирог",
+      "candidate_recipe_id": "g-serbian-gibanica-crispy-cheese-egg-pie",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "085",
+      "media": "/media/pinterest/085.jpg",
+      "review_label": "Каталонский тост",
+      "candidate_recipe_id": "g-spanish-pan-con-tomate-catalan-garlic",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "086",
+      "media": "/media/pinterest/086.jpg",
+      "review_label": "Тёплая овсянка",
+      "candidate_recipe_id": "g-terci-cald-de-ovaz-cu-mere-si-scortisoara",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "087",
+      "media": "/media/pinterest/087.jpg",
+      "review_label": "Ночная овсянка",
+      "candidate_recipe_id": "g-terci-rece-de-ovaz-cu-fructe-de-padure-si-seminte-de-chia",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "088",
+      "media": "/media/pinterest/088.jpg",
+      "review_label": "Слоёный пирог",
+      "candidate_recipe_id": "g-turkish-borek-crispy-cheese-spinach-phyllo",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "089",
+      "media": "/media/pinterest/089.jpg",
+      "review_label": "Цельнозерновые вафли",
+      "candidate_recipe_id": "g-vafe-aurii-din-faina-integrala-cu-fructe",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "090",
+      "media": "/media/pinterest/090.jpg",
+      "review_label": "Валлийские лепёшки",
+      "candidate_recipe_id": "g-welsh-cakes-griddled-currant-spiced-sweet-cakes",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "091",
+      "media": "/media/pinterest/091.jpg",
+      "review_label": "Ягодный смузи",
+      "candidate_recipe_id": "g-bol-cremos-de-smoothie-cu-fructe-de-padure",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "092",
+      "media": "/media/pinterest/092.jpg",
+      "review_label": "Хлебный пудинг",
+      "candidate_recipe_id": null,
+      "candidate_page_exists": null,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "093",
+      "media": "/media/pinterest/093.jpg",
+      "review_label": "Кекс с кабачком",
+      "candidate_recipe_id": "g-chec-moale-de-dovlecei-cu-picaturi-de-ciocolata",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "094",
+      "media": "/media/pinterest/094.jpg",
+      "review_label": "Слоёный десерт",
+      "candidate_recipe_id": "g-moroccan-ktefa-pastilla-au-lait-crispy-warka-almond-orange-blossom",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "095",
+      "media": "/media/pinterest/095.jpg",
+      "review_label": "Драники",
+      "candidate_recipe_id": "u-draniki",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "096",
+      "media": "/media/pinterest/096.jpg",
+      "review_label": "Сырные булочки",
+      "candidate_recipe_id": "u-pao-de-queijo",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "097",
+      "media": "/media/pinterest/097.jpg",
+      "review_label": "Голландские мини-оладьи",
+      "candidate_recipe_id": "u-poffertjes",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "098",
+      "media": "/media/pinterest/098.jpg",
+      "review_label": "Вареники с вишней",
+      "candidate_recipe_id": "u-varenyky-z-vyshnyamy",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "099",
+      "media": "/media/pinterest/099.jpg",
+      "review_label": "Тунец с кокосом",
+      "candidate_recipe_id": "u-mas-huni",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "100",
+      "media": "/media/pinterest/100.jpg",
+      "review_label": "Рисовые блинчики",
+      "candidate_recipe_id": "u-hoppers",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "101",
+      "media": "/media/pinterest/101.jpg",
+      "review_label": "Лепёшки с фасолью",
+      "candidate_recipe_id": "u-baleadas",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "102",
+      "media": "/media/pinterest/102.jpg",
+      "review_label": "Кукурузные блины",
+      "candidate_recipe_id": "u-cachapas",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "103",
+      "media": "/media/pinterest/103.jpg",
+      "review_label": "Парагвайские булочки",
+      "candidate_recipe_id": "u-chipa",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "104",
+      "media": "/media/pinterest/104.jpg",
+      "review_label": "Коста-риканские оладьи",
+      "candidate_recipe_id": "u-chorreadas",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "105",
+      "media": "/media/pinterest/105.jpg",
+      "review_label": "Рис с фасолью",
+      "candidate_recipe_id": "u-gallo-pinto",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "106",
+      "media": "/media/pinterest/106.jpg",
+      "review_label": "Кефирный десерт",
+      "candidate_recipe_id": null,
+      "candidate_page_exists": null,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "107",
+      "media": "/media/pinterest/107.jpg",
+      "review_label": "Творожные сырки",
+      "candidate_recipe_id": "u-kohuke",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "108",
+      "media": "/media/pinterest/108.jpg",
+      "review_label": "Рисовые блины",
+      "candidate_recipe_id": "u-masala-dosa",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "109",
+      "media": "/media/pinterest/109.jpg",
+      "review_label": "Лепёшка с омлетом",
+      "candidate_recipe_id": "u-rolex-uganda",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "110",
+      "media": "/media/pinterest/110.jpg",
+      "review_label": "Рисовые оладьи",
+      "candidate_recipe_id": "u-vitumbua",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "111",
+      "media": "/media/pinterest/111.jpg",
+      "review_label": "Сырная лепёшка из маниока",
+      "candidate_recipe_id": "u-mbeju",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "112",
+      "media": "/media/pinterest/112.jpg",
+      "review_label": "Афганские лепёшки",
+      "candidate_recipe_id": "u-bolani",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "113",
+      "media": "/media/pinterest/113.jpg",
+      "review_label": "Кукурузная каша",
+      "candidate_recipe_id": "u-kacamak",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "114",
+      "media": "/media/pinterest/114.jpg",
+      "review_label": "Датские бутерброды",
+      "candidate_recipe_id": "u-smorrebrod",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "115",
+      "media": "/media/pinterest/115.jpg",
+      "review_label": "Ирландский содовый хлеб",
+      "candidate_recipe_id": "u-soda-bread",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "116",
+      "media": "/media/pinterest/116.jpg",
+      "review_label": "Уругвайские лепёшки",
+      "candidate_recipe_id": "u-torta-frita",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "117",
+      "media": "/media/pinterest/117.jpg",
+      "review_label": "Ржаные пирожки",
+      "candidate_recipe_id": "u-sklandrausis",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "118",
+      "media": "/media/pinterest/118.jpg",
+      "review_label": "Слоёный блинный пирог",
+      "candidate_recipe_id": "u-flia",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "119",
+      "media": "/media/pinterest/119.jpg",
+      "review_label": "Суданские лепёшки",
+      "candidate_recipe_id": "u-gurasa",
+      "candidate_page_exists": true,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    },
+    {
+      "pin": "120",
+      "media": "/media/pinterest/120.jpg",
+      "review_label": "Ливанский нут",
+      "candidate_recipe_id": null,
+      "candidate_page_exists": null,
+      "status": "HOLD_FOR_IMAGE_AND_RECIPE_REVIEW"
+    }
+  ]
+}
