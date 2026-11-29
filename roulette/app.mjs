@@ -1,3 +1,7 @@
+import { favorites } from './favorites.mjs';
+import { setupCookbook } from './cookbook.mjs';
+import { setupRecipeActions } from './recipe-actions.mjs';
+import { allergenNames } from './recipe-document.mjs';
 import { goal, startMetrics } from './metrics.mjs?v=12.3';
 import { recipes } from './data.mjs?v=15';
 import { displayNutritionValue, formatNutritionValue, filterRecipes, ingredientLine, portions } from './catalog.mjs?v=13.2';
@@ -19,7 +23,6 @@ const filters = Object.fromEntries(
 );
 const remembered = new Map(), drawHistory = new Map();
 let drawKey = '', pendingDraw = null;
-const storageKey = 'natalya-roulette-favorites-v1';
 const params = new URLSearchParams(location.search);
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const diagnostic = params.get('perf') === '1';
@@ -28,11 +31,6 @@ let category = 'lunch', pool = [], list = [], position = 0, stepPx = 160, busy =
 let ring = [], gesture = null, frame = 0, dragFrame = 0, nativeRun = null, perfFrame = 0;
 let perf = null, generation = 0, filterTimer;
 let opened = null, servings = 0;
-let favorites = new Set();
-try {
-  const saved = JSON.parse(localStorage.getItem(storageKey));
-  if (Array.isArray(saved)) favorites = new Set(saved.filter(id => typeof id === 'string'));
-} catch { /* The wheel also works with storage disabled. */ }
 
 const current = () => list[wrap(Math.round(position), list.length)];
 function el(tag, cls, value) {
@@ -344,12 +342,6 @@ function renderIngredients() {
   $('recipe-ingredients').replaceChildren(...items);
 }
 
-const allergens = {
-  milk:'молоко', egg:'яйца', fish:'рыба', crustacean:'ракообразные', mollusc:'моллюски',
-  peanut:'арахис', nuts:'орехи', soy:'соя', sesame:'кунжут', mustard:'горчица',
-  celery:'сельдерей', gluten:'злаки с глютеном', lupin:'люпин',
-};
-
 function ingredientItem(item, flag) {
   const full = ingredientLine(item, opened.servings, servings);
   if (!flag?.codes.length && !flag?.checkLabel && !flag?.special) return el('li', '', full);
@@ -357,7 +349,7 @@ function ingredientItem(item, flag) {
   if (flag.codes.length) {
     const marker = el('sup', 'allergen-mark', '*');
     marker.setAttribute('aria-hidden', 'true');
-    line.append(marker, el('span', 'sr', ' (содержит: ' + flag.codes.map(code => allergens[code]).join(', ') + ')'));
+    line.append(marker, el('span', 'sr', ' (содержит: ' + flag.codes.map(code => allergenNames[code]).join(', ') + ')'));
   }
   line.append(full.slice(item.name.length));
   if (flag.checkLabel || flag.special) {
@@ -404,12 +396,8 @@ function nutritionPanel(row) {
   return panel;
 }
 
-function updateFavorite() {
-  const saved = favorites.has(opened.id);
-  const button = $('favorite');
-  button.setAttribute('aria-pressed', String(saved));
-  button.textContent = saved ? 'В избранном' : 'В избранное';
-}
+const refreshRecipeActions = setupRecipeActions($('recipe-actions'),
+  () => ({ row: opened, count: servings }), { wheel: true, track: goal });
 
 function creditLine(label, credit, url, license, licenseUrl, change = '') {
   const line = el('p', 'attribution', label + ': ');
@@ -421,11 +409,10 @@ function creditLine(label, credit, url, license, licenseUrl, change = '') {
   return line;
 }
 
-function openRecipe() {
-  if (busy || !current()) return;
-  opened = current();
+function openRecipe(row = current()) {
+  if (!row || dialog.open) return;
+  opened = row;
   goal('roulette_recipe_open');
-  const row = opened;
   servings = row.servings;
   $('recipeTitle').textContent = row.title;
   $('recipeBadge').textContent = row.status === 'demo' ? 'Тестовый рецепт' : '';
@@ -441,7 +428,6 @@ function openRecipe() {
   $('recipeMeta').textContent = row.timing ? 'До готовности ' + row.timing.total + ' мин' +
     (row.timing.wait ? ' · из них ожидание ' + row.timing.wait + ' мин' : '') :
     'Время по источнику · требует проверки';
-  $('shareStatus').textContent = '';
   const body = $('recipeBody');
   const photo = el('figure', 'recipe-photo');
   photo.append(picture(row));
@@ -491,43 +477,22 @@ function openRecipe() {
   journalLink.hidden = row.source.type !== 'journal';
   if (journalLink.hidden) journalLink.removeAttribute('href');
   else journalLink.href = row.source.path;
-  updateFavorite();
+  refreshRecipeActions();
   dialog.showModal();
   $('recipeScroll').scrollTop = 0;
 }
 
-$('favorite').onclick = () => {
-  goal('roulette_favorite');
-  if (favorites.has(opened.id)) favorites.delete(opened.id);
-  else favorites.add(opened.id);
-  try { localStorage.setItem(storageKey, JSON.stringify([...favorites])); }
-  catch { $('shareStatus').textContent = 'Избранное сохранено до закрытия страницы.'; }
-  updateFavorite();
-};
 $('close').onclick = () => dialog.close();
 dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
 dialog.addEventListener('close', () => { if (filters.favorites.checked) select(category, current()?.id); });
-$('share').onclick = async () => {
-  const url = new URL('/roulette/', location.origin);
-  url.searchParams.set('dish', opened.id);
-  try {
-    if (navigator.share) {
-      await navigator.share({ title: opened.title, url: url.href });
-      goal('roulette_share');
-      return;
-    }
-    if (navigator.clipboard) {
-      await navigator.clipboard.writeText(url.href);
-      goal('roulette_share');
-      $('shareStatus').textContent = 'Ссылка скопирована.';
-      return;
-    }
-  } catch (error) { if (error.name === 'AbortError') return; }
-  const link = el('a', '', url.href);
-  link.href = url.href;
-  $('shareStatus').replaceChildren(link);
-};
-open.onclick = openRecipe;
+setupCookbook(recipes, openRecipe);
+favorites.subscribe(() => {
+  if (filters.favorites.checked && !dialog.open && !$('cookbook').open) select(category, current()?.id);
+});
+$('cookbook').addEventListener('close', () => {
+  if (filters.favorites.checked) select(category, current()?.id);
+});
+open.onclick = () => { if (!busy) openRecipe(); };
 spin.onclick = roll;
 tabs.forEach(button => { button.onclick = () => select(button.dataset.cat); });
 for (const filter of Object.values(filters)) {
@@ -601,6 +566,7 @@ window.addEventListener('resize', () => {
 
 const requested = recipes.find(row => row.id === params.get('dish'));
 select(requested?.cat || 'dinner', requested?.id);
+if (requested) openRecipe(requested);
 
 $('roulette-services').addEventListener('click', () => goal('roulette_services'));
 startMetrics();
