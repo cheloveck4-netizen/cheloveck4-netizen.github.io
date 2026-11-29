@@ -150,6 +150,49 @@ def vk_feed():
         ET.SubElement(item,"{"+media+"}content",url=image,type=mime,medium="image")
         selected.append((article.date,link,item))
         seen.add(link)
+    # Explicitly approved and already published MAX/OK posts which are excluded from the journal.
+    extra_path = ROOT/".github/vk-extra-published.json"
+    if extra_path.exists():
+        for record in json.loads(extra_path.read_text(encoding="utf-8")):
+            date = dt.datetime.fromisoformat(record["date"].replace("Z","+00:00"))
+            if not cutoff <= date <= dt.datetime.now(dt.timezone.utc):
+                continue
+            if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}_(?:morning|evening)",record["id"]):
+                raise RuntimeError("Invalid VK-only slot")
+            if not re.fullmatch(r"https://ok\.ru/group/70000060759517/topic/[0-9]+",record["source"]):
+                raise RuntimeError("Invalid confirmed public source")
+            # Link to a standalone page, not to the editorial journal.
+            slug = record["id"].replace("_","-")
+            folder = ROOT/"vk-posts"
+            folder.mkdir(exist_ok=True)
+            image_path = folder/(slug+".jpg")
+            image = domain+"/vk-posts/"+slug+".jpg"
+            if not image_path.exists():
+                if urlsplit(record["image"]).netloc != "i.okcdn.ru":
+                    raise RuntimeError("Invalid public cover source")
+                req=urllib.request.Request(record["image"],headers={"User-Agent":"Mozilla/5.0"})
+                with urllib.request.urlopen(req,timeout=25) as response:
+                    data=response.read(5*1024*1024+1)
+                    if len(data)>5*1024*1024 or len(data)<1000 or data[:3]!=b"\xff\xd8\xff":
+                        raise RuntimeError("Invalid public cover JPEG")
+                image_path.write_bytes(data)
+            link = domain+"/vk-posts/"+slug+".html"
+            if link in seen:
+                raise RuntimeError("Duplicate VK-only post")
+            title = html.escape(record["title"],quote=True)
+            body = "".join("<p>"+re.sub(r"\*\*(.+?)\*\*",r"<strong>\1</strong>",html.escape(p)).replace("\n","<br/>")+"</p>" for p in record["text"].split("\n\n"))
+            markup = '<p><img src="'+image+'" alt="'+title+'"/></p>'+body
+            page = '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+title+'</title><link rel="canonical" href="'+link+'"><meta property="og:title" content="'+title+'"><meta property="og:image" content="'+image+'"></head><body style="max-width:720px;margin:2rem auto;padding:1rem;font:18px/1.6 sans-serif"><main><h1>'+title+'</h1>'+markup.replace('<img ','<img style="max-width:100%;height:auto" ')+'<p>Наталья Чернова | Врач-терапевт, нутрициолог</p><p><a href="'+html.escape(record["source"],quote=True)+'">Исходная публикация</a> · <a href="'+domain+'/">Авторский сайт</a></p></main></body></html>'
+            (folder/(slug+".html")).write_text(page,encoding="utf-8")
+            item=ET.Element("item")
+            for tag,value in (("title",record["title"]),("link",link),("description",markup),("pubDate",email.utils.format_datetime(date.astimezone(dt.timezone.utc),usegmt=True))):
+                ET.SubElement(item,tag).text=value
+            ET.SubElement(item,"guid",isPermaLink="true").text=link
+            ET.SubElement(item,"{"+content+"}encoded").text=markup
+            ET.SubElement(item,"enclosure",url=image,type="image/jpeg",length=str(image_path.stat().st_size))
+            ET.SubElement(item,"{"+media+"}content",url=image,type="image/jpeg",medium="image")
+            selected.append((date,link,item))
+            seen.add(link)
     for _,_,item in sorted(selected,key=lambda x:(x[0],x[1]),reverse=True)[:30]:
         channel.append(item)
     ET.indent(root)
