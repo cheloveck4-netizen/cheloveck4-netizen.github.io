@@ -165,23 +165,34 @@ def vk_feed():
             slug = record["id"].replace("_","-")
             folder = ROOT/"vk-posts"
             folder.mkdir(exist_ok=True)
-            image_path = folder/(slug+".jpg")
-            image = domain+"/vk-posts/"+slug+".jpg"
-            if not image_path.exists():
+            image_path = next((folder/(slug+ext) for ext in (".jpg",".png",".webp") if (folder/(slug+ext)).is_file()),None)
+            mime = None
+            if image_path is None:
                 if urlsplit(record["image"]).netloc != "i.okcdn.ru":
                     raise RuntimeError("Invalid public cover source")
-                req=urllib.request.Request(record["image"],headers={"User-Agent":"Mozilla/5.0"})
-                with urllib.request.urlopen(req,timeout=25) as response:
-                    data=response.read(5*1024*1024+1)
-                    if len(data)>5*1024*1024 or len(data)<1000 or data[:3]!=b"\xff\xd8\xff":
-                        raise RuntimeError("Invalid public cover JPEG")
-                image_path.write_bytes(data)
+                try:
+                    req=urllib.request.Request(record["image"],headers={"User-Agent":"Mozilla/5.0","Accept":"image/jpeg,image/png,image/webp,image/*"})
+                    with urllib.request.urlopen(req,timeout=15) as response:
+                        data=response.read(5*1024*1024+1)
+                    ext = ".jpg" if data[:3]==b"\xff\xd8\xff" else ".png" if data[:8]==b"\x89PNG\r\n\x1a\n" else ".webp" if data[:4]==b"RIFF" and data[8:12]==b"WEBP" else None
+                    if 1000<=len(data)<=5*1024*1024 and ext:
+                        image_path=folder/(slug+ext)
+                        image_path.write_bytes(data)
+                    else:
+                        print("VK public cover not downloadable in supported format; using source image URL")
+                except Exception:
+                    print("VK public cover temporarily unavailable; using source image URL")
+            if image_path is not None:
+                image=domain+"/vk-posts/"+image_path.name
+                mime={".jpg":"image/jpeg",".png":"image/png",".webp":"image/webp"}[image_path.suffix]
+            else:
+                image=record["image"]
             link = domain+"/vk-posts/"+slug+".html"
             if link in seen:
                 raise RuntimeError("Duplicate VK-only post")
             title = html.escape(record["title"],quote=True)
             body = "".join("<p>"+re.sub(r"\*\*(.+?)\*\*",r"<strong>\1</strong>",html.escape(p)).replace("\n","<br/>")+"</p>" for p in record["text"].split("\n\n"))
-            markup = '<p><img src="'+image+'" alt="'+title+'"/></p>'+body
+            markup = '<p><img src="'+html.escape(image,quote=True)+'" alt="'+title+'"/></p>'+body
             page = '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+title+'</title><link rel="canonical" href="'+link+'"><meta property="og:title" content="'+title+'"><meta property="og:image" content="'+image+'"></head><body style="max-width:720px;margin:2rem auto;padding:1rem;font:18px/1.6 sans-serif"><main><h1>'+title+'</h1>'+markup.replace('<img ','<img style="max-width:100%;height:auto" ')+'<p>Наталья Чернова | Врач-терапевт, нутрициолог</p><p><a href="'+html.escape(record["source"],quote=True)+'">Исходная публикация</a> · <a href="'+domain+'/">Авторский сайт</a></p></main></body></html>'
             (folder/(slug+".html")).write_text(page,encoding="utf-8")
             item=ET.Element("item")
@@ -189,8 +200,9 @@ def vk_feed():
                 ET.SubElement(item,tag).text=value
             ET.SubElement(item,"guid",isPermaLink="true").text=link
             ET.SubElement(item,"{"+content+"}encoded").text=markup
-            ET.SubElement(item,"enclosure",url=image,type="image/jpeg",length=str(image_path.stat().st_size))
-            ET.SubElement(item,"{"+media+"}content",url=image,type="image/jpeg",medium="image")
+            if image_path is not None:
+                ET.SubElement(item,"enclosure",url=image,type=mime,length=str(image_path.stat().st_size))
+            ET.SubElement(item,"{"+media+"}content",url=image,medium="image",**({"type":mime} if mime else {}))
             selected.append((date,link,item))
             seen.add(link)
     for _,_,item in sorted(selected,key=lambda x:(x[0],x[1]),reverse=True)[:30]:
