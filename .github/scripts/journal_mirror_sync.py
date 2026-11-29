@@ -252,7 +252,15 @@ def sync():
     if (ROOT/"CNAME").read_text().strip()!="xn--c1ajamhiblrj0b.online":raise RuntimeError("Unexpected domain")
     for path in oldpaths-paths:
         (ROOT/path).unlink(missing_ok=True)
-    vk_feed()
+    if "vk.xml" in paths:
+        import xml.etree.ElementTree as ET
+        rss=ET.parse(ROOT/"vk.xml")
+        ids=[i.findtext("guid") for i in rss.findall("channel/item")]
+        if not ids or len(ids)!=len(set(ids)):
+            raise RuntimeError("Invalid confirmed MAX VK feed")
+        print("VK RSS: using independent confirmed MAX export",len(ids))
+    else:
+        vk_feed()
     (ROOT/MARKER).write_text(release+"\n")
     (ROOT/".nojekyll").touch()
     MANIFEST.write_text(json.dumps(current,ensure_ascii=False,indent=1)+"\n")
