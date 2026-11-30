@@ -3,7 +3,7 @@ import { setupCookbook } from './cookbook.mjs';
 import { setupRecipeActions } from './recipe-actions.mjs';
 import { allergenNames } from './recipe-document.mjs';
 import { goal, startMetrics } from './metrics.mjs?v=12.3';
-import { recipes } from './data.mjs?v=18';
+import { recipes } from './data.mjs?v=15';
 import { displayNutritionValue, formatNutritionValue, filterRecipes, ingredientLine, portions } from './catalog.mjs?v=13.2';
 import {
   wrap, spinEase, dragTarget, settleEase, clamp, SPIN_MS,

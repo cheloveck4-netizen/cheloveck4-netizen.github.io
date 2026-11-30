@@ -1,5 +1,5 @@
 {
- "release": "832b86faf85c7990ecf931ed7b433bd4e2634bc4199698d56cb3b390e2b3f889",
+ "release": "e5e5571f0239feac3bfd3e8ef8dbd13f55b0f83902e15991468b66b5a7cd3a90",
  "files": [
   {
    "path": "CNAME",
@@ -8,18 +8,18 @@
   },
   {
    "path": "articles/archive/2026/index.html",
-   "sha": "1ed56b959d796b7aeddaf7390c08e36855e5c178",
-   "size": 19904
+   "sha": "f6d120700455d9f9650f6efa05115e1ccefe07b2",
+   "size": 20398
   },
   {
    "path": "articles/archive/2026/page-2.html",
-   "sha": "dd7cacd88f8ca44da9c21f95b65e921e87f31fd4",
-   "size": 17954
+   "sha": "2103da0f711b6f64b07e5d681df1c24a58972db4",
+   "size": 17838
   },
   {
    "path": "articles/archive/2026/page-3.html",
-   "sha": "ee09b0902bf3b06c49b465a5d5db6899f4276038",
-   "size": 14645
+   "sha": "2e9f4c19cdee8d72ae16d9dde7d0ffc08c3b2054",
+   "size": 15625
   },
   {
    "path": "articles/belkovyy-zavtrak-bez-proteina.html",
@@ -57,6 +57,11 @@
    "size": 4677
   },
   {
+   "path": "articles/category/weight/index.html",
+   "sha": "7f0fa697893531560e5e1ea460272d0c9e378744",
+   "size": 5125
+  },
+  {
    "path": "articles/chto-obsudit-pri-vysokom-holesterine.html",
    "sha": "98ef6188be805539d7b32bc515b516526dba34ef",
    "size": 14973
@@ -73,8 +78,8 @@
   },
   {
    "path": "articles/index.html",
-   "sha": "41a307be0b3e681a61104dbd63074eda31c73153",
-   "size": 28267
+   "sha": "a4043340beb1127e3f0431c9be2d42d9b9c51de5",
+   "size": 27399
   },
   {
    "path": "articles/kak-izmeryat-davlenie-doma.html",
@@ -88,13 +93,13 @@
   },
   {
    "path": "articles/max-2026-11-15-evening.html",
-   "sha": "39d089e4d050fd47d06e5d078f50d24ce76b3f46",
-   "size": 15251
+   "sha": "6826135ca16d95917068907f3760c79447b08a53",
+   "size": 15237
   },
   {
    "path": "articles/max-2026-11-19-evening.html",
-   "sha": "3e72d79f9301ee72ef0b431278cf6ca35df01a0a",
-   "size": 14865
+   "sha": "4cbff64a8087b5b3fa8493c0386bd06c19e4416c",
+   "size": 14851
   },
   {
    "path": "articles/max-2026-11-19-heating-makeup.html",
@@ -108,8 +113,8 @@
   },
   {
    "path": "articles/max-2026-11-26-evening.html",
-   "sha": "15f1f3fa7e23169fa15591e3d16e63774a0cad06",
-   "size": 19871
+   "sha": "1ea2b4c058bb56374dc17809b9457f3da599cc78",
+   "size": 19857
   },
   {
    "path": "articles/max-2026-11-26-morning.html",
@@ -118,33 +123,38 @@
   },
   {
    "path": "articles/max-2026-11-27-evening.html",
-   "sha": "23049ebe35eb163645a4626fbfad049980dd2e88",
-   "size": 20190
+   "sha": "9e6aa61564d27b07daf8f0754be7e8d745aecf7c",
+   "size": 20176
   },
   {
    "path": "articles/max-2026-11-27-morning.html",
-   "sha": "a989773bce6f1384e10a7730561c33d4759ee91a",
-   "size": 20076
+   "sha": "c826998e91a80649f52859638e86a94bb5d2bedd",
+   "size": 20062
   },
   {
    "path": "articles/max-2026-11-28-evening.html",
-   "sha": "d179ba686aaa694d2d240bb4da9e421c16f6b1b1",
-   "size": 17967
+   "sha": "39a0ed7b304f57cbdcefa1e9e1f7093cc76cff7a",
+   "size": 17953
   },
   {
    "path": "articles/max-2026-11-28-morning.html",
-   "sha": "77de7e3082a83628aa0f64cb37a8c9b7d7a7bc86",
-   "size": 14645
+   "sha": "38ac223973a644b0e323b5edb400326df24c6627",
+   "size": 14631
+  },
+  {
+   "path": "articles/max-2026-11-29-evening.html",
+   "sha": "9900c8fcf33b26d218da2355c10ea9ea749771c9",
+   "size": 18454
   },
   {
    "path": "articles/max-2026-11-29-morning.html",
-   "sha": "59a4cfbe4f80ef8366e7f8e03a19019175e7d875",
-   "size": 14879
+   "sha": "f175cfd6e54d897c8fd495660ae8275e573aadfb",
+   "size": 14865
   },
   {
    "path": "articles/obychnye-produkty-vmesto-superfudov.html",
-   "sha": "46eb437c82fac47a39450152a0d1d3214e2c9a96",
-   "size": 18501
+   "sha": "9fa45fac587c46e17ee8939b6de8da84a1400926",
+   "size": 18487
   },
   {
    "path": "articles/omega-3-epa-dha-etiketka.html",
@@ -153,13 +163,13 @@
   },
   {
    "path": "articles/page-2.html",
-   "sha": "6532ab84712ae59a52f8f73458730290d6d3a288",
-   "size": 18110
+   "sha": "78133df453a4fa0fb700ea904ae142368e2c8d51",
+   "size": 17994
   },
   {
    "path": "articles/page-3.html",
-   "sha": "66cb7e48ef91a8789e961e9dba8f440a7fb3da3d",
-   "size": 14801
+   "sha": "67136d51c64d87da388a6fa2231399d6d9eb38aa",
+   "size": 15781
   },
   {
    "path": "articles/perlotto-s-kuricey-i-shampinonami.html",
@@ -168,8 +178,8 @@
   },
   {
    "path": "articles/pochemu-posle-obeda-snova-golod.html",
-   "sha": "91f80ee9e11eb9584849acc1b0dd85c68242a513",
-   "size": 18721
+   "sha": "954a5e20bc37b855604a48654d7067549d2c1d62",
+   "size": 18716
   },
   {
    "path": "articles/pochemu-postoyanno-myornesh.html",
@@ -193,8 +203,8 @@
   },
   {
    "path": "articles/sladkoe-posle-edy.html",
-   "sha": "395658f240abaea1c6c1de725f4cff52e42382f6",
-   "size": 18357
+   "sha": "d31d43a6359228782db32e96f2237d9e20256de6",
+   "size": 18414
   },
   {
    "path": "articles/steatoz-pecheni-v-zaklyuchenii-uzi.html",
@@ -213,8 +223,8 @@
   },
   {
    "path": "articles/yogurt-fitnes.html",
-   "sha": "8bd6990045e218c9bd296edef2bad48da2ab05c2",
-   "size": 17758
+   "sha": "87f478db00c10a8a981f53c9e6a248946848d780",
+   "size": 17744
   },
   {
    "path": "articles/zapory-chto-obsudit-s-vrachom.html",
@@ -258,8 +268,8 @@
   },
   {
    "path": "assets/journal-index.json",
-   "sha": "c861e4e08ee9e569b42138119c135fc207818742",
-   "size": 26414
+   "sha": "4e11661acc7136b60a010bd09f698c57845465de",
+   "size": 27380
   },
   {
    "path": "assets/journal-search.js",
@@ -542,6 +552,11 @@
    "size": 639258
   },
   {
+   "path": "images/journal/max-2026-11-29-evening.jpg",
+   "sha": "0ca4e9e0deaf3191db728c8ca8bf5374dd20c307",
+   "size": 652078
+  },
+  {
    "path": "images/journal/max-2026-11-29-morning.jpg",
    "sha": "e083ff2c842098ffaa72231d0534729523121b70",
    "size": 759833
@@ -663,8 +678,8 @@
   },
   {
    "path": "index.html",
-   "sha": "1e823a9ff49d67f32078e18826dd7b67f1d40466",
-   "size": 84124
+   "sha": "b96125714c9e14baf6bfcb00327089a6d2eb016d",
+   "size": 84110
   },
   {
    "path": "max.html",
@@ -678,8 +693,8 @@
   },
   {
    "path": "pinterest.xml",
-   "sha": "4b826f7bb93575054b7c3647355baa087f9ac569",
-   "size": 41357
+   "sha": "4477c7126351f66cfc8fb5b0b2bd791e4b919990",
+   "size": 42710
   },
   {
    "path": "robots.txt",
@@ -688,8 +703,8 @@
   },
   {
    "path": "roulette/app.mjs",
-   "sha": "5f9471d54124c6827e1565fe95d9c20e5e569d79",
-   "size": 25598
+   "sha": "ea6ac01c11c6e79c3431793db3554fb5d2899413",
+   "size": 24330
   },
   {
    "path": "roulette/beans.webp",
@@ -712,6 +727,16 @@
    "size": 35354
   },
   {
+   "path": "roulette/cookbook.css",
+   "sha": "3f47acc3020f0d266223e40541fec42e3762e628",
+   "size": 4328
+  },
+  {
+   "path": "roulette/cookbook.mjs",
+   "sha": "548ae5a07d92683128a4cb986699f13425a30a48",
+   "size": 3082
+  },
+  {
    "path": "roulette/core.mjs",
    "sha": "bf9f0adcf07a81d23e071ebcaf0ada4709cee0f0",
    "size": 4495
@@ -720,6 +745,11 @@
    "path": "roulette/data.mjs",
    "sha": "bd763a245c897ce8e3faee6b431ddae140cfc060",
    "size": 1545428
+  },
+  {
+   "path": "roulette/favorites.mjs",
+   "sha": "81192a9f018704f7acd0d60ccaad16d30c7172b3",
+   "size": 1744
   },
   {
    "path": "roulette/g-alivenci-moldovenesti-malai-branza-smantana.webp",
@@ -1023,8 +1053,8 @@
   },
   {
    "path": "roulette/index.html",
-   "sha": "e1a9644f3d2c28ca704c44060e228750c20ee711",
-   "size": 8483
+   "sha": "810237656b32af67ee9de2648c466add49837c4a",
+   "size": 9449
   },
   {
    "path": "roulette/kitchen-mobile.webp",
@@ -1097,6 +1127,36 @@
    "size": 36524
   },
   {
+   "path": "roulette/pdf-vendor/NotoSans-Bold.ttf",
+   "sha": "4d923cbfff4d25827689282c7bd8189b4fce825a",
+   "size": 515752
+  },
+  {
+   "path": "roulette/pdf-vendor/NotoSans-LICENSE.txt",
+   "sha": "e9dbd010263dc0310e027d02e898786966995c5b",
+   "size": 5208
+  },
+  {
+   "path": "roulette/pdf-vendor/NotoSans-Regular.ttf",
+   "sha": "7e9c1696ae43d387278f5fae47a2590dd6f1b0f8",
+   "size": 512672
+  },
+  {
+   "path": "roulette/pdf-vendor/README.md",
+   "sha": "83a479952028d924a2b3d1c09e3cc796f9f84ebc",
+   "size": 358
+  },
+  {
+   "path": "roulette/pdf-vendor/pdfmake-LICENSE.txt",
+   "sha": "b793a83abbbc96182822ff34461b03abdf67b12f",
+   "size": 1113
+  },
+  {
+   "path": "roulette/pdf-vendor/pdfmake.min.js",
+   "sha": "6c66ecff6ee23aa1b4234f1b96cf685ce9b2cb9b",
+   "size": 880700
+  },
+  {
    "path": "roulette/perlotto.webp",
    "sha": "7872b365d8465d96abe8f96e2e0b8506b6f6d69d",
    "size": 28606
@@ -1107,1509 +1167,1529 @@
    "size": 4350
   },
   {
+   "path": "roulette/recipe-actions.mjs",
+   "sha": "19fedb6bc22c58eb16fa62a0c4576aa5a1c65dd3",
+   "size": 5377
+  },
+  {
+   "path": "roulette/recipe-document.mjs",
+   "sha": "03d8dfe784d06788164a06ae8434134222a286db",
+   "size": 4952
+  },
+  {
    "path": "roulette/recipe-page.css",
    "sha": "83cbbb5739d78536b61d79a824099fe730ab4366",
    "size": 847
   },
   {
+   "path": "roulette/recipe-page.mjs",
+   "sha": "f52943cd4d430b906949b7d65336cc4dd399b51c",
+   "size": 2581
+  },
+  {
+   "path": "roulette/recipe-pdf.mjs",
+   "sha": "131d2eaa1c5edc6cef4e894c6ad1aa395116dcbb",
+   "size": 4893
+  },
+  {
    "path": "roulette/recipes/beans.html",
-   "sha": "3e07fbc5f38f5a7145aa4f265baad026c19b5f2b",
-   "size": 4689
+   "sha": "7ed55569fe63efcc4c5af99f4a69e44a7c4942f4",
+   "size": 7076
   },
   {
    "path": "roulette/recipes/berry.html",
-   "sha": "cdeb0a8da2c0c27fa2cf28ac1f014eb63d6979d5",
-   "size": 4725
+   "sha": "421708f81354d8d389b4df64c0e3a1c969e44e15",
+   "size": 6954
   },
   {
    "path": "roulette/recipes/chicken.html",
-   "sha": "3aff51abb5742d36bb5d6430a9375edfeca5ba41",
-   "size": 4870
+   "sha": "0e292ef32b3e86330ed3df58788f30d6f4045e21",
+   "size": 7331
   },
   {
    "path": "roulette/recipes/g-alivenci-moldovenesti-malai-branza-smantana.html",
-   "sha": "94d7b8e1a702ae71ca6d88a553490f460ce8efc6",
-   "size": 8056
+   "sha": "10da926260fec8154e5d343c6b8474e9958387cb",
+   "size": 12308
   },
   {
    "path": "roulette/recipes/g-arabic-balila-warm-cumin-chickpeas-lemon-garlic.html",
-   "sha": "3b340e33da7fed17d19ed67ac474d2e553360e12",
-   "size": 6426
+   "sha": "b2fe3b1ba090ec15421bf7280bbb36399f7c6712",
+   "size": 10098
   },
   {
    "path": "roulette/recipes/g-batoane-coapte-de-ovaz-cu-scortisoara-si-mere.html",
-   "sha": "73700d6c7225ee2aff3e7d651f7d4855783fcce9",
-   "size": 6267
+   "sha": "6b1eeb2d4fae6de9a2c4e99756baf2ba1dfac6c2",
+   "size": 9565
   },
   {
    "path": "roulette/recipes/g-bol-cremos-de-smoothie-cu-fructe-de-padure.html",
-   "sha": "ff4ce036c483a9d9b5ca6c8c014aa91ad95e30df",
-   "size": 6906
+   "sha": "5d03762a047a042cb4d9377cc6da98233f997e3b",
+   "size": 10486
   },
   {
    "path": "roulette/recipes/g-briose-pufoase-cu-afine-si-fulgi-de-ovaz.html",
-   "sha": "3a56ddd94a3acdca5a4475c1d7e2338e927a9dbb",
-   "size": 7446
+   "sha": "33fc512e97c1cf5d325d2b53277a33df09f6a784",
+   "size": 11452
   },
   {
    "path": "roulette/recipes/g-briose-sanatoase-cu-piure-de-mere-si-ovaz.html",
-   "sha": "8bdc1762910103c3523f2ce0eedae85988b81771",
-   "size": 6685
+   "sha": "b0b657d7e2d4fb72cae57608e54ec2fece8a4712",
+   "size": 10176
   },
   {
    "path": "roulette/recipes/g-british-bread-and-butter-pudding-raisins-vanilla.html",
-   "sha": "63ace18622d40b345a7fd53e6e250ea594999e03",
-   "size": 7662
+   "sha": "fb8ded5be9fd458bbe0cf58b5183352892066ca5",
+   "size": 11745
   },
   {
    "path": "roulette/recipes/g-british-bubble-and-squeak-crispy-potato-cabbage.html",
-   "sha": "40af8a4f91cd7326cb2e4b5ac4e23560b42c59f6",
-   "size": 6197
+   "sha": "89d68cfc782a14bc5119924626415acd4154e638",
+   "size": 10490
   },
   {
    "path": "roulette/recipes/g-british-crumpets-traditional-yeasted-griddle-honeycomb.html",
-   "sha": "78396bae347ee5264f43a51004b8b8474e74d792",
-   "size": 7659
+   "sha": "c1f71428969d255f9c28e9b2ea5bb099b3409969",
+   "size": 11791
   },
   {
    "path": "roulette/recipes/g-british-traditional-scones-clotted-cream-jam.html",
-   "sha": "59c2228f713ab51eb681f7bf812352eb1d232a9a",
-   "size": 8729
+   "sha": "b54cf5b0ec6f8477e12ae13ccd0a0f0b38ba00fb",
+   "size": 13436
   },
   {
    "path": "roulette/recipes/g-budinca-aromatica-la-cuptor-din-paine-si-banane.html",
-   "sha": "9672ca3f6e881c4d255280c6b2bcd6fe70a0b1e1",
-   "size": 7088
+   "sha": "90ee11c3eb3833b2d0c00148089dcf974c60fbc7",
+   "size": 10813
   },
   {
    "path": "roulette/recipes/g-budinca-cremoasa-de-chia-cu-capsuni.html",
-   "sha": "3ea0adc967224bebb723ad6b8605aa0dddbbb225",
-   "size": 5651
+   "sha": "4836b50ebfc3e2055746a029baf80cfc17d246f3",
+   "size": 8492
   },
   {
    "path": "roulette/recipes/g-budinca-exotica-de-chia-cu-mango-si-lapte-de-cocos.html",
-   "sha": "1354bfd86593a217b18d1be177bf11c6f9b46701",
-   "size": 6609
+   "sha": "4c6f026521646288409440eaa1253848a2671c74",
+   "size": 10245
   },
   {
    "path": "roulette/recipes/g-budinca-fina-de-ciocolata-cu-seminte-de-chia.html",
-   "sha": "fdeb7ecceec541b45505d3e54780dcdc228d94c6",
-   "size": 5892
+   "sha": "14899dd37f8e9216a4ff2de13f7d004227f7ec35",
+   "size": 9035
   },
   {
    "path": "roulette/recipes/g-chec-moale-de-dovlecei-cu-picaturi-de-ciocolata.html",
-   "sha": "8618bdd211e7530974f7ea4ed4fe6e56dc767a63",
-   "size": 7257
+   "sha": "df6ba88bab6f5460b8cef4f00b7c47d1242d5fcd",
+   "size": 11117
   },
   {
    "path": "roulette/recipes/g-chinese-scallion-pancakes-cong-you-bing-crispy-flaky.html",
-   "sha": "c6f2b7414981ef184fcfcc31d707ac5d810ad70f",
-   "size": 6424
+   "sha": "5b78b37e48784bcc49d00c7b0ff2b88eaf467f9e",
+   "size": 10764
   },
   {
    "path": "roulette/recipes/g-clatita-la-cuptor-dutch-baby-cu-lamaie-si-fructe.html",
-   "sha": "ce138ba448a41b7468c3783a49f074406ea9441d",
-   "size": 7452
+   "sha": "20691818321e3255ccfef678b2351740ec9c9fbe",
+   "size": 11334
   },
   {
    "path": "roulette/recipes/g-clatite-americane-pufoase-cu-iaurt.html",
-   "sha": "07904f5664f2e021b284ccdf5fba3f888b8535c4",
-   "size": 7235
+   "sha": "38b9f19e5a844dec42991d135fe4fe3ce6f225d7",
+   "size": 11063
   },
   {
    "path": "roulette/recipes/g-clatite-aurii-cu-piure-de-cartof-dulce-si-scortisoara.html",
-   "sha": "c487309cdc06c7ff73e731ce7d874218bbe70085",
-   "size": 7340
+   "sha": "d4a2cb5caaa47d284448863072fc8c780f2a78fc",
+   "size": 11266
   },
   {
    "path": "roulette/recipes/g-clatite-din-faina-de-hrisca-cu-mere-coapte.html",
-   "sha": "b2c641815ce97b9758084e1d8acd2cf9a81ad35e",
-   "size": 7275
+   "sha": "d1bd01b6f173a1826ef84f4d17b04b356a5626d7",
+   "size": 11084
   },
   {
    "path": "roulette/recipes/g-clatite-fragede-cu-ricotta-si-lamaie.html",
-   "sha": "41611161a7c88575aa149907e6a5bd10db69d635",
-   "size": 6287
+   "sha": "890942d431792c962ca30d8f9aaf57123b6d8523",
+   "size": 10809
   },
   {
    "path": "roulette/recipes/g-clatite-gratinate-umplute-cu-branza-dulce-si-stafide.html",
-   "sha": "ed1dd7e25985e5edbf3d518c5ee51ebb35adfd1c",
-   "size": 7150
+   "sha": "371e035e05512fda6bfb7c1684f5a96da91ff193",
+   "size": 10990
   },
   {
    "path": "roulette/recipes/g-clatite-pufoase-de-ovaz-cu-banane.html",
-   "sha": "7e6682d9cd713828519839c0fa6bae014ea41c15",
-   "size": 6453
+   "sha": "6e1e0e8413842b593e68a8dbb1d4eca3b4c0ce89",
+   "size": 9773
   },
   {
    "path": "roulette/recipes/g-coltunasi-cu-branza-dulce-si-smantana.html",
-   "sha": "d845c293e29eeb12e71f001099601feb369600b6",
-   "size": 7520
+   "sha": "c50c5600956dd72773bafe41b83bad367e5c1243",
+   "size": 11479
   },
   {
    "path": "roulette/recipes/g-cornbread-skillet-golden-honey-southern.html",
-   "sha": "4cb8ab20c1ce38dc350ed9ef55c666f7c6a7f81e",
-   "size": 7399
+   "sha": "147512dae83ce81c969c3c7ed1bae361543da95c",
+   "size": 11171
   },
   {
    "path": "roulette/recipes/g-croatian-soparnik-chard-filled-thin-flatbread.html",
-   "sha": "8b42d5bee60f13e0419e556762d2e2a0118f3757",
-   "size": 8179
+   "sha": "220cbd960502c3e9b8f7de33ca7e33e76f2effdc",
+   "size": 12573
   },
   {
    "path": "roulette/recipes/g-desert-copt-de-piersici-si-afine.html",
-   "sha": "d7e884f4754ace04136e867013b90b7355ff55ad",
-   "size": 6110
+   "sha": "b39532861c9d199cd62ca14433b03a8e60bdce58",
+   "size": 9277
   },
   {
    "path": "roulette/recipes/g-focaccia-genovese-paine-liguriana-ulei-masline-rozmarin.html",
-   "sha": "cda2ccd97e5703c1441365d185f3f6cdccf45db8",
-   "size": 7545
+   "sha": "24b03c307e776554a9c53a8605a8071a467275a5",
+   "size": 11471
   },
   {
    "path": "roulette/recipes/g-frittata-cu-rosii-si-busuioc.html",
-   "sha": "a8a6bd4e516d5dc2d20efb2bb223db03e4437f45",
-   "size": 8269
+   "sha": "477067d94f7852fa5703077592250fcd79789fda",
+   "size": 12651
   },
   {
    "path": "roulette/recipes/g-gris-cu-lapte-si-sirop-de-fructe-de-padure.html",
-   "sha": "c25631107351b322d7bbac51ee3826abcbcfabe1",
-   "size": 6160
+   "sha": "b77b31a51d8ffbc8e2e5518c5af8e20dea55cfec",
+   "size": 9394
   },
   {
    "path": "roulette/recipes/g-italian-torta-pasqualina-flaky-chard-ricotta-pie.html",
-   "sha": "c5eb6a6479e8f2d812c951ef8e9834add02062ed",
-   "size": 7775
+   "sha": "40d35474e45720e53c43d9f68ed50a2217c17132",
+   "size": 11823
   },
   {
    "path": "roulette/recipes/g-japanese-tamagoyaki-rolled-dashi-omelette.html",
-   "sha": "79e2e53466f0b78636ee986f7276cbd1abb92f28",
-   "size": 6501
+   "sha": "dba41db502ee046e039f8b1ac191e6a394805ce9",
+   "size": 11414
   },
   {
    "path": "roulette/recipes/g-levantine-fatteh-crispy-pita-chickpeas-yogurt.html",
-   "sha": "3016363222cb35b7093d53290fa545d063956ce8",
-   "size": 8067
+   "sha": "5d36e618537b1b09118ae851f12fdeccd8c7ef3c",
+   "size": 12456
   },
   {
    "path": "roulette/recipes/g-mamaliga-cremoasa-cu-ciuperci-sotate.html",
-   "sha": "97fc61aff6453d4af8cf1392039714726317a168",
-   "size": 7434
+   "sha": "cf6840d5d7ca7622834616244ae267a84b937d34",
+   "size": 11501
   },
   {
    "path": "roulette/recipes/g-manakish-zaatar-lebanese-baked-flatbread-wild-thyme.html",
-   "sha": "8c372467217b3a8b4a75767c3b4a505e5ced1fd5",
-   "size": 8061
+   "sha": "cef3756a826df99fcb1e2279a6efd5aacd15f78b",
+   "size": 12331
   },
   {
    "path": "roulette/recipes/g-moroccan-baghrir-thousand-hole-spongy-semolina-pancakes.html",
-   "sha": "c56dc4c83a4713b1116e04f8ed6995ce15d6a983",
-   "size": 7861
+   "sha": "67a42c169d1698efdf5a4548f0c094d15c0012ac",
+   "size": 12072
   },
   {
    "path": "roulette/recipes/g-moroccan-ktefa-pastilla-au-lait-crispy-warka-almond-orange-blossom.html",
-   "sha": "c4665720b63868ed437674bd40b57cc20278a81b",
-   "size": 8103
+   "sha": "cde21a64d5dd7baf09fc82fcf700e19c6059f55b",
+   "size": 12332
   },
   {
    "path": "roulette/recipes/g-omleta-pufoasa-cu-ciuperci-si-patrunjel.html",
-   "sha": "6faf123ea4bb66d398bec01b9e60541ad5c9844b",
-   "size": 6449
+   "sha": "efefa86a0329a9454f79dbec2a2f487f7b7cffaa",
+   "size": 9726
   },
   {
    "path": "roulette/recipes/g-orez-cu-lapte-la-cuptor-cu-scortisoara.html",
-   "sha": "5c1fee6dfd39c12e4acd0d8ed557dde9cfe03a0a",
-   "size": 6965
+   "sha": "3ca78170183d3f3de984e03c6c74a2fbe9ccc810",
+   "size": 10722
   },
   {
    "path": "roulette/recipes/g-oua-jumari-pufoase-cu-rosii-cherry-si-cepsoara.html",
-   "sha": "6bb088d6d01441fde8e0adbb04f77f8c0216ee3f",
-   "size": 6029
+   "sha": "1b7bdf10416b00153d840ca85b30c285ddf6a51b",
+   "size": 9004
   },
   {
    "path": "roulette/recipes/g-paine-aromata-de-banane-cu-ovaz.html",
-   "sha": "8a085046e822e5a15feaadcb4f15de2f0574f75c",
-   "size": 6510
+   "sha": "41eac11fd86e1c2a8504d150b1b80431f81993f5",
+   "size": 9870
   },
   {
    "path": "roulette/recipes/g-papanasi-fierti-din-branza-de-vaci-cu-pesmet.html",
-   "sha": "72708acc09ccbe1374e1818abe3a08c3b714f4d2",
-   "size": 6684
+   "sha": "27634ef258d1d89ed1c6518632f1f77a140ea27b",
+   "size": 10412
   },
   {
    "path": "roulette/recipes/g-parfait-racoros-cu-iaurt-grecesc-miere-si-granola.html",
-   "sha": "1050d8e7980f9dcae95d51ad3a2f3f4be181c4f3",
-   "size": 6783
+   "sha": "46a748fbb3f60a8c03f699697f2ba2740a17e8bb",
+   "size": 10159
   },
   {
    "path": "roulette/recipes/g-pasca-dulce-cu-branza-de-vaci-si-stafide.html",
-   "sha": "aef9d6d0a7b247fc64955bf87c19faf76b2524a8",
-   "size": 7476
+   "sha": "b5b70a0b9f80eb214325355fd71ae5878a8f559f",
+   "size": 11629
   },
   {
    "path": "roulette/recipes/g-persian-sholeh-zard-saffron-rosewater-rice-pudding.html",
-   "sha": "68ad365e9616279c7c65e27cc2ab58aa5de992bd",
-   "size": 7531
+   "sha": "38df7910d0a47c9458b9a1c6426a7b4de970c23e",
+   "size": 11540
   },
   {
    "path": "roulette/recipes/g-pide-spinach-feta-turkish-boat-flatbread.html",
-   "sha": "479a2702122cd1ff29947946cee388897d654085",
-   "size": 7470
+   "sha": "eda1ed9abb80a8dd49b0ebd95d6e9ffed4df466c",
+   "size": 11468
   },
   {
    "path": "roulette/recipes/g-placinta-dobrogeana-cu-telemea-si-iaurt.html",
-   "sha": "8f955b5ea9a680362ac22abb7625f03b97ea0bbd",
-   "size": 6857
+   "sha": "570d93c9fe9dbbbf107116780f29aa6bbfeac220",
+   "size": 10422
   },
   {
    "path": "roulette/recipes/g-prajitura-aurie-de-malai-cu-afine-la-tigaie.html",
-   "sha": "aa8341ed1a5fdc919a3bad142b819695ca2d341c",
-   "size": 6894
+   "sha": "8aa12c8e596fd7f9aa522e6212e0df84dc463787",
+   "size": 10505
   },
   {
    "path": "roulette/recipes/g-quiche-fara-aluat-cu-spanac-si-branza-feta.html",
-   "sha": "270d13dec32ac085984c2f19787362496514aaec",
-   "size": 6772
+   "sha": "53916d3dc5513786a27002a16b65eb8f988e0def",
+   "size": 10299
   },
   {
    "path": "roulette/recipes/g-romanian-placinta-pe-lespede-cu-varza-calita-ardeleneasca.html",
-   "sha": "4b2b14575031e5b20611398a6c4b552e14f7ba8b",
-   "size": 6849
+   "sha": "7699051f6f1c7752ffc46c8dcc1aa4e899947f26",
+   "size": 10556
   },
   {
    "path": "roulette/recipes/g-scones-fragede-cu-merisoare-si-coaja-de-portocala.html",
-   "sha": "fff9b337494481fedd5180c7cd65a4e62c3c343c",
-   "size": 7529
+   "sha": "c6a9c7c2ed1260a95039e27db525f8186528dc6e",
+   "size": 11412
   },
   {
    "path": "roulette/recipes/g-scotch-eggs-crispy-baked-sausage-panko.html",
-   "sha": "bf06ba6ddecc4e558b1ec75e21e72c2e48d2df9b",
-   "size": 6226
+   "sha": "5e48865c57c490b946ec54fd3a94948f2005d345",
+   "size": 11322
   },
   {
    "path": "roulette/recipes/g-serbian-gibanica-crispy-cheese-egg-pie.html",
-   "sha": "289d07df54eb0aa310ff726368fe9ab0825b92cf",
-   "size": 6572
+   "sha": "bd566dee74218b1bfc61b6359854722b644e793c",
+   "size": 10094
   },
   {
    "path": "roulette/recipes/g-spanish-pan-con-tomate-catalan-garlic.html",
-   "sha": "1aab72beb0a188bfaca9a96a08d3e662a25bfefc",
-   "size": 6426
+   "sha": "13e6f32a965fac32e65fed9150ac3f9f40cbe183",
+   "size": 9682
   },
   {
    "path": "roulette/recipes/g-spanish-torrijas-de-leche-cinnamon-caramelized-toast.html",
-   "sha": "55235d2cec577e668670ced8f9745dab0eb42e68",
-   "size": 6490
+   "sha": "e830dd3dca514e7ba72e865adb90eb7cf4d6db05",
+   "size": 12167
   },
   {
    "path": "roulette/recipes/g-terci-cald-de-ovaz-cu-mere-si-scortisoara.html",
-   "sha": "08764c85e2e38c9e762b631b23c74d609a499abc",
-   "size": 5894
+   "sha": "8ee1f7a6f4b53b4d37cca5cdf3606313204ce5e6",
+   "size": 8749
   },
   {
    "path": "roulette/recipes/g-terci-rece-de-ovaz-cu-fructe-de-padure-si-seminte-de-chia.html",
-   "sha": "801ab1ef996c2e31828bd4dd5db9cfc801bc8134",
-   "size": 6025
+   "sha": "3455c881401b808a3f8b583aa02191787c28e6ed",
+   "size": 9173
   },
   {
    "path": "roulette/recipes/g-turkish-borek-crispy-cheese-spinach-phyllo.html",
-   "sha": "bf691c20417f49ed936ecf50bea16337eaeaddd8",
-   "size": 7211
+   "sha": "c6255b64c215b561b64e12b4cd3bb4b6ae8c73e1",
+   "size": 10991
   },
   {
    "path": "roulette/recipes/g-vafe-aurii-din-faina-integrala-cu-fructe.html",
-   "sha": "064e41904545ec95da471266c4a7cb1632634ebc",
-   "size": 6118
+   "sha": "cfc35fd539122df598e21fc4a652a8fd0f851145",
+   "size": 9382
   },
   {
    "path": "roulette/recipes/g-welsh-cakes-griddled-currant-spiced-sweet-cakes.html",
-   "sha": "d857102b8830b5ab15a7d0ff0076765da18645f1",
-   "size": 9142
+   "sha": "f2ba432a60bc3ae3fb04aa32acda5229942a6eaa",
+   "size": 14158
   },
   {
    "path": "roulette/recipes/lentil.html",
-   "sha": "81194b86661fdf69cfb22b0992c15f8ceb15c460",
-   "size": 4551
+   "sha": "19f389812e0a244010b0d7c1440ec41fc6a39abe",
+   "size": 6903
   },
   {
    "path": "roulette/recipes/omelet.html",
-   "sha": "575153440d46e70515a734d483bce1457b0d9682",
-   "size": 4672
+   "sha": "e4e857d12b06f230b9286e5dbf475ef841c4d70d",
+   "size": 6878
   },
   {
    "path": "roulette/recipes/perlotto.html",
-   "sha": "ae7401bd25bb81e29f924f8160a165e983a18d60",
-   "size": 6030
+   "sha": "94e78943d40b4ed0cf782b10d4dd416f7212d691",
+   "size": 9363
   },
   {
    "path": "roulette/recipes/salmon.html",
-   "sha": "da2512e8caf1bed95920bb509be5821dbc8685cc",
-   "size": 6909
+   "sha": "c1009b4d0ca5990980d1fe631066545044a29dbe",
+   "size": 10569
   },
   {
    "path": "roulette/recipes/soup.html",
-   "sha": "98515132f681c88dc5997cd48b9d7fc639b83ac7",
-   "size": 4792
-  },
-  {
-   "path": "roulette/recipes/toast.html",
-   "sha": "5f9511e2f1470a548cae51b4cbb6df3d0823384d",
-   "size": 4300
-  },
-  {
-   "path": "roulette/recipes/u-aji-de-gallina.html",
-   "sha": "7892d25e84a31d757d0de2d0f8e60d320436ead8",
-   "size": 9300
-  },
-  {
-   "path": "roulette/recipes/u-ajiaco-bogotano.html",
-   "sha": "b21103ca5f898d09a06e65f86bbc9be7e8b1540c",
-   "size": 7915
-  },
-  {
-   "path": "roulette/recipes/u-arepas.html",
-   "sha": "f118fe889d19cb85353813ec03a8435658dd096a",
-   "size": 7595
-  },
-  {
-   "path": "roulette/recipes/u-attieke-poisson.html",
-   "sha": "fc3a85bc726548ce9851bc137f6cdcb28bb96ba3",
-   "size": 7501
-  },
-  {
-   "path": "roulette/recipes/u-avgolemono.html",
-   "sha": "a09fd8d8778c04481511c18ac878844306c97362",
-   "size": 7610
-  },
-  {
-   "path": "roulette/recipes/u-bacalhau-a-bras.html",
-   "sha": "5e2ec9c31e54014c2d1bd75fefa7ef76890e8964",
-   "size": 7893
-  },
-  {
-   "path": "roulette/recipes/u-baleadas.html",
-   "sha": "26945f2b1f089f4b7929bb24941aee389ca87ed4",
-   "size": 8006
-  },
-  {
-   "path": "roulette/recipes/u-banh-mi.html",
-   "sha": "9dd8b5d07833cdcb7b696e603cb699ea88e2a0f6",
-   "size": 8137
-  },
-  {
-   "path": "roulette/recipes/u-banitsa.html",
-   "sha": "277ef76c29bb4534d94d2ec871e1a32fcfc2c4c0",
-   "size": 7939
-  },
-  {
-   "path": "roulette/recipes/u-beef-noodle-soup-taiwan.html",
-   "sha": "317019ec1c2dc25998ef0bc22b67ca89d52f1e8f",
-   "size": 8550
-  },
-  {
-   "path": "roulette/recipes/u-beef-stroganoff.html",
-   "sha": "0c9ffd838e25641492cc46d5b09ccb14ce45e133",
-   "size": 7057
-  },
-  {
-   "path": "roulette/recipes/u-begova-corba.html",
-   "sha": "fda0bf03831cb09478eb31e0d204dd5273f777cf",
-   "size": 7795
-  },
-  {
-   "path": "roulette/recipes/u-belgian-waffles.html",
-   "sha": "31a2b9ccea6e9db6e6ada9f2d86c845a5330f19d",
-   "size": 7525
-  },
-  {
-   "path": "roulette/recipes/u-bhuna-khichuri.html",
-   "sha": "2fc0dbe23091e5bae71b3d75f6f2b8ac038c935a",
-   "size": 7262
-  },
-  {
-   "path": "roulette/recipes/u-bibimbap.html",
-   "sha": "9aab47f28108db56a3e438d3b8336f75b444a6e9",
-   "size": 8650
-  },
-  {
-   "path": "roulette/recipes/u-bobotie.html",
-   "sha": "cd3c5dced531ee3756143a1cb50212cb7d466d4a",
-   "size": 7663
-  },
-  {
-   "path": "roulette/recipes/u-bolani.html",
-   "sha": "94d3a531448ef02129ca2200779f78db8b635817",
-   "size": 7470
-  },
-  {
-   "path": "roulette/recipes/u-borscht.html",
-   "sha": "8b42c1a80e784a8a4b67c02a111174d7299f3b12",
-   "size": 7999
-  },
-  {
-   "path": "roulette/recipes/u-borshch-ukrainskyi.html",
-   "sha": "ad94a06d547badf211b2aa07b70494f4746c9499",
-   "size": 13290
-  },
-  {
-   "path": "roulette/recipes/u-bouillabaisse.html",
-   "sha": "5cc1f4e098a0d311f154fb9770e182ddbde18748",
-   "size": 7949
-  },
-  {
-   "path": "roulette/recipes/u-brik.html",
-   "sha": "442939ed151e3677f3218d2250837c3b2c6e5885",
-   "size": 7428
-  },
-  {
-   "path": "roulette/recipes/u-bryndzove-halusky.html",
-   "sha": "520a0a0d7ad48e80a0f875609a7437ec044a81d8",
-   "size": 7157
-  },
-  {
-   "path": "roulette/recipes/u-buffalo-wings.html",
-   "sha": "2f9c896f326e5cd029e2f02b9c78dc6c1cee6dda",
-   "size": 8428
-  },
-  {
-   "path": "roulette/recipes/u-bun-cha.html",
-   "sha": "50dacaaebf6c7ff3f3e6080b189bee1996a09ea7",
-   "size": 8122
-  },
-  {
-   "path": "roulette/recipes/u-bunny-chow.html",
-   "sha": "d9fd9f4b7c71d23b2f2f5f1b4bd48578c0b82e91",
-   "size": 7810
-  },
-  {
-   "path": "roulette/recipes/u-buuz.html",
-   "sha": "1e43bd7f3f153cf364e87ce0af72d11a0fb99b0d",
-   "size": 7207
-  },
-  {
-   "path": "roulette/recipes/u-cachapas.html",
-   "sha": "57a3e5c8f256d431a7d195059651f4a59c0b0a4c",
-   "size": 7265
-  },
-  {
-   "path": "roulette/recipes/u-callaloo.html",
-   "sha": "6a3e2bf8649c79a8ff3ef1e38f4d41488ff8b9a3",
-   "size": 7707
-  },
-  {
-   "path": "roulette/recipes/u-carimanola.html",
-   "sha": "05379bc0434f573ad9f9cbb2dcd40621d3926077",
-   "size": 8171
-  },
-  {
-   "path": "roulette/recipes/u-casado.html",
-   "sha": "79b4337dd07873256022f62519fad9cd1e2fb975",
-   "size": 7975
-  },
-  {
-   "path": "roulette/recipes/u-causa-limena.html",
-   "sha": "78748f488afdca7165bdae689aea6b3b53ebe2b2",
-   "size": 8223
-  },
-  {
-   "path": "roulette/recipes/u-cepelinai.html",
-   "sha": "335664068c9bdcfb401720be04e99fb065948517",
-   "size": 8055
-  },
-  {
-   "path": "roulette/recipes/u-cevapi.html",
-   "sha": "ce8200b964768266838c9335071d98c3fa26e999",
-   "size": 7511
-  },
-  {
-   "path": "roulette/recipes/u-chakhokhbili.html",
-   "sha": "69e46e0ca2b40f6a2d111745838c16f5ed5a6156",
-   "size": 7790
-  },
-  {
-   "path": "roulette/recipes/u-chakka.html",
-   "sha": "2c955a1afbc99af6c1d889409559e332841f7a9b",
-   "size": 6651
-  },
-  {
-   "path": "roulette/recipes/u-chapli-kebab.html",
-   "sha": "cf98c7d667f8296c782e9ce283209a892bd43dea",
-   "size": 7810
-  },
-  {
-   "path": "roulette/recipes/u-char-kway-teow.html",
-   "sha": "cc8269fec43106aba5f9f2b29ad661b75946ec3e",
-   "size": 9025
-  },
-  {
-   "path": "roulette/recipes/u-chiles-en-nogada.html",
-   "sha": "a789532c0d9ea610b599d82bbd068b1be5572cda",
-   "size": 7815
-  },
-  {
-   "path": "roulette/recipes/u-chilli-crab.html",
-   "sha": "0500df6f8c693a5ec98b0113809f21714fea6a3a",
-   "size": 7684
-  },
-  {
-   "path": "roulette/recipes/u-chipa.html",
-   "sha": "a3af22e960524756383460584299089d8f1797e7",
-   "size": 7121
-  },
-  {
-   "path": "roulette/recipes/u-chivito.html",
-   "sha": "d724ab891133e31f4f3d2b28357b91f036800cdf",
-   "size": 7237
-  },
-  {
-   "path": "roulette/recipes/u-chorba-frik.html",
-   "sha": "a1800da087a18b9c7c807c2f5ae096d33494dfed",
-   "size": 8284
-  },
-  {
-   "path": "roulette/recipes/u-chorreadas.html",
-   "sha": "b22870100e99e241ec521b9a2f4fc5f828e13735",
-   "size": 7306
-  },
-  {
-   "path": "roulette/recipes/u-clam-chowder.html",
-   "sha": "88167030b42a395b87d4b50821a8cb4de184369a",
-   "size": 8756
-  },
-  {
-   "path": "roulette/recipes/u-coq-au-vin.html",
-   "sha": "e365e56ff9d0bc24db4040fced8bbf566e2fac6d",
-   "size": 8243
-  },
-  {
-   "path": "roulette/recipes/u-couscous-algerien.html",
-   "sha": "4996a78dd9a0a03eeddd41e02b5060ad865254b9",
-   "size": 8033
-  },
-  {
-   "path": "roulette/recipes/u-crni-rizot.html",
-   "sha": "dc6d34f03db5d4b77edb31068165d7fec14add0e",
-   "size": 7921
-  },
-  {
-   "path": "roulette/recipes/u-croquetas-de-jamon.html",
-   "sha": "eaa2bd0413c13ed1184e85507fb3982094f3406d",
-   "size": 8415
-  },
-  {
-   "path": "roulette/recipes/u-dal-bhat.html",
-   "sha": "e5a42219a1c234c45e9642b6c4444642e2dc00a8",
-   "size": 7863
-  },
-  {
-   "path": "roulette/recipes/u-dal-tadka.html",
-   "sha": "b951c825a5429b98ae5052e2c29297c3421c4721",
-   "size": 8226
-  },
-  {
-   "path": "roulette/recipes/u-doro-wat.html",
-   "sha": "2748bd0a83297dc4967da45676598ff404589c33",
-   "size": 7741
-  },
-  {
-   "path": "roulette/recipes/u-draniki.html",
-   "sha": "fa9236f1c23a43b2b6470da113db0cdabf23872a",
-   "size": 6102
-  },
-  {
-   "path": "roulette/recipes/u-ema-datshi.html",
-   "sha": "78a8c4ede35bbfc8a1ba101222c62e6ca5ae94d9",
-   "size": 7030
-  },
-  {
-   "path": "roulette/recipes/u-empanadas-argentinas.html",
-   "sha": "37ea95cc8dc9366cd116ea88c82b3254dd942ec9",
-   "size": 8716
-  },
-  {
-   "path": "roulette/recipes/u-encebollado.html",
-   "sha": "226a07c22aa325aed16e9598bc379042a2393f28",
-   "size": 8095
-  },
-  {
-   "path": "roulette/recipes/u-farikal.html",
-   "sha": "96fd3af70930718a9a21058ccaf5ac8c9a93c786",
-   "size": 7094
-  },
-  {
-   "path": "roulette/recipes/u-fattet-hummus.html",
-   "sha": "1287023fdee1a02c3a3e5e23bea4c3bbc57b5d27",
-   "size": 7329
-  },
-  {
-   "path": "roulette/recipes/u-fattoush.html",
-   "sha": "3f40c960a20a1487c65e2b3dd7d5bab874372bb6",
+   "sha": "d127e6ffa7d6c7685988249814299fcee6d98831",
    "size": 7191
   },
   {
+   "path": "roulette/recipes/toast.html",
+   "sha": "438d475f8ccb6b9544f1be000353c2181d48964a",
+   "size": 6471
+  },
+  {
+   "path": "roulette/recipes/u-aji-de-gallina.html",
+   "sha": "97784196ea229470ffa7640bdca2d8ee9ca9e03b",
+   "size": 15093
+  },
+  {
+   "path": "roulette/recipes/u-ajiaco-bogotano.html",
+   "sha": "9c7fd674863081863cf2ed488af529cbaa2cd794",
+   "size": 14995
+  },
+  {
+   "path": "roulette/recipes/u-arepas.html",
+   "sha": "5bcf1a3e571ac804d90911fcefdf325a9d1ef0e2",
+   "size": 11638
+  },
+  {
+   "path": "roulette/recipes/u-attieke-poisson.html",
+   "sha": "3f62e95f36d611f4c574b3b01db4fef9a1fb1a6b",
+   "size": 14835
+  },
+  {
+   "path": "roulette/recipes/u-avgolemono.html",
+   "sha": "ab0bd635842371bb8f41826f10b46cbf406d89f6",
+   "size": 13843
+  },
+  {
+   "path": "roulette/recipes/u-bacalhau-a-bras.html",
+   "sha": "a7ffe3522d561b09271f0875f7e5e5aab46060bd",
+   "size": 14645
+  },
+  {
+   "path": "roulette/recipes/u-baleadas.html",
+   "sha": "2f4e91a5af28f55c9c89eefc692882340480898e",
+   "size": 12603
+  },
+  {
+   "path": "roulette/recipes/u-banh-mi.html",
+   "sha": "3962c7376e335d5a3285dff36a5c27301acee303",
+   "size": 15940
+  },
+  {
+   "path": "roulette/recipes/u-banitsa.html",
+   "sha": "2c974425a53ac4fc9319724689337d3885b4f8c8",
+   "size": 12451
+  },
+  {
+   "path": "roulette/recipes/u-beef-noodle-soup-taiwan.html",
+   "sha": "e2400bd327853a066e64bfcb15a2c442dc1d3501",
+   "size": 16573
+  },
+  {
+   "path": "roulette/recipes/u-beef-stroganoff.html",
+   "sha": "a3b0afc8d4932dc31e51c30730c4ccadc243ef7e",
+   "size": 11141
+  },
+  {
+   "path": "roulette/recipes/u-begova-corba.html",
+   "sha": "88ebc3cb4566cf04dd011b3e0e6c3f2fdde554e4",
+   "size": 14213
+  },
+  {
+   "path": "roulette/recipes/u-belgian-waffles.html",
+   "sha": "e962392d68e812aa65dd46bbb9dc02ce0c5aea9e",
+   "size": 12040
+  },
+  {
+   "path": "roulette/recipes/u-bhuna-khichuri.html",
+   "sha": "f4d76c9b6f87e385b0bbb1e57d56ed244aa084ad",
+   "size": 12193
+  },
+  {
+   "path": "roulette/recipes/u-bibimbap.html",
+   "sha": "0ad98e5a6b5dfb46f9e819f59c80308fac20749a",
+   "size": 15885
+  },
+  {
+   "path": "roulette/recipes/u-bobotie.html",
+   "sha": "ab3c494932e673864b644e36f724091ef9a9cced",
+   "size": 12830
+  },
+  {
+   "path": "roulette/recipes/u-bolani.html",
+   "sha": "1d19938e0b1ca45d1d215acaaa64d30a2cda2c68",
+   "size": 13402
+  },
+  {
+   "path": "roulette/recipes/u-borscht.html",
+   "sha": "b4cf27fe517a2b1a8ae33214c816f325bea7d6d1",
+   "size": 15506
+  },
+  {
+   "path": "roulette/recipes/u-borshch-ukrainskyi.html",
+   "sha": "4ec8a45baf49bf8943d14514f58aae07cd5bf8a6",
+   "size": 25230
+  },
+  {
+   "path": "roulette/recipes/u-bouillabaisse.html",
+   "sha": "ce88f4ad0bed148dd71434ad1909f229f94c4d7b",
+   "size": 15366
+  },
+  {
+   "path": "roulette/recipes/u-brik.html",
+   "sha": "db62dcc266c2ac85d5da463e4d7080793f2a0027",
+   "size": 13854
+  },
+  {
+   "path": "roulette/recipes/u-bryndzove-halusky.html",
+   "sha": "ae8a86bab582a810dcaeed76fbb007b8e3f8abd2",
+   "size": 11441
+  },
+  {
+   "path": "roulette/recipes/u-buffalo-wings.html",
+   "sha": "a08930807bc88fc542c31a96f8e41780c1d7e733",
+   "size": 15020
+  },
+  {
+   "path": "roulette/recipes/u-bun-cha.html",
+   "sha": "4e9462519c062b9c72725bd5899b0e0a74f1376f",
+   "size": 16336
+  },
+  {
+   "path": "roulette/recipes/u-bunny-chow.html",
+   "sha": "a1bbb98faa032369e06371eed3fff157da3eefa8",
+   "size": 15762
+  },
+  {
+   "path": "roulette/recipes/u-buuz.html",
+   "sha": "4be4e6cbe89e0b96a5ecce794b1f37d6a1550e57",
+   "size": 11504
+  },
+  {
+   "path": "roulette/recipes/u-cachapas.html",
+   "sha": "7310f546aa9cfd9b5e96d1c9fe7b22c819ca3b2b",
+   "size": 11293
+  },
+  {
+   "path": "roulette/recipes/u-callaloo.html",
+   "sha": "05c7f52a62b24935c733e8e08ad045f02208f978",
+   "size": 12515
+  },
+  {
+   "path": "roulette/recipes/u-carimanola.html",
+   "sha": "2a109e013cc283994989134ea40eac8f34744ca3",
+   "size": 14825
+  },
+  {
+   "path": "roulette/recipes/u-casado.html",
+   "sha": "a5e8d38f48b972dff2dee25853a996d81c9392b2",
+   "size": 15148
+  },
+  {
+   "path": "roulette/recipes/u-causa-limena.html",
+   "sha": "26cadd627c862d812e49dcac3fc02509a7c5da56",
+   "size": 13113
+  },
+  {
+   "path": "roulette/recipes/u-cepelinai.html",
+   "sha": "e93aa671a59fde2e0a4be8a855cfa31792130363",
+   "size": 12955
+  },
+  {
+   "path": "roulette/recipes/u-cevapi.html",
+   "sha": "da21263255b4cf772449a8434492d58a3d85d814",
+   "size": 14232
+  },
+  {
+   "path": "roulette/recipes/u-chakhokhbili.html",
+   "sha": "cd6f285ff49d6795ef0d537bdb6323db09a7dccc",
+   "size": 14567
+  },
+  {
+   "path": "roulette/recipes/u-chakka.html",
+   "sha": "b50f76f57f0eaf12675cdef4ab95a3392dc4b45c",
+   "size": 12289
+  },
+  {
+   "path": "roulette/recipes/u-chapli-kebab.html",
+   "sha": "5efa7c8cc74049e03782f0f2d998b6db5600c032",
+   "size": 14466
+  },
+  {
+   "path": "roulette/recipes/u-char-kway-teow.html",
+   "sha": "21284edae44f22766fb6871825c1668ff86a15b5",
+   "size": 17008
+  },
+  {
+   "path": "roulette/recipes/u-chiles-en-nogada.html",
+   "sha": "0a798b46aa8409e157e8c581d5ed4617d9dd2531",
+   "size": 14593
+  },
+  {
+   "path": "roulette/recipes/u-chilli-crab.html",
+   "sha": "ad55cbe8d01936f97ad117ac0737bb0cf5bc9141",
+   "size": 15548
+  },
+  {
+   "path": "roulette/recipes/u-chipa.html",
+   "sha": "88dd16b4cd8e720ee388619a70b4793afd0ccd64",
+   "size": 11181
+  },
+  {
+   "path": "roulette/recipes/u-chivito.html",
+   "sha": "d2a933d84d85bbe81779755da2c1ddf247720dfe",
+   "size": 12878
+  },
+  {
+   "path": "roulette/recipes/u-chorba-frik.html",
+   "sha": "916a8ff221682ab85e04d6e712a2e044a308615d",
+   "size": 13731
+  },
+  {
+   "path": "roulette/recipes/u-chorreadas.html",
+   "sha": "278305b1f451d466230d05c7249db71fbf85b061",
+   "size": 11340
+  },
+  {
+   "path": "roulette/recipes/u-clam-chowder.html",
+   "sha": "1d40e7d30950d63f843b39824cd7e6f4764280ab",
+   "size": 13805
+  },
+  {
+   "path": "roulette/recipes/u-coq-au-vin.html",
+   "sha": "1ded6e42686d5b293f800ad494a4c412fb807124",
+   "size": 15404
+  },
+  {
+   "path": "roulette/recipes/u-couscous-algerien.html",
+   "sha": "2519316f9aacf630d61fce97f28d060831b4698d",
+   "size": 14712
+  },
+  {
+   "path": "roulette/recipes/u-crni-rizot.html",
+   "sha": "f535b29a0ccf87f1ee20eb06a363990123feb781",
+   "size": 14385
+  },
+  {
+   "path": "roulette/recipes/u-croquetas-de-jamon.html",
+   "sha": "b7cac530b10859898c13c394c7add2d27b638a4b",
+   "size": 15612
+  },
+  {
+   "path": "roulette/recipes/u-dal-bhat.html",
+   "sha": "d5e18d9d1f28a66478bd5a47dc426124bceac71c",
+   "size": 12493
+  },
+  {
+   "path": "roulette/recipes/u-dal-tadka.html",
+   "sha": "66297ef2220cf79ff03441236c2268a91fab049b",
+   "size": 13352
+  },
+  {
+   "path": "roulette/recipes/u-doro-wat.html",
+   "sha": "9ddee1cb429ab641332cd2d6e4975031dc0fc4c5",
+   "size": 14460
+  },
+  {
+   "path": "roulette/recipes/u-draniki.html",
+   "sha": "7862025eeeb3fcaa2489ba04c0ed0d3a8d530d36",
+   "size": 11212
+  },
+  {
+   "path": "roulette/recipes/u-ema-datshi.html",
+   "sha": "282ad4fd7fdb9de4a5818aa62023849beb2f3171",
+   "size": 10874
+  },
+  {
+   "path": "roulette/recipes/u-empanadas-argentinas.html",
+   "sha": "da51643a44eb498b5925c2f89f972aaf179b8ed5",
+   "size": 14178
+  },
+  {
+   "path": "roulette/recipes/u-encebollado.html",
+   "sha": "04e0850f5c35a8781893e1f435d1dc8737a1d8ed",
+   "size": 14422
+  },
+  {
+   "path": "roulette/recipes/u-farikal.html",
+   "sha": "8ebaeb8ba9dbe1331ac89777fa15f74c60df503b",
+   "size": 11937
+  },
+  {
+   "path": "roulette/recipes/u-fattet-hummus.html",
+   "sha": "45a76e079c98cb1c6b014c38c3e916901b008d5d",
+   "size": 13242
+  },
+  {
+   "path": "roulette/recipes/u-fattoush.html",
+   "sha": "33b0fcd17a1b66c03f13f5ffadaa9a3e0b34a45c",
+   "size": 14516
+  },
+  {
    "path": "roulette/recipes/u-fesenjan.html",
-   "sha": "43ae0e23e7e6d80866fea56baf2dab12b8c2251b",
-   "size": 8161
+   "sha": "0d95c4292187776a4924e9bc43834406ebce2425",
+   "size": 15050
   },
   {
    "path": "roulette/recipes/u-fish-amok.html",
-   "sha": "c803b92b9242fd15a23221c12720f10a5be3f136",
-   "size": 8734
+   "sha": "e9b4990e72afb34ac7d095ba8d95182aff21ddc2",
+   "size": 17422
   },
   {
    "path": "roulette/recipes/u-fish-and-chips.html",
-   "sha": "037b14b2c64f96866610bedf788c822a2244821e",
-   "size": 7944
+   "sha": "e73a3e5bf04804335488ac42af1cb4e8775e12ac",
+   "size": 14520
   },
   {
    "path": "roulette/recipes/u-flia.html",
-   "sha": "f1080fbea994f76eb1699d62567de3692777a277",
-   "size": 7414
+   "sha": "c502bea6774bf830f4fbd7f5392f990cfa298193",
+   "size": 11423
   },
   {
    "path": "roulette/recipes/u-fondue-moitie-moitie.html",
-   "sha": "342ec37b814778628ce9eddd00d8f9102f7d774a",
-   "size": 7287
+   "sha": "6cb10782fdbf1d1e0301a1d9be0618b93994b3c2",
+   "size": 11961
   },
   {
    "path": "roulette/recipes/u-frango-piri-piri.html",
-   "sha": "88a6674c455a171456c8b10a6b66bba167ce4b19",
-   "size": 7002
+   "sha": "8623298f8c7e2c32272904875aebb50779e3591f",
+   "size": 13663
   },
   {
    "path": "roulette/recipes/u-french-onion-soup.html",
-   "sha": "9ccf9f24acf0f19538f67dcb1d8e923096d825af",
-   "size": 8640
+   "sha": "bd13cf82ae6b972a73ac152e751e4775e77328b2",
+   "size": 13639
   },
   {
    "path": "roulette/recipes/u-frikadeller.html",
-   "sha": "6b62d15e4ff0b3c72adcd1efa3c41ec6cff701b7",
-   "size": 7795
+   "sha": "b7c225f01a7bb5f6ed9223b3b21a84bbbadbb1ad",
+   "size": 12230
   },
   {
    "path": "roulette/recipes/u-galbijjim.html",
-   "sha": "cad8e2751b6755f0e08dcdc1a4cbf655114deff6",
-   "size": 7681
+   "sha": "5a1eda80f676ecbf6839f0e028e8baa2f36034e4",
+   "size": 15428
   },
   {
    "path": "roulette/recipes/u-gallo-pinto.html",
-   "sha": "cffa30a53ef7266c667ee2469a3cb30d0ef09e4a",
-   "size": 9259
+   "sha": "3c0ea998b0bfaa8682e23061fab326b89be3f862",
+   "size": 14787
   },
   {
    "path": "roulette/recipes/u-gazpacho.html",
-   "sha": "49585f70a9617ce54eb4f882dc5bb0a3de3fc289",
-   "size": 7742
+   "sha": "a4c80ed60d98c514b318dd637d79f41b0fff871a",
+   "size": 12579
   },
   {
    "path": "roulette/recipes/u-ghapama.html",
-   "sha": "ac7a1dea3c7222b43b9640dcacb8bed8ae03306e",
-   "size": 8267
+   "sha": "c3452da7a8feec68fafb1820aef4d9a1c86cfb89",
+   "size": 13893
   },
   {
    "path": "roulette/recipes/u-gong-bao-chicken.html",
-   "sha": "b58ffd957b9c596d90ce21bad217be93a851b067",
-   "size": 8338
+   "sha": "ed9e29da2e383096b7e56358168ba661dc2d0c0f",
+   "size": 13718
   },
   {
    "path": "roulette/recipes/u-goulash.html",
-   "sha": "cce4ac78ae865e7740c644b892ba8e4fb87c43c4",
-   "size": 7303
+   "sha": "ab42dcd81d91fcfae2507cabb83cbae81f5714f7",
+   "size": 12057
   },
   {
    "path": "roulette/recipes/u-guacamole.html",
-   "sha": "2a55842973713d52a753255ab5d7626d3e91dd49",
-   "size": 7609
+   "sha": "25f03066d8fb26ff3af7a836e58364972d13ab94",
+   "size": 12183
   },
   {
    "path": "roulette/recipes/u-gurasa.html",
-   "sha": "ccceaeec27d1a469b44e0f2e21ebc04ddd7bdc9e",
-   "size": 7406
+   "sha": "827230da222d40cdc638bc3059780ccc55bb514a",
+   "size": 11321
   },
   {
    "path": "roulette/recipes/u-gyudon.html",
-   "sha": "76f18d73a2682ff3026e12daaaff54c0094551bb",
-   "size": 7044
+   "sha": "ef467edbb12aaec74de8f0cb3f15101a7e1196bc",
+   "size": 13739
   },
   {
    "path": "roulette/recipes/u-hainanese-chicken-rice.html",
-   "sha": "d2b6127d9f5ef82da1692ada084c7098e2ba1f9c",
-   "size": 8937
+   "sha": "821a70e5423eb2f4c542942d7c5a2a91500865a9",
+   "size": 16049
   },
   {
    "path": "roulette/recipes/u-halaszle.html",
-   "sha": "950b0b77375eb58f132484284063106af9111427",
-   "size": 7613
+   "sha": "2b5505ad79ebf7babc7845c61bf9d17e3507d315",
+   "size": 14429
   },
   {
    "path": "roulette/recipes/u-hangi-style-chicken.html",
-   "sha": "6639bc35f491f5311c25bfefb198a5d5a2a45713",
-   "size": 7302
+   "sha": "c62b4e81e1141153d7db8704cb4b8bb084391d62",
+   "size": 12404
   },
   {
    "path": "roulette/recipes/u-harira.html",
-   "sha": "8df1a9fde6d5f141597ae9d31b90247938438127",
-   "size": 7844
+   "sha": "173ea4a7b675f0b54ba0d0e87a26ccd5cfdcc125",
+   "size": 13022
   },
   {
    "path": "roulette/recipes/u-hoppers.html",
-   "sha": "983dc80e80075ff6774e5d55e161add3ca07dc59",
-   "size": 8196
+   "sha": "ed198d3a0d39e7e52575a25ccd7725e12ed804a4",
+   "size": 15532
   },
   {
    "path": "roulette/recipes/u-horiatiki-salata.html",
-   "sha": "fc908330d8342ce73ab01248c93d12cc6be890ff",
-   "size": 6652
+   "sha": "ff964cd92171907d715e931d90bb5ca6a6947ccd",
+   "size": 10665
   },
   {
    "path": "roulette/recipes/u-hummus.html",
-   "sha": "ae5bc16f987a851441072dc0b7bff2cf5bbb6f29",
-   "size": 7678
+   "sha": "eaeffb7249abf86cb1dcbe4cbeabc607956775ab",
+   "size": 12362
   },
   {
    "path": "roulette/recipes/u-irish-stew.html",
-   "sha": "f69e9466c5c095214f2848d034b6e8c67ec40492",
-   "size": 7100
+   "sha": "d44803550bcbb391b59b57ad3e85f18f68b063fc",
+   "size": 12084
   },
   {
    "path": "roulette/recipes/u-iskender-kebab.html",
-   "sha": "9423f8e84b29f5be451734d845801ee0c1afa562",
-   "size": 7794
+   "sha": "476506817e875defdbe847df5d61ec60e346f1ab",
+   "size": 12742
   },
   {
    "path": "roulette/recipes/u-jerk-chicken.html",
-   "sha": "cb576ed32e7f7ed17ce297c3e33e8ae849081b22",
-   "size": 8058
+   "sha": "fce152fcadd926f2463b53186d6403089b94c939",
+   "size": 16178
   },
   {
    "path": "roulette/recipes/u-jollof-rice.html",
-   "sha": "84494db5ab616dde5368be6861e0c9183a9b889d",
-   "size": 8351
+   "sha": "6702477f2f2d184c0094320e32e28c4207f6e5fb",
+   "size": 13778
   },
   {
    "path": "roulette/recipes/u-jota.html",
-   "sha": "9623e95bc110feb19d6f87736a8aa59f4ec912cf",
-   "size": 7282
+   "sha": "54a42d4a4846b3487529a1b992dccfefab9b627a",
+   "size": 13838
   },
   {
    "path": "roulette/recipes/u-judd-mat-gaardebounen.html",
-   "sha": "9296e0b86c5bd63402d2d2d36b73228c0ce56208",
-   "size": 7283
+   "sha": "3f4afaf496f684caaa59ae44d1d0649df91eb183",
+   "size": 13409
   },
   {
    "path": "roulette/recipes/u-kabsa.html",
-   "sha": "29374cd965410e9594ffe92d584ff653666b24fb",
-   "size": 7979
+   "sha": "6544f91df65ccaaaaaf97283483e4a650273982b",
+   "size": 15134
   },
   {
    "path": "roulette/recipes/u-kacamak.html",
-   "sha": "daff96db4de9a0993c8f92d9b9c52293f4e480d3",
-   "size": 6952
+   "sha": "fb934978358419e0612f219c50da3bdf2a276ebb",
+   "size": 11675
   },
   {
    "path": "roulette/recipes/u-kaesespaetzle.html",
-   "sha": "febe2d73b6f7a46ff00e1bf7c7afad3cd2031407",
-   "size": 8288
+   "sha": "84d86c30b61958e6d00043888e7f093e9c7d5e9a",
+   "size": 13083
   },
   {
    "path": "roulette/recipes/u-kak-ik.html",
-   "sha": "f37503fec87a3badaf3eac8f1d52628e65057c30",
-   "size": 7820
+   "sha": "e9ff6c598f72f1c55e47159853ed27f00a3deb42",
+   "size": 15222
   },
   {
    "path": "roulette/recipes/u-kama.html",
-   "sha": "96b160c35bd4e78766efc9ab26af4aa86f9b5768",
-   "size": 7026
+   "sha": "51d2406e30bf816f1ec54ae429217e5a8ccce4be",
+   "size": 11202
   },
   {
    "path": "roulette/recipes/u-kapustnica.html",
-   "sha": "2057b434e796f4472c3b750af6f8aa0597de4600",
-   "size": 7585
+   "sha": "08405f454d48a897f1c3790c5d46f16646ced1e3",
+   "size": 14282
   },
   {
    "path": "roulette/recipes/u-katsudon.html",
-   "sha": "b37fe1bd345053bfaf1b886faed1597de622de50",
-   "size": 8251
+   "sha": "acf7f4f678be1e2090310bbad2e3a39aac1dcde0",
+   "size": 16121
   },
   {
    "path": "roulette/recipes/u-kaya-toast.html",
-   "sha": "3dd9346636fefcc745b5ca7aeae1f784264a0df8",
-   "size": 8554
+   "sha": "f76e0cae504436eef4eaff79bf0ca99a20e0b8a7",
+   "size": 15626
   },
   {
    "path": "roulette/recipes/u-kedjenou.html",
-   "sha": "729f0bdae652a8a7774c02f3deacb9731dacc436",
-   "size": 7270
+   "sha": "a7a403c8ef24d9afebd57ea9739bb1f4f18e1941",
+   "size": 13810
   },
   {
    "path": "roulette/recipes/u-khachapuri-imeruli.html",
-   "sha": "643d2675f23dd3d39e3a9be49d9e4e16bae1a9a1",
-   "size": 8608
+   "sha": "804f20982a6266e88da3590559f9955e1f40edf3",
+   "size": 14766
   },
   {
    "path": "roulette/recipes/u-khao-soi.html",
-   "sha": "47c6a144de6af87f4ff9e79e60537e8a873f88ef",
-   "size": 8606
+   "sha": "e799aa798000987b13922322a0d71431d35f06aa",
+   "size": 16843
   },
   {
    "path": "roulette/recipes/u-khinkali.html",
-   "sha": "2ca673be99fb71ee144befe582baf2686e3cc320",
-   "size": 8020
+   "sha": "0847a09abbb6ba4d1ee5b10a68d338adfd154804",
+   "size": 13060
   },
   {
    "path": "roulette/recipes/u-kibbeh-bil-sanieh.html",
-   "sha": "9c0c35cc5b33c17aa6c698d131c26c9f70f8a503",
-   "size": 7634
+   "sha": "2cc43df5ad9faf3c1943aeaca9e90718df98a1a0",
+   "size": 11869
   },
   {
    "path": "roulette/recipes/u-kjotsupa.html",
-   "sha": "08f27717daa48e8447453ae1102634b4df4bf9c8",
-   "size": 6887
+   "sha": "80b8d7d03b9b4970591915501d605a8f0d9d38c0",
+   "size": 11542
   },
   {
    "path": "roulette/recipes/u-koettbullar.html",
-   "sha": "e4e686f3fbc08db9713ac92dd78d18c60d725ef7",
-   "size": 8940
+   "sha": "022b65207e654bbcda2e982544aa0da3c109c668",
+   "size": 14380
   },
   {
    "path": "roulette/recipes/u-kohuke.html",
-   "sha": "7f2a8fb88d8d63dd9b3904186da851446fe10b8c",
-   "size": 7445
+   "sha": "687c265c7b23295b7d570cc88d7845fd5e5ee752",
+   "size": 11856
   },
   {
    "path": "roulette/recipes/u-koshari.html",
-   "sha": "7ade62a38e4989a4a73c032e6d47054f7a9a520f",
-   "size": 7965
+   "sha": "6d514a9e737aa3410827f3a45987bcc51645e875",
+   "size": 14913
   },
   {
    "path": "roulette/recipes/u-kottu-roti.html",
-   "sha": "8360571094c88708376b6bd71ade8118c0e0c168",
-   "size": 7414
+   "sha": "1aa63841ebf89bcc1c4e80c77df5d4aed8e59267",
+   "size": 13927
   },
   {
    "path": "roulette/recipes/u-kranjska-klobasa.html",
-   "sha": "296dd705a200d8107296eeee091ee175c4092c89",
-   "size": 7139
+   "sha": "920ab9b77863e49fd5ff9c17d096d09e2f500981",
+   "size": 11014
   },
   {
    "path": "roulette/recipes/u-kufta-bozbash.html",
-   "sha": "8983a0a5069ffc096e46d3a738f1a73e295edfb5",
-   "size": 7428
+   "sha": "3debd5bfb9a367e93f477cd10be5ecac0d0aaf99",
+   "size": 13839
   },
   {
    "path": "roulette/recipes/u-kulajda.html",
-   "sha": "92adae4371e6aa8bc337dd04725c05da1eefc298",
-   "size": 8029
+   "sha": "50640f97fec7fea961ce8be32a60ba6dac9306e3",
+   "size": 13128
   },
   {
    "path": "roulette/recipes/u-kurutob.html",
-   "sha": "475bb1d13714965057fa0fb03ddf10d7db01351c",
-   "size": 6594
+   "sha": "99eeaa9ca4716be20834222685158d7dfb5239fb",
+   "size": 12408
   },
   {
    "path": "roulette/recipes/u-lagman.html",
-   "sha": "59c1992b4694b24249dcc6737bd0cd8141bcfce9",
-   "size": 7658
+   "sha": "f035106e08f4a0661b2ebac8033ec71821c867b1",
+   "size": 12752
   },
   {
    "path": "roulette/recipes/u-lahmacun.html",
-   "sha": "1cc9e0854ece8a9ed5e744e02f427558f477276a",
-   "size": 7841
+   "sha": "b20336a73fc202e9ef4fd651de37c220b2a9c78d",
+   "size": 12908
   },
   {
    "path": "roulette/recipes/u-lahpet-thoke.html",
-   "sha": "fed2922923f490de9f6b29673b01d1a99b45d508",
-   "size": 7720
+   "sha": "c59483b61358a5b0d5127ab358dc74be1c906efb",
+   "size": 14369
   },
   {
    "path": "roulette/recipes/u-laksa-lemak.html",
-   "sha": "e86ea0a5988e84d09dd198032c028f889a754959",
-   "size": 8366
+   "sha": "1957d9396d4c1bf7af2a43106b44f48b50826245",
+   "size": 16764
   },
   {
    "path": "roulette/recipes/u-laksa-singapore.html",
-   "sha": "ebdecc1a5b767afabadec46f1af8ca616bd91251",
-   "size": 9918
+   "sha": "f597c98555ee1b244c3419416a1cc200d6f9fb1c",
+   "size": 20431
   },
   {
    "path": "roulette/recipes/u-larb-lao.html",
-   "sha": "dc3d63b9c722afd4c199493f40c0efdda7e22353",
-   "size": 7650
+   "sha": "09d798274a6ed8597436850390d301361d83b490",
+   "size": 12492
   },
   {
    "path": "roulette/recipes/u-liboke-de-poisson.html",
-   "sha": "60a9034cc1f921de4aa0f52291d40601cee1efe5",
-   "size": 8123
+   "sha": "8c27f357dac37210bcb29bf90ab4f52a916a20b6",
+   "size": 12783
   },
   {
    "path": "roulette/recipes/u-lohikeitto.html",
-   "sha": "bbc7f306099c0e527828e05100453b0411c5ad64",
-   "size": 8211
+   "sha": "7ea00f5a76f6410db9229e5c5cbe0eab67ef5f9b",
+   "size": 14244
   },
   {
    "path": "roulette/recipes/u-lok-lak.html",
-   "sha": "484d100a6f62e5c7cc17a503342dc4ea0942b4a5",
-   "size": 7268
+   "sha": "4ebf0b88d45f80a203561fea2bca4e18097500a4",
+   "size": 13654
   },
   {
    "path": "roulette/recipes/u-lomo-saltado.html",
-   "sha": "313d2a7bb8b42809c6c5061a819a9984644e81c8",
-   "size": 8552
+   "sha": "607c0dada528962777389f85d46605c5149a7e06",
+   "size": 15352
   },
   {
    "path": "roulette/recipes/u-lu-rou-fan.html",
-   "sha": "5c7af59ebe5508fe916cc5fecf4212a000f694b9",
-   "size": 8045
+   "sha": "e878d4c64a8afdf0ef815a92ba3fe64e71129209",
+   "size": 13250
   },
   {
    "path": "roulette/recipes/u-maltese-rabbit-stew.html",
-   "sha": "cf2b25960bdd10876ddba15aa9edd7752dec4e23",
-   "size": 7292
+   "sha": "e4a6e0ce314340c15ed621cee75a4628f16f9800",
+   "size": 13482
   },
   {
    "path": "roulette/recipes/u-mantu-afghan.html",
-   "sha": "83633332a777aa4e29784847d141753ea6d0687b",
-   "size": 7585
+   "sha": "3c217369becd15ded7b716bec837f67e6760f2cc",
+   "size": 14308
   },
   {
    "path": "roulette/recipes/u-mapo-tofu.html",
-   "sha": "18df7bec3d6b09155e077cf367a528d8450d84a7",
-   "size": 7666
+   "sha": "eb6484e2da9fc2ba6abba6577c984809181c81a4",
+   "size": 14317
   },
   {
    "path": "roulette/recipes/u-maqluba.html",
-   "sha": "a9707e11745346ebf023e6ffaa8a69850987de50",
-   "size": 8073
+   "sha": "5420a49069a4a6be3ee0f29947ab7d811395d38d",
+   "size": 15294
   },
   {
    "path": "roulette/recipes/u-mas-huni.html",
-   "sha": "d987c66a3f3e835f101b73b5adfaf9485a127937",
-   "size": 7721
+   "sha": "1bc858d1875fa310953f60d270081d8fc3585fef",
+   "size": 12447
   },
   {
    "path": "roulette/recipes/u-masala-dosa.html",
-   "sha": "3222350928988d68410f10a5c122a53472516fde",
-   "size": 8632
+   "sha": "f1d306b37bd3160597315055cfe00d540a33da5c",
+   "size": 14095
   },
   {
    "path": "roulette/recipes/u-masgouf.html",
-   "sha": "308b3b6682699a45ccedc08942c31ecad3113d6b",
-   "size": 7524
+   "sha": "28afe27a015f8a65557524d56f9deab90763f00f",
+   "size": 12189
   },
   {
    "path": "roulette/recipes/u-mbeju.html",
-   "sha": "9b3795f3d5a45a9127890fcfce14551f41ac4ba5",
-   "size": 7110
+   "sha": "ddfeb861880db63b70688ff264e14c6c3d9211bd",
+   "size": 10949
   },
   {
    "path": "roulette/recipes/u-menemen.html",
-   "sha": "4cca63d95422d092f5138a39fdd21e8b03e99bc2",
-   "size": 7972
+   "sha": "3a368532c8624d798076599cd96025a9a6b2c207",
+   "size": 12745
   },
   {
    "path": "roulette/recipes/u-mercimek-corbasi.html",
-   "sha": "30e601135d227f19791bf1b63e7791bef6a8e7d8",
-   "size": 7733
+   "sha": "778dda57bf6f5da9573c5f25e6c30f261f972cd9",
+   "size": 12521
   },
   {
    "path": "roulette/recipes/u-miso-soup.html",
-   "sha": "24da4fab85fcbd02cfd58194b5d3d4d54389d78d",
-   "size": 7085
+   "sha": "3f7901ac0e45c34f9a53d7675690ff4397c60c19",
+   "size": 11162
   },
   {
    "path": "roulette/recipes/u-mohinga.html",
-   "sha": "6d081a3f29268ad354ee4dac6a156c254db688d2",
-   "size": 8499
+   "sha": "b273eece7f071452fce6c0e95a1fafeeebaa0dda",
+   "size": 16312
   },
   {
    "path": "roulette/recipes/u-molokhia.html",
-   "sha": "63dd9a091c00ba3a3c9ebf502f413a030b783e60",
-   "size": 7973
+   "sha": "791916f05c91819ffd19cd3bedf62d198513f3e4",
+   "size": 14532
   },
   {
    "path": "roulette/recipes/u-momo.html",
-   "sha": "8f56dda09c51a058f33c7e32de8ecca2a42d91fd",
-   "size": 7679
+   "sha": "e5d172ef0c46cac2419a1b93e746209c4c155127",
+   "size": 14603
   },
   {
    "path": "roulette/recipes/u-moqueca-baiana.html",
-   "sha": "0ed651c8ad658d9ddd8160ec6d2379ddb516001f",
-   "size": 7840
+   "sha": "278effb07ddfafd38712bdd0e1ed2833036ced4e",
+   "size": 13032
   },
   {
    "path": "roulette/recipes/u-moules-marinieres.html",
-   "sha": "1fbe7748f41dcc7a1ff018b5a6193fb241c6aad6",
-   "size": 7291
+   "sha": "5510f103388c9509463421332b77719b656bc464",
+   "size": 13763
   },
   {
    "path": "roulette/recipes/u-moussaka.html",
-   "sha": "23c1cb0a7e8ba0b1b42a657f71f9e426e85dc75e",
-   "size": 9583
+   "sha": "f709e205ba18bb093db5b9655364086b7c749b08",
+   "size": 15560
   },
   {
    "path": "roulette/recipes/u-muhammara.html",
-   "sha": "54703eb942adc93962041fb35e39ee78aa10d98f",
-   "size": 7689
+   "sha": "74cd0fe1f9ff865e5699f23fa136733109cdf046",
+   "size": 13960
   },
   {
    "path": "roulette/recipes/u-mulgipuder.html",
-   "sha": "5857fb61fa0e9c4f6a9aba0cfb8c8c5e7b366b8c",
-   "size": 7078
+   "sha": "d7129e6c565a23545d15ad3d2441262e7f1b7e27",
+   "size": 10999
   },
   {
    "path": "roulette/recipes/u-murgh-makhani.html",
-   "sha": "b8b7d679465aca71267a647830313bf1e554a79c",
-   "size": 8563
+   "sha": "adc3867cbd494f742a81adc320a75f21bd7e87a8",
+   "size": 16261
   },
   {
    "path": "roulette/recipes/u-nasi-goreng.html",
-   "sha": "d04d47f78f1a69e688d8b8b3797b58f4bb5f45cd",
-   "size": 8182
+   "sha": "26099bdc9f7987bb86e9e0fe806548348f02b939",
+   "size": 16133
   },
   {
    "path": "roulette/recipes/u-nasi-lemak.html",
-   "sha": "b2aaa7b6c6aadcb326f4596171cc9db0b175aeeb",
-   "size": 8453
+   "sha": "617423ad546ee3e45c1208cb340032d653704c82",
+   "size": 17209
   },
   {
    "path": "roulette/recipes/u-ndole.html",
-   "sha": "16078099beaa8d9ff8e904cc02a55aa5a9f9d5d1",
-   "size": 8256
+   "sha": "1c789fb31d8dedc796461ac6d1d72740b6ca197f",
+   "size": 15550
   },
   {
    "path": "roulette/recipes/u-nyama-choma.html",
-   "sha": "dc1d731750ae0139272de296fec5d2a3f0d63478",
-   "size": 7365
+   "sha": "a7b5a11a2d2b2f0691eb9d6c1013092293107679",
+   "size": 13707
   },
   {
    "path": "roulette/recipes/u-ohn-no-khao-swe.html",
-   "sha": "9bb751ec5228e34991de873a72a3821ae27e95a9",
-   "size": 8246
+   "sha": "b5c84ffd7f7effdda61bf4ac20f5ffeabe5eba18",
+   "size": 13807
   },
   {
    "path": "roulette/recipes/u-oshi-plov-tajik.html",
-   "sha": "86eafd6edabeddae2a55c5afe19d9a454e63efef",
-   "size": 7610
+   "sha": "236d4ab50ef83fda94f9b26509ba82a4dd6f4270",
+   "size": 13941
   },
   {
    "path": "roulette/recipes/u-pabellon-criollo.html",
-   "sha": "db9e4f03b91ad5a06936dae050671b672ef332b3",
-   "size": 8152
+   "sha": "d982e8377b5f0d8b90d8bc7ca6c12d0a1d7d8a04",
+   "size": 14775
   },
   {
    "path": "roulette/recipes/u-pad-krapow-moo.html",
-   "sha": "194b99ccd4ec14b2c009346ed4b1aca32e3a4493",
-   "size": 7712
+   "sha": "5c09bac51286b099ab480a6455ce5f7e44048d57",
+   "size": 14895
   },
   {
    "path": "roulette/recipes/u-pad-thai.html",
-   "sha": "133c2eba32299da2e73067e4463d711f38cffe40",
-   "size": 8658
+   "sha": "c50f0db94fa2323734541e72a606d909d2b1563e",
+   "size": 14243
   },
   {
    "path": "roulette/recipes/u-paella-valenciana.html",
-   "sha": "75e979aed2efbe31c782c1028d2af4159c324d3f",
-   "size": 8517
+   "sha": "0713ba1a422fb47fe26d60a205a2f87b5440f32b",
+   "size": 15813
   },
   {
    "path": "roulette/recipes/u-pao-de-queijo.html",
-   "sha": "36b34c4bac3fdceb57d700f48840bff9349f577e",
-   "size": 7477
+   "sha": "ce95cecc12cc8f0151980e78a2619404123c40d8",
+   "size": 11803
   },
   {
    "path": "roulette/recipes/u-pastel-de-choclo.html",
-   "sha": "ab80a99f2f5c94950aa271096e632c0e4a53b72b",
-   "size": 8431
+   "sha": "e2ba7d8a1fcba83cec3a76a0fa2e13b48799f02e",
+   "size": 13936
   },
   {
    "path": "roulette/recipes/u-pastilla.html",
-   "sha": "9c9c9e84f31dc467293fbac6fc0eec22509d411a",
-   "size": 8294
+   "sha": "6c729cabb3d3a34893939c1535c59987e5ec7916",
+   "size": 15005
   },
   {
    "path": "roulette/recipes/u-pelau.html",
-   "sha": "b461deec896afa646eed2aa26ef1505cd24902e6",
-   "size": 7955
+   "sha": "d3879978301763702f446db8c15163562531bf51",
+   "size": 16207
   },
   {
    "path": "roulette/recipes/u-pelmeni.html",
-   "sha": "c3bc0937442a5c301d5e7363f122c83a5cf161da",
-   "size": 7441
+   "sha": "8ad38ec869a1285732908ae4af3a544223810049",
+   "size": 12188
   },
   {
    "path": "roulette/recipes/u-pepian.html",
-   "sha": "a35c553071f1fde9652a1156c7c7aa9ce192860c",
-   "size": 8146
+   "sha": "bb334112db1a4a47917e8b9363e72fab2e8ef43f",
+   "size": 15076
   },
   {
    "path": "roulette/recipes/u-pierogi-ruskie.html",
-   "sha": "81aaf6aa1bdb83db94704f333dacba952287814e",
-   "size": 9120
+   "sha": "9243df888ad2b88eb470e0f77605a467237aa871",
+   "size": 14523
   },
   {
    "path": "roulette/recipes/u-pique-macho.html",
-   "sha": "b7120eadc062a50a864c5e237364fc31b0f51dda",
-   "size": 7733
+   "sha": "b73ba1f9eec96fe1a6db03eb411296d3bfd3abc5",
+   "size": 14961
   },
   {
    "path": "roulette/recipes/u-plov-uzbekskiy.html",
-   "sha": "fc5dfaf5b5124f528333595540d5fd2d926453ec",
-   "size": 8354
+   "sha": "88f1f11c95c7dabc7b4a88acc0ceee5462bfa192",
+   "size": 16131
   },
   {
    "path": "roulette/recipes/u-poffertjes.html",
-   "sha": "268bf48fb19c58e69f4719dfc9958fb8215b9e33",
-   "size": 7953
+   "sha": "6e7ce71965a52c459a2d9f1ff8442f0056fe66c4",
+   "size": 12510
   },
   {
    "path": "roulette/recipes/u-poronkaristys.html",
-   "sha": "6ce455a29a37412051863dda590b58c8c108b532",
-   "size": 6863
+   "sha": "d42e4b0810d003cf757824f05237da0f20a7633d",
+   "size": 10936
   },
   {
    "path": "roulette/recipes/u-poulet-moambe.html",
-   "sha": "5719ad9d995bd3b302c6492edc4eae182abcc91d",
-   "size": 7081
+   "sha": "c04d227309043ea24068a3c1f0e1f3ba4aa3ea6f",
+   "size": 13751
   },
   {
    "path": "roulette/recipes/u-poutine.html",
-   "sha": "f3f7be69e3fd5bbaedcf8ccbb8a476bb41ebdd39",
-   "size": 8088
+   "sha": "a91fb40ace5f5b4b7da586537ce8ef9e411732a5",
+   "size": 14994
   },
   {
    "path": "roulette/recipes/u-ratatouille.html",
-   "sha": "a23349a6a955e301cf865535ffbef50ee658d9bd",
-   "size": 7801
+   "sha": "ea4bbdfdcc8c953c1c3082745cbaa04cb182132a",
+   "size": 12727
   },
   {
    "path": "roulette/recipes/u-ravitoto.html",
-   "sha": "32a5a30fac3392c05520bf907ba926b0baeb6d58",
-   "size": 7592
+   "sha": "817f2e6ece06f3379c0a8408e4eae8de184323fc",
+   "size": 13337
   },
   {
    "path": "roulette/recipes/u-risotto-alla-milanese.html",
-   "sha": "9f388e3ab7400324a6b2c2232397d4b918ffa89f",
-   "size": 8233
+   "sha": "6a9a4d5835b17d8720312f5931a750b40bd8d879",
+   "size": 13186
   },
   {
    "path": "roulette/recipes/u-roesti.html",
-   "sha": "bb2f17a46d9d06403419051bc1af14cc9f1b6e52",
-   "size": 8209
+   "sha": "06f168091e6bbd97a33756b6b79a16eac91b49d4",
+   "size": 12832
   },
   {
    "path": "roulette/recipes/u-rolex-uganda.html",
-   "sha": "d82c2e2fdcabf0905b4f965a3ce6af25b5e68ee8",
-   "size": 7396
+   "sha": "65024021ab111d585d5a5d9acc12034d300c0faa",
+   "size": 11679
   },
   {
    "path": "roulette/recipes/u-romazava.html",
-   "sha": "32206bd96c3070b5e157730d8295feb05b0e44b9",
-   "size": 7120
+   "sha": "8fb934d8e2a7f84514e525ab40abb5715b85f052",
+   "size": 11682
   },
   {
    "path": "roulette/recipes/u-ropa-vieja-panamena.html",
-   "sha": "0ab4807342a7602219fb17d454eb3d33b81d276b",
-   "size": 8424
+   "sha": "7d5461b1ac0898c8b725d686cfd95e73674842a2",
+   "size": 13940
   },
   {
    "path": "roulette/recipes/u-ropa-vieja.html",
-   "sha": "3d0abf58da67abb5f1cfb2bfb74fe72360264580",
-   "size": 7958
+   "sha": "1c56bdbb64cee2e7705d728dfd0c98a73d03a758",
+   "size": 13125
   },
   {
    "path": "roulette/recipes/u-saltah.html",
-   "sha": "8ed215d47c59bf5a60c4fa2467f4b468d56be5b4",
-   "size": 7533
+   "sha": "a64161df4c4db8ad51b6f396e5601f2b03b707b6",
+   "size": 13801
   },
   {
    "path": "roulette/recipes/u-saltibarsciai.html",
-   "sha": "bebcec3ed57b3b61a4ae90eefc4e73e5e77716a8",
-   "size": 8043
+   "sha": "c16ad45d50c8fef2616ed0db76ae30e1533e7fa6",
+   "size": 12802
   },
   {
    "path": "roulette/recipes/u-samgyetang.html",
-   "sha": "f3872c0372eeed42104b011682835cb52aa0e325",
-   "size": 7276
+   "sha": "e4c79e30d5fe3588685ce576dd68152c066be194",
+   "size": 13575
   },
   {
    "path": "roulette/recipes/u-samlor-korko.html",
-   "sha": "1268ecd507656017b0d15800a7bf1bc3fd3e3c88",
-   "size": 7853
+   "sha": "8516e25a2cf97f1b776cc31ec37b87dd93d2390e",
+   "size": 16044
   },
   {
    "path": "roulette/recipes/u-sancocho-panameno.html",
-   "sha": "3388f8bf75d3d50d66cff4dd7c62dab97e565727",
-   "size": 7018
+   "sha": "31717531c1a3b7462f66eb5f6d02a9a60d9f6e70",
+   "size": 11590
   },
   {
    "path": "roulette/recipes/u-sardinhas-assadas.html",
-   "sha": "b135d6596d7fe88aab8c33862127d87ce400c4c1",
-   "size": 7152
+   "sha": "bf8dfd11de93d60d9ceca2a3c83c0a8fe7b735c7",
+   "size": 12537
   },
   {
    "path": "roulette/recipes/u-sate-ayam.html",
-   "sha": "03a118e05ded347e6e3e267060dccc7907891c0e",
-   "size": 8093
+   "sha": "5e9dda745a12a3918520a076388d7f872afa7b25",
+   "size": 16350
   },
   {
    "path": "roulette/recipes/u-sauerbraten.html",
-   "sha": "8078b68456687df02500e4b654dff0162a0bee25",
-   "size": 8572
+   "sha": "0b5926beb4bd9d1c7038be7e4a417a33dc0bd622",
+   "size": 15808
   },
   {
    "path": "roulette/recipes/u-schwaebischer-kartoffelsalat.html",
-   "sha": "6fbff85c901ccb2b86e35ea18fa3ba47edd6e5aa",
-   "size": 7927
+   "sha": "c054b95c40f9da8a9342f6339ddb90f9b4f68b63",
+   "size": 12523
   },
   {
    "path": "roulette/recipes/u-seekh-kebab.html",
-   "sha": "a7cd2f493f04db05af7056aad05bd48be22ba90e",
-   "size": 7989
+   "sha": "7acf414cbf63a82ad5e51adec6038019f5e0e4d9",
+   "size": 16054
   },
   {
    "path": "roulette/recipes/u-shah-plov.html",
-   "sha": "f6d59137929a6683533ebc39db350a89ca3531b4",
-   "size": 8665
+   "sha": "3c7a960e63832d670f53eca06e3a162ae014b8ec",
+   "size": 13809
   },
   {
    "path": "roulette/recipes/u-shakshuka-tunisienne.html",
-   "sha": "8bc3c39d615c209b14b804cec97d88e17c99fb37",
-   "size": 8090
+   "sha": "29628523bc1b5554740792382777c6cb49d50c14",
+   "size": 13356
   },
   {
    "path": "roulette/recipes/u-shakshuka.html",
-   "sha": "7212784a91296107e17d5c7448b659d5f26090c2",
-   "size": 7679
+   "sha": "59645163a4b899ef93c51b05a08cea0d1c514851",
+   "size": 12454
   },
   {
    "path": "roulette/recipes/u-shan-noodles.html",
-   "sha": "c7e71a5d0910b66a8ae32cdd1fc793817c2066da",
-   "size": 7689
+   "sha": "4ea372ea10b33246ce157aa776b908957542a3ca",
+   "size": 12913
   },
   {
    "path": "roulette/recipes/u-shepherds-pie.html",
-   "sha": "dd0607b3625ece28e9d96b25f1a5b2b51db7683a",
-   "size": 7937
+   "sha": "00b36533d12ce81f5b25e50c30a5993bbd7b7f11",
+   "size": 13000
   },
   {
    "path": "roulette/recipes/u-shopska-salata.html",
-   "sha": "7bb0a63c0cce9cdfcff29e5f657237f4911580db",
-   "size": 6588
+   "sha": "ae421a2da825dc646f143aa33f2ed6dd751de075",
+   "size": 10958
   },
   {
    "path": "roulette/recipes/u-shorshe-ilish.html",
-   "sha": "6c8138241626f26ad64dcddb1a91489dfdd4f83d",
-   "size": 7415
+   "sha": "d95560c42e8d5c340924511f9987e2edd5edf408",
+   "size": 13038
   },
   {
    "path": "roulette/recipes/u-silpancho.html",
-   "sha": "acf22392820c86406e65ceac915b4ba0ff2a3785",
-   "size": 8177
+   "sha": "f6aa7a64ddf48379e3f3829e34df672784cb2342",
+   "size": 15249
   },
   {
    "path": "roulette/recipes/u-sinigang.html",
-   "sha": "10f96fb4864d0e2e8a4158cc2fb54262871bac2d",
-   "size": 8078
+   "sha": "7c7868dbe9655f87f51b8c4d0a0d6df0f0de3e34",
+   "size": 14581
   },
   {
    "path": "roulette/recipes/u-sklandrausis.html",
-   "sha": "cbc6ec1c6128b2b00d3452d1d84747a2379fe861",
-   "size": 8006
+   "sha": "ef5e0b62344d55d821b71225e5e440cde9964c2e",
+   "size": 12992
   },
   {
    "path": "roulette/recipes/u-skyr-with-berries.html",
-   "sha": "8aabfbe680a67042b18cfaac6a4eead0e5b5c899",
-   "size": 5710
+   "sha": "0329f9476c1cd3d0cb6a1021123adabf3c754beb",
+   "size": 8525
   },
   {
    "path": "roulette/recipes/u-smorrebrod.html",
-   "sha": "e0263dbbef4f4ff141e5a1e6a8cbacca2592b323",
-   "size": 7781
+   "sha": "6c4f37a583922ccee377524525c1d2cca51a6be8",
+   "size": 12150
   },
   {
    "path": "roulette/recipes/u-soda-bread.html",
-   "sha": "832db4a50a002a8703ad77cfc1df2b45d0072e85",
-   "size": 7743
+   "sha": "bbc001ecf08c6b438f60a282a5e75c54c432dc93",
+   "size": 12252
   },
   {
    "path": "roulette/recipes/u-solyanka.html",
-   "sha": "2f3a557d2cecbdbecada647504df1b55fd59eb6b",
-   "size": 8018
+   "sha": "4b3a7b4cc43812a134b34fd89797eb7ac55952bd",
+   "size": 15936
   },
   {
    "path": "roulette/recipes/u-sopa-de-caracol.html",
-   "sha": "61f6ed6c0a7303bafb4dbf0e0667c84d15114796",
-   "size": 8511
+   "sha": "271056d8dec094f961018eac3f27351d5f8d3c5d",
+   "size": 15677
   },
   {
    "path": "roulette/recipes/u-souvla.html",
-   "sha": "866cc2bea52990c21f747a1dbf5f2fb01434c905",
-   "size": 7081
+   "sha": "1bad2dd7d7a8398f67ca4341c33a451a26f66864",
+   "size": 12412
   },
   {
    "path": "roulette/recipes/u-spaghetti-carbonara.html",
-   "sha": "a001afb80ea05d8ec796de83310938b4613bc467",
-   "size": 8761
+   "sha": "8edb968cc0abb955a35200caae18dfc8ad35a39a",
+   "size": 13912
   },
   {
    "path": "roulette/recipes/u-spas.html",
-   "sha": "afe14e10a2099494f504cd04debb311f094c4cd1",
-   "size": 7971
+   "sha": "51ad022acfb4617ae7e8abd460435af0823f7721",
+   "size": 12815
   },
   {
    "path": "roulette/recipes/u-stamppot.html",
-   "sha": "af4c96af79d9d0252f62923784497751e6446472",
-   "size": 7458
+   "sha": "b3718f8684048c59e153f3f82d1a06f84fa65592",
+   "size": 11980
   },
   {
    "path": "roulette/recipes/u-stegt-flaesk.html",
-   "sha": "6a0b46360921a2082402d5236ef6e7b642f61c53",
-   "size": 7423
+   "sha": "3f5efcb45c2fcf0dfda8b2908bcd15604c7eac0f",
+   "size": 13376
   },
   {
    "path": "roulette/recipes/u-struklji.html",
-   "sha": "2c5ac8e44d596fff6b46e43e2b53478d321c5857",
-   "size": 8038
+   "sha": "0d1e7180b1e69ea92af8aed0cbdd00a2ba56b27f",
+   "size": 13089
   },
   {
    "path": "roulette/recipes/u-suya.html",
-   "sha": "a540aa05ff50aa2270f47f9b6b60429591101098",
-   "size": 7545
+   "sha": "e9e7eae685c88366a9e38939296ecd26d54bb5d8",
+   "size": 14955
   },
   {
    "path": "roulette/recipes/u-syrniki.html",
-   "sha": "d79948fd5cf838bc3e027757c41dcfc841636013",
-   "size": 6364
+   "sha": "d9be184126a8e5d7ac7fe3012cc257785d599e5c",
+   "size": 11833
   },
   {
    "path": "roulette/recipes/u-tabbouleh.html",
-   "sha": "bd8b0188088007410f0b460ac24907ce0c969695",
-   "size": 6864
+   "sha": "a41c49c9176e2da89e31db442eb92f17fa3c26cd",
+   "size": 10946
   },
   {
    "path": "roulette/recipes/u-tacos-al-pastor.html",
-   "sha": "a17bc07062d8440f9a3387ebf7566d5ac10be2d8",
-   "size": 8437
+   "sha": "8da79c959da15ef99893006954767a49598b6100",
+   "size": 16774
   },
   {
    "path": "roulette/recipes/u-tagine-de-poulet.html",
-   "sha": "55369d1b6dc1526380b56dd9cb95a4602516c42d",
-   "size": 7367
+   "sha": "e82047ff805695e0ee68d1d684d8d8c120268431",
+   "size": 13695
   },
   {
    "path": "roulette/recipes/u-tam-mak-hoong.html",
-   "sha": "17658dc612ec1d4e5a91935fc0df68a83d7d4dfb",
-   "size": 7396
+   "sha": "96097222aae91c4cb9cf80b2697f91270b5fabb1",
+   "size": 12026
   },
   {
    "path": "roulette/recipes/u-tamales-guatemaltecos.html",
-   "sha": "a7102213ea13f15973e1885cb07c5cb47c81290e",
-   "size": 7796
+   "sha": "2122dd37159e752b2ee10866465cd1c4057d3af9",
+   "size": 12810
   },
   {
    "path": "roulette/recipes/u-tarator.html",
-   "sha": "1cf6854b95bd39d799f9e76121614f1e4c67f841",
-   "size": 7292
+   "sha": "8732b7817a25547e013af4f9991fa5e3ce819ac7",
+   "size": 11453
   },
   {
    "path": "roulette/recipes/u-tavce-gravce.html",
-   "sha": "d10481098e9420bec8463f521c2779efbb7a0a43",
-   "size": 7432
+   "sha": "0909fa33225505dd40bc74cdd3458b16635e9cac",
+   "size": 12063
   },
   {
    "path": "roulette/recipes/u-tave-kosi.html",
-   "sha": "a9dc37c5dc687331051f4795759cc4f2faf0957f",
-   "size": 6801
+   "sha": "6d0aa068ad1e04e770a478729e0ddea2ba07910a",
+   "size": 10879
   },
   {
    "path": "roulette/recipes/u-thieboudienne.html",
-   "sha": "502ca3a6a7e52c14302e18eb38e6a49259380502",
-   "size": 8528
+   "sha": "4655d3c70efa7b186e971a43512c8606088b7272",
+   "size": 16094
   },
   {
    "path": "roulette/recipes/u-tigadegena.html",
-   "sha": "6bcd83942f9472a9b15cc187e8b63a3bf37c91be",
-   "size": 7560
+   "sha": "4d0c534946f0bb5e4e347c6946b7da1bd5f3c254",
+   "size": 12375
   },
   {
    "path": "roulette/recipes/u-torta-frita.html",
-   "sha": "00b5ce015ced860f79306761de9bc606668fb3ba",
-   "size": 6886
+   "sha": "4f4dd92dbf1b93431ede37c05bdb118238093e74",
+   "size": 12173
   },
   {
    "path": "roulette/recipes/u-tortilla-espanola.html",
-   "sha": "e05b0296294dd1eeaf162103ac577b39d61a1e76",
-   "size": 8043
+   "sha": "520ccfb9363456300272ba46c95ae266e67dbb3f",
+   "size": 13662
   },
   {
    "path": "roulette/recipes/u-tostones.html",
-   "sha": "ebcdfc508a00e13632a4808dda4f4b2b3624f5a5",
-   "size": 7340
+   "sha": "1d27a1a43cc1ade72aeb4c86d7c1ca49fea143af",
+   "size": 13368
   },
   {
    "path": "roulette/recipes/u-tourtiere.html",
-   "sha": "79ea435a61d3ee62b3341408aebbda834f712d11",
-   "size": 7655
+   "sha": "432875a13da2538d2cf3a7248c75bfb0733709f5",
+   "size": 12716
   },
   {
    "path": "roulette/recipes/u-varenyky-z-vyshnyamy.html",
-   "sha": "8b515bd8a51106374afc738b95a4b6dc84f9ac83",
-   "size": 7282
+   "sha": "0c7204bd9b3b6cff1f0feae35ac264ca9822e91f",
+   "size": 11798
   },
   {
    "path": "roulette/recipes/u-vepro-knedlo-zelo.html",
-   "sha": "5a67c1e2944021a77322fc4b1603c114118a5e13",
-   "size": 8101
+   "sha": "bfc88a5e3df1f087831d3e572d3ba0a3b2331d7f",
+   "size": 13015
   },
   {
    "path": "roulette/recipes/u-verivorst.html",
-   "sha": "6d8ad534c74dd1f2ec660101785f13f9f5a04c98",
-   "size": 7286
+   "sha": "2d8f5c226898e498855a32e8a21f13e4d34380ae",
+   "size": 11422
   },
   {
    "path": "roulette/recipes/u-vigoron.html",
-   "sha": "9ca5d24db7119da09e32bacedf67bed79eab7bc9",
-   "size": 7870
+   "sha": "7a84d51440a5df981d001488aa67ff21ec094dff",
+   "size": 14466
   },
   {
    "path": "roulette/recipes/u-vitumbua.html",
-   "sha": "10176bbc460580648387d3798936ff8ea2e10a7b",
-   "size": 7026
+   "sha": "ba9bb98fb31ef230975348069fadee43261213ba",
+   "size": 12580
   },
   {
    "path": "roulette/recipes/u-vori-vori.html",
-   "sha": "c2008b8d8c41d394df994df7a1daf7f51d6789b3",
-   "size": 7611
+   "sha": "a28975c5c6663f6e8e8c5078878658ceb82a0b20",
+   "size": 14374
   },
   {
    "path": "roulette/recipes/u-waakye.html",
-   "sha": "2823d25750fe224e2085345be957e0ff39fba265",
-   "size": 8356
+   "sha": "a81dccc89c2ba9fb3dc90ac3ed760f201ad585b8",
+   "size": 14894
   },
   {
    "path": "roulette/recipes/u-waterzooi.html",
-   "sha": "d331b552739fc1e29a051edb2fc31c4b396d79d4",
-   "size": 7946
+   "sha": "59aa48f7d2a92e91f0cc26d779bf1a9f61917b70",
+   "size": 13231
   },
   {
    "path": "roulette/recipes/u-wiener-schnitzel.html",
-   "sha": "81f867f6c7c56469310e076e8e24c40cf9470513",
-   "size": 7236
+   "sha": "e405890a6e6a19cb6b0be019c1b101ec0eeab328",
+   "size": 13115
   },
   {
    "path": "roulette/recipes/u-zagorski-strukli.html",
-   "sha": "e09ec0ceb11e293c3bdc0ecf6ff66b40cd34051f",
-   "size": 8169
+   "sha": "694778ddc4652df925177635d51a3da989215d26",
+   "size": 13101
   },
   {
    "path": "roulette/recipes/u-zanzibar-pilau.html",
-   "sha": "0497eb03b1c541d725ebe8b378916b66ebd84a5c",
-   "size": 7358
+   "sha": "31cd6ef29c2d99a30c0c60c55a3ffa634927d6ad",
+   "size": 12292
   },
   {
    "path": "roulette/recipes/u-zurek.html",
-   "sha": "2f770d745ed811c15c0015da49c48cd7d9cdf42d",
-   "size": 8296
+   "sha": "33fb437415a52bebaf3b2270a314e47a5c80d4b9",
+   "size": 15058
   },
   {
    "path": "roulette/salmon.webp",
@@ -3803,8 +3883,18 @@
   },
   {
    "path": "sitemap.xml",
-   "sha": "ae0be713bbcb74e79d2cd1f2fc27f131be21da90",
-   "size": 36135
+   "sha": "a112d20495a5243c08a69101d34250adfb6d48fb",
+   "size": 36389
+  },
+  {
+   "path": "vk-posts/2026-11-29-evening.html",
+   "sha": "8b9badb473476a81008e1110a66159d796897b96",
+   "size": 7008
+  },
+  {
+   "path": "vk-posts/2026-11-29-evening.jpg",
+   "sha": "0ca4e9e0deaf3191db728c8ca8bf5374dd20c307",
+   "size": 652078
   },
   {
    "path": "vk-posts/2026-11-29-morning.html",
@@ -3818,8 +3908,8 @@
   },
   {
    "path": "vk.xml",
-   "sha": "63f091038ab604ce5740d37b555638facaf1b71a",
-   "size": 20841
+   "sha": "eeb6c518183954bbe2b9810ba671ea629c74e441",
+   "size": 34982
   }
  ]
 }
