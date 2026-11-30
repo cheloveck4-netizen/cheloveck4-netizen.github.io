@@ -24,6 +24,9 @@ jobs:
     timeout-minutes: 18
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          # Serialized mirror jobs must start from the current public branch, not an older event SHA.
+          ref: main
       - run: python3 .github/scripts/journal_mirror_sync.py
       - name: Save verified public release
         run: |
