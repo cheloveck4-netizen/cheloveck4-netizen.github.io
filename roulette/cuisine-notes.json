@@ -1,0 +1,1055 @@
+{
+  "version": "14.3",
+  "method": "Редакционные подписи обозначают кулинарную традицию или стиль рецепта, а не исключительное право страны на его изобретение. Для современных и авторских рецептов используются нейтральные категории. Где имеется отдельный проверенный источник, он указан; прочие подписи являются редакционной классификацией.",
+  "recipes": [
+    {
+      "id": "berry",
+      "title": "Йогурт с ягодами",
+      "label": "Авторская кухня",
+      "basis": "editorial-original-or-journal"
+    },
+    {
+      "id": "omelet",
+      "title": "Омлет с помидором",
+      "label": "Авторская кухня",
+      "basis": "editorial-original-or-journal"
+    },
+    {
+      "id": "toast",
+      "title": "Творожные тосты",
+      "label": "Авторская кухня",
+      "basis": "editorial-original-or-journal"
+    },
+    {
+      "id": "soup",
+      "title": "Тыквенный суп-пюре",
+      "label": "Авторская кухня",
+      "basis": "editorial-original-or-journal"
+    },
+    {
+      "id": "perlotto",
+      "title": "Перловка с курицей и грибами",
+      "label": "Авторская кухня",
+      "basis": "editorial-original-or-journal"
+    },
+    {
+      "id": "lentil",
+      "title": "Чечевица с овощами",
+      "label": "Авторская кухня",
+      "basis": "editorial-original-or-journal"
+    },
+    {
+      "id": "salmon",
+      "title": "Тёплый салат с лососем, киноа и авокадо",
+      "label": "Авторская кухня",
+      "basis": "editorial-original-or-journal"
+    },
+    {
+      "id": "chicken",
+      "title": "Курица с гречкой и овощами",
+      "label": "Авторская кухня",
+      "basis": "editorial-original-or-journal"
+    },
+    {
+      "id": "beans",
+      "title": "Картофель с фасолью и зеленью",
+      "label": "Авторская кухня",
+      "basis": "editorial-original-or-journal"
+    },
+    {
+      "id": "u-syrniki",
+      "title": "Сырники",
+      "label": "Восточноевропейская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-varenyky-z-vyshnyamy",
+      "title": "Вареники с вишней",
+      "label": "Украинская кухня",
+      "basis": "web-and-recipe",
+      "source": "https://visitkyiv.com/food-and-drinks/guide-to-ukrainian-cuisine/"
+    },
+    {
+      "id": "u-laksa-lemak",
+      "title": "Рисовая лапша с креветками в кокосовом бульоне",
+      "label": "Перанаканская кухня",
+      "basis": "web-and-recipe",
+      "source": "https://www.roots.gov.sg/ich-landing/ich/peranakan-cuisine-in-singapore"
+    },
+    {
+      "id": "u-callaloo",
+      "title": "Карибский суп из зелени и бамии",
+      "label": "Карибская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-samlor-korko",
+      "title": "Камбоджийский суп со свининой и рисом",
+      "label": "Камбоджийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-romazava",
+      "title": "Мадагаскарское рагу с мясом и зеленью",
+      "label": "Мадагаскарская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-begova-corba",
+      "title": "Боснийский суп с курицей и бамией",
+      "label": "Боснийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-vori-vori",
+      "title": "Куриный суп с кукурузными клёцками",
+      "label": "Парагвайская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-kufta-bozbash",
+      "title": "Азербайджанский суп с фрикадельками",
+      "label": "Азербайджанская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-jota",
+      "title": "Густой суп с фасолью и копчёностями",
+      "label": "Кухня Триеста и Словении",
+      "basis": "web-and-recipe",
+      "source": "https://www.turismofvg.it/en/food-and-wine/typical-products/jota-from-trieste"
+    },
+    {
+      "id": "u-sancocho-panameno",
+      "title": "Панамский куриный суп с ямсом",
+      "label": "Панамская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-mohinga",
+      "title": "Бирманский рыбный суп с рисовой лапшой",
+      "label": "Кухня Мьянмы",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-borscht",
+      "title": "Борщ с говядиной",
+      "label": "Украинская кухня",
+      "basis": "web-and-recipe",
+      "source": "https://ich.unesco.org/en/USL/culture-of-ukrainian-borscht-cooking-01852"
+    },
+    {
+      "id": "u-kak-ik",
+      "title": "Гватемальский суп с индейкой и чили",
+      "label": "Гватемальская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-beef-stroganoff",
+      "title": "Бефстроганов",
+      "label": "Русская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-tamales-guatemaltecos",
+      "title": "Гватемальские тамалес со свининой",
+      "label": "Гватемальская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-ohn-no-khao-swe",
+      "title": "Бирманская лапша с курицей и кокосовым молоком",
+      "label": "Кухня Мьянмы",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-solyanka",
+      "title": "Сборная мясная солянка",
+      "label": "Русская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-lahpet-thoke",
+      "title": "Бирманский салат с чайными листьями",
+      "label": "Кухня Мьянмы",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-schwaebischer-kartoffelsalat",
+      "title": "Швабский картофельный салат",
+      "label": "Швабская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-larb-lao",
+      "title": "Лаосский салат со свининой и лаймом",
+      "label": "Лаосская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-tam-mak-hoong",
+      "title": "Лаосский салат из зелёной папайи",
+      "label": "Лаосская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-chakka",
+      "title": "Таджикская закуска из катыка с зеленью",
+      "label": "Таджикская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-croquetas-de-jamon",
+      "title": "Крокеты с хамоном",
+      "label": "Испанская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-suya",
+      "title": "Говяжьи шашлычки с арахисом и специями",
+      "label": "Западноафриканская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-muhammara",
+      "title": "Закуска из печёного перца с орехами",
+      "label": "Левантийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-buffalo-wings",
+      "title": "Куриные крылья баффало",
+      "label": "Американская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-torta-frita",
+      "title": "Уругвайские жареные лепёшки",
+      "label": "Уругвайская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-mapo-tofu",
+      "title": "Тофу со свининой по-сычуаньски",
+      "label": "Сычуаньская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-ema-datshi",
+      "title": "Тушёный острый перец с сыром по-бутански",
+      "label": "Бутанская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-kottu-roti",
+      "title": "Рубленые лепёшки с курицей и овощами",
+      "label": "Кухня Шри-Ланки",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-char-kway-teow",
+      "title": "Жареная рисовая лапша с креветками",
+      "label": "Малайзийско-сингапурская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-moules-marinieres",
+      "title": "Мидии в белом вине",
+      "label": "Французская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-katsudon",
+      "title": "Рис со свиной отбивной и яйцом",
+      "label": "Японская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-draniki",
+      "title": "Драники",
+      "label": "Белорусская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-dal-tadka",
+      "title": "Индийская чечевица с пряной заправкой",
+      "label": "Индийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-chapli-kebab",
+      "title": "Пакистанские котлеты с томатами и пряностями",
+      "label": "Пакистанская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-cevapi",
+      "title": "Балканские колбаски из фарша на гриле",
+      "label": "Балканская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-kurutob",
+      "title": "Таджикская лепёшка с курутом и овощами",
+      "label": "Таджикская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-chivito",
+      "title": "Уругвайский сэндвич с говядиной",
+      "label": "Уругвайская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-shorshe-ilish",
+      "title": "Рыба в горчичном соусе по-бенгальски",
+      "label": "Бенгальская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-tacos-al-pastor",
+      "title": "Тако со свининой и ананасом",
+      "label": "Мексиканская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-kaesespaetzle",
+      "title": "Яичные клёцки с сыром и жареным луком",
+      "label": "Альпийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-stamppot",
+      "title": "Картофельное пюре с капустой и колбасой",
+      "label": "Нидерландская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-silpancho",
+      "title": "Боливийская отбивная с рисом и яйцом",
+      "label": "Боливийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-kacamak",
+      "title": "Кукурузная каша с картофелем и сыром",
+      "label": "Балканская кухня",
+      "basis": "web-and-recipe",
+      "source": "https://www.culinapedia.com/en/p/kachamak.html"
+    },
+    {
+      "id": "u-shan-noodles",
+      "title": "Шанская рисовая лапша с курицей",
+      "label": "Шанская кухня (Мьянма)",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-frango-piri-piri",
+      "title": "Курица пири-пири",
+      "label": "Португало-африканская кухня",
+      "basis": "web-and-recipe",
+      "source": "https://goa-tourism.com/food/know-your-favourite-dishes/"
+    },
+    {
+      "id": "u-bun-cha",
+      "title": "Свинина на гриле с рисовой вермишелью",
+      "label": "Вьетнамская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-crni-rizot",
+      "title": "Чёрное ризотто с каракатицей",
+      "label": "Адриатическая кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-momo",
+      "title": "Непальские пельмени на пару",
+      "label": "Гималайская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-lahmacun",
+      "title": "Турецкая лепёшка с бараниной и томатами",
+      "label": "Турецкая кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-hainanese-chicken-rice",
+      "title": "Хайнаньский рис с курицей",
+      "label": "Кухня Юго-Восточной Азии",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-pelau",
+      "title": "Карибский рис с курицей и голубиным горохом",
+      "label": "Кухня Тринидада и Тобаго",
+      "basis": "web-and-recipe",
+      "source": "https://visittobago.gov.tt/chicken-pelau"
+    },
+    {
+      "id": "u-bobotie",
+      "title": "Южноафриканская мясная запеканка",
+      "label": "Южноафриканская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-poulet-moambe",
+      "title": "Курица в пальмовом соусе моамбе",
+      "label": "Кухня Центральной Африки",
+      "basis": "web-and-recipe",
+      "source": "https://visiterafriqueunie.com/en/recipes/moambe-chicken-recipe-dr-congo/"
+    },
+    {
+      "id": "u-tagine-de-poulet",
+      "title": "Тажин с курицей и лимоном",
+      "label": "Марокканская кухня",
+      "basis": "web-and-recipe",
+      "source": "https://marokkanisch.com/en/recipes/tagine-of-free-range-chicken-with-olives-and-preserved-lemon/"
+    },
+    {
+      "id": "u-kibbeh-bil-sanieh",
+      "title": "Мясная запеканка с булгуром и орехами",
+      "label": "Левантийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-cepelinai",
+      "title": "Литовские картофельные клёцки со свининой",
+      "label": "Литовская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-zanzibar-pilau",
+      "title": "Занзибарский плов с говядиной",
+      "label": "Занзибарская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-masgouf",
+      "title": "Карп на гриле по-иракски",
+      "label": "Иракская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-pelmeni",
+      "title": "Пельмени",
+      "label": "Русская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-kabsa",
+      "title": "Аравийский рис с курицей и сушёным лаймом",
+      "label": "Кухня Аравийского полуострова",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-fattet-hummus",
+      "title": "Ливанский нут с питой и йогуртом",
+      "label": "Ливанская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-tourtiere",
+      "title": "Квебекский пирог с мясом и картофелем",
+      "label": "Квебекская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-moussaka",
+      "title": "Греческая мусака с баклажанами",
+      "label": "Греческая кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-nyama-choma",
+      "title": "Козлятина на гриле по-кенийски",
+      "label": "Кенийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-ravitoto",
+      "title": "Мадагаскарская свинина с листьями маниока",
+      "label": "Мадагаскарская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-tigadegena",
+      "title": "Малийское мясное рагу с арахисом",
+      "label": "Малийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-mantu-afghan",
+      "title": "Афганские манты с говядиной",
+      "label": "Афганская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-ghapama",
+      "title": "Армянская тыква с рисом и сухофруктами",
+      "label": "Армянская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-flia",
+      "title": "Слоёный блинный пирог со сметаной",
+      "label": "Албанская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-lu-rou-fan",
+      "title": "Тайваньский рис с тушёной свининой",
+      "label": "Тайваньская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-lagman",
+      "title": "Лагман",
+      "label": "Среднеазиатская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-saltah",
+      "title": "Йеменское рагу с бараниной и пажитником",
+      "label": "Йеменская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-maqluba",
+      "title": "Рис с курицей и овощами слоями",
+      "label": "Левантийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-maltese-rabbit-stew",
+      "title": "Кролик по-мальтийски",
+      "label": "Мальтийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-judd-mat-gaardebounen",
+      "title": "Копчёная свиная шейка с бобами",
+      "label": "Люксембургская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-tavce-gravce",
+      "title": "Запечённая фасоль по-македонски",
+      "label": "Кухня Северной Македонии",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-thieboudienne",
+      "title": "Сенегальский рис с рыбой и овощами",
+      "label": "Сенегальская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-souvla",
+      "title": "Кипрская свинина на шампурах",
+      "label": "Кипрская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-jerk-chicken",
+      "title": "Ямайская курица с острым маринадом",
+      "label": "Ямайская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-farikal",
+      "title": "Баранина с капустой по-норвежски",
+      "label": "Норвежская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-couscous-algerien",
+      "title": "Алжирский кускус",
+      "label": "Алжирская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-irish-stew",
+      "title": "Ирландское рагу с бараниной и картофелем",
+      "label": "Ирландская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-fesenjan",
+      "title": "Персидское рагу из птицы с гранатом и орехами",
+      "label": "Иранская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-hangi-style-chicken",
+      "title": "Курица с бататом и овощами по-маорийски",
+      "label": "Кухня маори (адаптация)",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-risotto-alla-milanese",
+      "title": "Ризотто по-милански",
+      "label": "Итальянская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-gong-bao-chicken",
+      "title": "Сычуаньская курица с арахисом",
+      "label": "Сычуаньская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-sate-ayam",
+      "title": "Куриные шашлычки с арахисовым соусом",
+      "label": "Индонезийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-gyudon",
+      "title": "Японский рис с говядиной и луком",
+      "label": "Японская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-pad-krapow-moo",
+      "title": "Жареная свинина с тайским базиликом",
+      "label": "Тайская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-stegt-flaesk",
+      "title": "Датская свиная грудинка с соусом из петрушки",
+      "label": "Датская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-murgh-makhani",
+      "title": "Индийская курица в сливочно-томатном соусе",
+      "label": "Индийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-seekh-kebab",
+      "title": "Пакистанские кебабы из говядины",
+      "label": "Пакистанская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-bhuna-khichuri",
+      "title": "Бенгальский рис с машем и специями",
+      "label": "Бенгальская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-chiles-en-nogada",
+      "title": "Перец поблано, фаршированный сыром",
+      "label": "Мексиканская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-kedjenou",
+      "title": "Курица с баклажанами по-ивуарийски",
+      "label": "Кухня Кот-д’Ивуара",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-sauerbraten",
+      "title": "Маринованная говядина по-рейнски",
+      "label": "Рейнская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-pique-macho",
+      "title": "Боливийская говядина с картофелем и сосисками",
+      "label": "Боливийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-shepherds-pie",
+      "title": "Пастуший пирог",
+      "label": "Британская и ирландская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-lok-lak",
+      "title": "Камбоджийская говядина с лаймом",
+      "label": "Камбоджийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-galbijjim",
+      "title": "Корейские тушёные говяжьи рёбра",
+      "label": "Корейская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-coq-au-vin",
+      "title": "Курица в красном вине с грибами",
+      "label": "Французская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-chakhokhbili",
+      "title": "Чахохбили с помидорами и зеленью",
+      "label": "Грузинская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-dal-bhat",
+      "title": "Непальский рис с пряной чечевицей",
+      "label": "Непальская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-iskender-kebab",
+      "title": "Баранина на лепёшке с томатами и йогуртом",
+      "label": "Турецкая кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-chilli-crab",
+      "title": "Краб в соусе чили",
+      "label": "Сингапурская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-liboke-de-poisson",
+      "title": "Рыба, запечённая в банановом листе",
+      "label": "Кухня Центральной Африки",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-pastilla",
+      "title": "Марокканский слоёный пирог с курицей",
+      "label": "Марокканская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "u-ratatouille",
+      "title": "Рататуй",
+      "label": "Провансальская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-batoane-coapte-de-ovaz-cu-scortisoara-si-mere",
+      "title": "Овсяные квадратики с яблоком и корицей",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-paine-aromata-de-banane-cu-ovaz",
+      "title": "Банановый хлеб с овсом и грецкими орехами",
+      "label": "Американская кухня (вариация)",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-bol-cremos-de-smoothie-cu-fructe-de-padure",
+      "title": "Густой ягодный смузи с бананом",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-terci-rece-de-ovaz-cu-fructe-de-padure-si-seminte-de-chia",
+      "title": "Ночная овсянка с ягодами и чиа",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-briose-pufoase-cu-afine-si-fulgi-de-ovaz",
+      "title": "Овсяные кексы с черникой",
+      "label": "Американская кухня (вариация)",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-clatite-din-faina-de-hrisca-cu-mere-coapte",
+      "title": "Гречневые блины с печёными яблоками",
+      "label": "Европейская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-clatita-la-cuptor-dutch-baby-cu-lamaie-si-fructe",
+      "title": "Пышный блин из духовки с ягодами",
+      "label": "Американская кухня",
+      "basis": "web-and-recipe",
+      "source": "https://www.atlasobscura.com/foods/dutch-baby-pancake-seattle"
+    },
+    {
+      "id": "g-clatite-americane-pufoase-cu-iaurt",
+      "title": "Панкейки на йогурте",
+      "label": "Американская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-clatite-fragede-cu-ricotta-si-lamaie",
+      "title": "Лимонные панкейки с рикоттой",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-clatite-pufoase-de-ovaz-cu-banane",
+      "title": "Овсяные оладьи с бананом",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-budinca-cremoasa-de-chia-cu-capsuni",
+      "title": "Чиа-пудинг с клубникой",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-clatite-aurii-cu-piure-de-cartof-dulce-si-scortisoara",
+      "title": "Оладьи из батата с корицей",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-vafe-aurii-din-faina-integrala-cu-fructe",
+      "title": "Цельнозерновые вафли с ягодами",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-terci-cald-de-ovaz-cu-mere-si-scortisoara",
+      "title": "Тёплая овсянка с яблоком и корицей",
+      "label": "Европейская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-gris-cu-lapte-si-sirop-de-fructe-de-padure",
+      "title": "Манная каша с ягодным компотом",
+      "label": "Европейская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-mamaliga-cremoasa-cu-ciuperci-sotate",
+      "title": "Полента с обжаренными грибами",
+      "label": "Кухня Румынии и Молдовы",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-omleta-pufoasa-cu-ciuperci-si-patrunjel",
+      "title": "Омлет с грибами и петрушкой",
+      "label": "Европейская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-frittata-cu-rosii-si-busuioc",
+      "title": "Запечённый омлет с черри и базиликом",
+      "label": "Итальянская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-quiche-fara-aluat-cu-spanac-si-branza-feta",
+      "title": "Запеканка со шпинатом и фетой",
+      "label": "Средиземноморская кухня (вариация)",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-turkish-borek-crispy-cheese-spinach-phyllo",
+      "title": "Слоёный пирог со шпинатом и сыром",
+      "label": "Турецкая кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-british-bubble-and-squeak-crispy-potato-cabbage",
+      "title": "Жареная лепёшка из картофеля и капусты",
+      "label": "Британская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-scones-fragede-cu-merisoare-si-coaja-de-portocala",
+      "title": "Песочные булочки с клюквой и апельсином",
+      "label": "Британская кухня (вариация)",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-desert-copt-de-piersici-si-afine",
+      "title": "Персики и черника под овсяной крошкой",
+      "label": "Британская кухня (вариация)",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-budinca-exotica-de-chia-cu-mango-si-lapte-de-cocos",
+      "title": "Кокосовый чиа-пудинг с манго",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-budinca-fina-de-ciocolata-cu-seminte-de-chia",
+      "title": "Шоколадный чиа-пудинг",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-chec-moale-de-dovlecei-cu-picaturi-de-ciocolata",
+      "title": "Кекс с кабачком и шоколадом",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-briose-sanatoase-cu-piure-de-mere-si-ovaz",
+      "title": "Яблочные кексы с овсяными хлопьями",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-orez-cu-lapte-la-cuptor-cu-scortisoara",
+      "title": "Рисовый пудинг с корицей",
+      "label": "Европейская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-clatite-gratinate-umplute-cu-branza-dulce-si-stafide",
+      "title": "Блинчики с творогом и изюмом",
+      "label": "Восточноевропейская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-spanish-torrijas-de-leche-cinnamon-caramelized-toast",
+      "title": "Испанские сладкие гренки с корицей",
+      "label": "Испанская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-british-crumpets-traditional-yeasted-griddle-honeycomb",
+      "title": "Английские дрожжевые оладьи",
+      "label": "Британская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-chinese-scallion-pancakes-cong-you-bing-crispy-flaky",
+      "title": "Слоёная лепёшка с зелёным луком",
+      "label": "Китайская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-levantine-fatteh-crispy-pita-chickpeas-yogurt",
+      "title": "Нут с хрустящим лавашем и йогуртом",
+      "label": "Левантийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-parfait-racoros-cu-iaurt-grecesc-miere-si-granola",
+      "title": "Йогурт слоями с ягодами и гранолой",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-papanasi-fierti-din-branza-de-vaci-cu-pesmet",
+      "title": "Румынские творожные клёцки в сухарях",
+      "label": "Румынская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-oua-jumari-pufoase-cu-rosii-cherry-si-cepsoara",
+      "title": "Яичница-болтунья с черри и зеленью",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-alivenci-moldovenesti-malai-branza-smantana",
+      "title": "Кукурузная запеканка с творогом",
+      "label": "Кухня исторической Молдавии",
+      "basis": "web-and-recipe",
+      "source": "https://moldova.be/en/dishes-and-wines/alivenci/"
+    },
+    {
+      "id": "g-arabic-balila-warm-cumin-chickpeas-lemon-garlic",
+      "title": "Нут с лимоном и зирой",
+      "label": "Левантийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-pide-spinach-feta-turkish-boat-flatbread",
+      "title": "Турецкая лепёшка со шпинатом и фетой",
+      "label": "Турецкая кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-moroccan-baghrir-thousand-hole-spongy-semolina-pancakes",
+      "title": "Марокканские дрожжевые блинчики",
+      "label": "Марокканская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-coltunasi-cu-branza-dulce-si-smantana",
+      "title": "Молдавские вареники с творогом",
+      "label": "Молдавская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-romanian-placinta-pe-lespede-cu-varza-calita-ardeleneasca",
+      "title": "Лепёшка с тушёной капустой",
+      "label": "Трансильванская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-italian-torta-pasqualina-flaky-chard-ricotta-pie",
+      "title": "Пирог с мангольдом, рикоттой и яйцами",
+      "label": "Лигурийская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-moroccan-ktefa-pastilla-au-lait-crispy-warka-almond-orange-blossom",
+      "title": "Слоёный десерт с молочным кремом и миндалём",
+      "label": "Марокканская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-prajitura-aurie-de-malai-cu-afine-la-tigaie",
+      "title": "Кукурузный пирог с черникой",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-scotch-eggs-crispy-baked-sausage-panko",
+      "title": "Яйца по-шотландски в духовке",
+      "label": "Британская кухня (вариация)",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-persian-sholeh-zard-saffron-rosewater-rice-pudding",
+      "title": "Персидский рисовый пудинг с шафраном",
+      "label": "Иранская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-british-traditional-scones-clotted-cream-jam",
+      "title": "Английские булочки с джемом",
+      "label": "Британская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-budinca-aromatica-la-cuptor-din-paine-si-banane",
+      "title": "Хлебный пудинг с бананом",
+      "label": "Современная международная кухня",
+      "basis": "non-national-contemporary-recipe"
+    },
+    {
+      "id": "g-british-bread-and-butter-pudding-raisins-vanilla",
+      "title": "Хлебный пудинг с изюмом",
+      "label": "Британская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-cornbread-skillet-golden-honey-southern",
+      "title": "Кукурузный хлеб с мёдом",
+      "label": "Кухня юга США",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-placinta-dobrogeana-cu-telemea-si-iaurt",
+      "title": "Слоёный пирог с брынзой и йогуртом",
+      "label": "Добруджанская кухня",
+      "basis": "editorial-culinary-classification"
+    },
+    {
+      "id": "g-pasca-dulce-cu-branza-de-vaci-si-stafide",
+      "title": "Творожный пирог с изюмом",
+      "label": "Румынско-молдавская кухня",
+      "basis": "editorial-culinary-classification"
+    }
+  ]
+}
