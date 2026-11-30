@@ -244,6 +244,19 @@ def sync():
     if len(incoming)!=home["size"] or sha(incoming)!=home["sha"]:
         raise RuntimeError("Homepage preflight hash mismatch")
     guard_homepage((ROOT/"index.html").read_bytes(), incoming)
+    # Do not let an older journal release restore a retired channel address.
+    # Check only the three navigation pages; historical articles retain their original content.
+    old_max = b"https://max.ru/id450400447149_biz"
+    new_max = b"https://max.ru/channel_id450400447149_biz"
+    for path in ("index.html", "max.html", "media.html"):
+        entry = next((e for e in current["files"] if e["path"] == path), None)
+        if entry is None:
+            raise RuntimeError("Missing MAX navigation page: " + path)
+        data = incoming if path == "index.html" else get(path, entry["size"], release)
+        if len(data) != entry["size"] or sha(data) != entry["sha"]:
+            raise RuntimeError("MAX navigation preflight hash mismatch: " + path)
+        if old_max in data or new_max not in data:
+            raise RuntimeError("Journal MAX navigation is stale: " + path + "; rebuild canonical source")
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         results=list(pool.map(copy,current["files"]))
     marker()
