@@ -589,6 +589,39 @@ main .hero-grid .journal-vitrine:focus-visible,.hero-copy .home-library-entry:fo
  .hero-copy>.home-library-entry.home-accent-entered .home-library-books img{animation:none!important}
 }
 
+
+/* HOME-ACCENTS-V2 — library typography, rose-and-wine accents, 10s portrait pullback. */
+:root{--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;--home-wine:#681a30;--home-gold:#b58a54;--home-button:radial-gradient(ellipse at 20% 0%,#b8788860,transparent 65%),linear-gradient(145deg,#943d58,#682139)}
+body{font-family:var(--sans);color:#403039}
+.site-header{background:linear-gradient(110deg,#fff8f4,#fffaf5 65%,#f2e3e3);border-bottom-color:#d6b9aa}
+.logo-copy strong{color:#692b40;font-weight:500;letter-spacing:-.03em}
+main .hero-copy h1,main .section-intro h2,main .section-title,main .rules-wrap h2,main .contact h2{font-family:var(--serif);font-weight:500;letter-spacing:-.035em}
+main .hero-copy h1,main .section-intro h2,main .section-title,main .rules-wrap h2{color:#672b3e}
+main .hero-copy h1 em{color:#8f4660}
+main .hero-lead,main .section-intro p,main .about-text{color:#59454e}
+main .hero{background:radial-gradient(ellipse at 9% 12%,#fff5e9 0%,transparent 55%),radial-gradient(ellipse at 95% 24%,#edc3cb99 0%,transparent 70%),linear-gradient(125deg,#fff8f4,#f8e9e9 60%,#f0d8dd)}
+main .hero-visual .portrait-frame{border-color:#fffaf3d9;box-shadow:0 16px 42px #85566d25,0 0 0 1px #cba78375}
+main .hero-visual .portrait-frame::after{border-color:#fff4dbb8}
+main #portrait:not(.has-error)>img{transform-origin:50% 25%;animation:home-portrait-pullback-v2 10s cubic-bezier(.22,.52,.33,1) both;will-change:transform}
+@keyframes home-portrait-pullback-v2{from{transform:scale(1.34);opacity:1}to{transform:scale(1);opacity:1}}
+main .hero-ctas>a.button:not(.secondary),main .hero-copy .home-library-action,main .hero-grid .journal-vitrine .vitrine-action,body .mobile-cta,.site-header .head-cta{
+ background:var(--home-button);color:#fff8ee;border:1px solid #c9a477;box-shadow:inset 0 1px 0 #fff0d06b,0 4px 11px #69283d30;font-family:var(--sans);font-weight:700;letter-spacing:.01em
+}
+main .hero-ctas>a.button:not(.secondary):hover,main .hero-copy .home-library-entry:hover .home-library-action,main .hero-grid .journal-vitrine:hover .vitrine-action,body .mobile-cta:hover,.site-header .head-cta:hover{background:radial-gradient(ellipse at 20% 0%,#c7879460,transparent 65%),linear-gradient(145deg,#8b304b,#60182e);color:#fff8ee}
+main .hero-ctas>a.button.secondary{color:#713149;background:linear-gradient(145deg,#fffaf5,#f7e7e5);border-color:#d0aa9a;font-weight:650}
+main .hero-ctas>a.button.secondary:hover{background:#fff7ee;color:#681a30}
+main .hero-copy>.home-library-entry,main .hero-grid .journal-vitrine,html[data-journal-design="b"] main .hero-grid .journal-vitrine{
+ background:radial-gradient(ellipse at 87% 15%,#fbead6b8,transparent 73%),linear-gradient(135deg,#fffaf6,#f6e5e5 58%,#ebcdd2);border-color:#cba581;box-shadow:inset 0 0 0 2px #fffaf5ac,0 5px 16px #80536720;color:#682b40
+}
+main .hero-copy .home-library-copy strong,main .hero-grid .journal-vitrine .vitrine-copy strong{font-family:var(--serif);color:#682b40;letter-spacing:-.025em;font-weight:500}
+main .hero-copy .home-library-kicker,main .hero-grid .journal-vitrine .vitrine-kicker{color:#805362}
+main .hero-copy .home-library-desc{color:#604650}
+main .price-card:not(.featured),main .problem,main .step,main .faq,main .rule{background:linear-gradient(140deg,#fffdf9,#fbefed);border-color:#e4cec3}
+main .problem h3,main .price-card:not(.featured) h3,main .step h3{color:#6b3246}
+main .price-card:not(.featured) .button:not(.secondary),main .contact-panel .button:not(.secondary){background:var(--home-button);color:#fff8ee;border-color:#c9a477}
+main .price-card .button.secondary,main .contact-panel .button.secondary{color:#713149;border-color:#d0aa9a;background:linear-gradient(145deg,#fffaf5,#f7e7e5)}
+@media(prefers-reduced-motion:reduce){main #portrait:not(.has-error)>img{animation:none!important;transform:none!important;will-change:auto}}
+
 </style>
   <!-- Yandex.Metrika: сохранён исходный счётчик владельца -->
   <script>
@@ -608,6 +641,7 @@ main .hero-grid .journal-vitrine:focus-visible,.hero-copy .home-library-entry:fo
 <meta name="twitter:title" content="Наталья Чернова — здоровье, питание и 300 рецептов">
 <meta name="twitter:description" content="Кулинарная рулетка, авторский журнал, индивидуальные программы питания и консультации врача.">
 <meta name="twitter:image" content="https://xn--c1ajamhiblrj0b.online/images/homepage-open-graph-2026-11-28.png">
+<meta name="home-accents-build" content="HOME-ACCENTS-V2-2026-12-01">
 </head>
 <body>
   <noscript><div><img src="https://mc.yandex.ru/watch/106963668" alt="" style="position:absolute;left:-9999px"></div></noscript>
@@ -851,5 +885,6 @@ main .hero-grid .journal-vitrine:focus-visible,.hero-copy .home-library-entry:fo
   </script>
 <script src="/assets/living-luxury.js" defer></script>
 <script id="home-accents-v1-motion">(function(){var el=document.querySelector('.home-library-entry');if(!el||!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){el.classList.add('home-accent-entered');obs.disconnect()}})},{threshold:.35});obs.observe(el)})();</script>
+<script id="home-portrait-v2-motion">(function(){var p=document.querySelector('#portrait>img');if(!p)return;p.addEventListener('animationend',function(e){if(e.animationName==='home-portrait-pullback-v2')p.style.willChange='auto';});})();</script>
 </body>
 </html>
