@@ -537,7 +537,7 @@ footer .footer-links a{color:#f5e1e5}
 .hero-copy .home-library-kicker{color:#956b6c;font-size:10px;letter-spacing:.085em}
 .hero-copy .home-library-copy strong{color:#653349;font:500 clamp(23px,3vw,30px)/1.07 var(--serif);letter-spacing:-.03em}
 .hero-copy .home-library-desc{color:#6b535d;font-size:13px;line-height:1.32}
-.hero-copy .home-library-action,.hero-grid .journal-vitrine .vitrine-action{
+.hero-copy .home-library-action,main .hero-grid .journal-vitrine .vitrine-action{
  position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;justify-self:start;gap:7px;min-height:38px;
  padding:7px 12px;margin:3px 0 0;border:1px solid #d0a47d;border-radius:12px;background:radial-gradient(ellipse at 30% 0%,#db98a950,transparent 75%),linear-gradient(145deg,#a75c78,#85415d);
  color:#fffaf6;font:700 12px/1.2 var(--sans);white-space:nowrap;box-shadow:inset 0 1px 1px #ffe5d9a0,0 3px 7px #87526b24
@@ -552,40 +552,40 @@ footer .footer-links a{color:#f5e1e5}
 .hero-copy>.home-library-entry.home-accent-entered .home-library-books img:last-child{animation:home-accent-book-front 2.8s cubic-bezier(.22,.61,.36,1) both}
 @keyframes home-accent-book-back{0%,100%{transform:rotate(9deg)}45%,65%{transform:translateX(5%) translateY(-3%) rotate(14deg)}}
 @keyframes home-accent-book-front{0%,100%{transform:rotate(-8deg)}45%,65%{transform:translateX(-4%) translateY(-4%) rotate(-12deg)}}
-.hero-grid .journal-vitrine,html[data-journal-design="b"] .hero-grid .journal-vitrine{
+main .hero-grid .journal-vitrine,html[data-journal-design="b"] main .hero-grid .journal-vitrine{
  grid-template-columns:minmax(0,1fr) clamp(120px,30%,162px);gap:10px;min-height:0;
  padding:13px 15px;border-radius:16px;border:1px solid #cba782;color:#653349;
  background:radial-gradient(ellipse at 83% 30%,#fff5edc7,transparent 72%),linear-gradient(135deg,#fff9f6 0%,#f6e5e5 57%,#e8c5ce);
  box-shadow:inset 0 0 0 2px #fffaf5b0,0 6px 16px #80536720;
  transition:box-shadow .45s ease,transform .45s cubic-bezier(.22,.61,.36,1)
 }
-.hero-grid .journal-vitrine::before{inset:3px;border-radius:13px;box-shadow:inset 0 0 8px #d5ac6d28}
-.hero-grid .journal-vitrine .vitrine-copy{gap:5px;min-width:0}
-.hero-grid .journal-vitrine .vitrine-kicker{font-size:10px;line-height:1.25;color:#956b6c;letter-spacing:.07em}
-.hero-grid .journal-vitrine .vitrine-copy strong{font:500 clamp(23px,3vw,30px)/1.07 var(--serif);letter-spacing:-.03em;color:#653349}
-.hero-grid .journal-vitrine .vitrine-covers{width:100%;padding-inline:6px 10px;align-self:center}
-.hero-grid .journal-vitrine .vitrine-covers img{width:120%;border-radius:4px;box-shadow:0 6px 11px #56354340}
-.hero-grid .journal-vitrine .vitrine-action::after{animation-duration:3.5s}
-.hero-grid .journal-vitrine:focus-visible,.hero-copy .home-library-entry:focus-visible,.hero-ctas>a.button:focus-visible{outline:2px solid #90526c;outline-offset:3px}
+main .hero-grid .journal-vitrine::before{inset:3px;border-radius:13px;box-shadow:inset 0 0 8px #d5ac6d28}
+main .hero-grid .journal-vitrine .vitrine-copy{gap:5px;min-width:0}
+main .hero-grid .journal-vitrine .vitrine-kicker{font-size:10px;line-height:1.25;color:#956b6c;letter-spacing:.07em}
+main .hero-grid .journal-vitrine .vitrine-copy strong{font:500 clamp(23px,3vw,30px)/1.07 var(--serif);letter-spacing:-.03em;color:#653349}
+main .hero-grid .journal-vitrine .vitrine-covers{width:100%;padding-inline:6px 10px;align-self:center}
+main .hero-grid .journal-vitrine .vitrine-covers img{width:120%;border-radius:4px;box-shadow:0 6px 11px #56354340}
+main .hero-grid .journal-vitrine .vitrine-action::after{animation-duration:3.5s}
+main .hero-grid .journal-vitrine:focus-visible,.hero-copy .home-library-entry:focus-visible,.hero-ctas>a.button:focus-visible{outline:2px solid #90526c;outline-offset:3px}
 @media(max-width:740px){
- .hero-copy>.home-library-entry,.hero-grid .journal-vitrine{grid-template-columns:minmax(0,1fr) clamp(102px,32vw,145px);gap:8px;padding:12px 10px 12px 12px;border-radius:14px}
- .hero-copy .home-library-copy strong,.hero-grid .journal-vitrine .vitrine-copy strong{font-size:clamp(20px,5.5vw,25px)}
+ .hero-copy>.home-library-entry,main .hero-grid .journal-vitrine{grid-template-columns:minmax(0,1fr) clamp(102px,32vw,145px);gap:8px;padding:12px 10px 12px 12px;border-radius:14px}
+ .hero-copy .home-library-copy strong,main .hero-grid .journal-vitrine .vitrine-copy strong{font-size:clamp(20px,5.5vw,25px)}
  .hero-copy .home-library-desc{font-size:12px}
- .hero-copy .home-library-kicker,.hero-grid .journal-vitrine .vitrine-kicker{font-size:9px;letter-spacing:.045em}
+ .hero-copy .home-library-kicker,main .hero-grid .journal-vitrine .vitrine-kicker{font-size:9px;letter-spacing:.045em}
  .hero-copy .home-library-books{height:clamp(90px,31vw,126px)}
  .hero-copy .home-library-books img{max-height:94%;max-width:79%}
  .hero-copy .home-library-books img:last-child{max-height:97%}
- .hero-copy .home-library-action,.hero-grid .journal-vitrine .vitrine-action{min-height:36px;font-size:12px;padding:7px 10px;border-radius:10px}
+ .hero-copy .home-library-action,main .hero-grid .journal-vitrine .vitrine-action{min-height:36px;font-size:12px;padding:7px 10px;border-radius:10px}
  .hero-ctas>a.button:not(.secondary){border-radius:13px}
 }
 @media(max-width:350px){
- .hero-copy>.home-library-entry,.hero-grid .journal-vitrine{grid-template-columns:minmax(0,1fr) 92px;gap:6px;padding:10px}
- .hero-copy .home-library-copy strong,.hero-grid .journal-vitrine .vitrine-copy strong{font-size:19px}
+ .hero-copy>.home-library-entry,main .hero-grid .journal-vitrine{grid-template-columns:minmax(0,1fr) 92px;gap:6px;padding:10px}
+ .hero-copy .home-library-copy strong,main .hero-grid .journal-vitrine .vitrine-copy strong{font-size:19px}
  .hero-copy .home-library-desc{font-size:11.5px}
- .hero-copy .home-library-action,.hero-grid .journal-vitrine .vitrine-action{white-space:normal;text-align:center;padding:6px 8px}
+ .hero-copy .home-library-action,main .hero-grid .journal-vitrine .vitrine-action{white-space:normal;text-align:center;padding:6px 8px}
 }
 @media(prefers-reduced-motion:reduce){
- .hero-copy .home-library-entry,.hero-copy .home-library-books img,.hero-ctas>a.button:not(.secondary),.hero-grid .journal-vitrine{animation:none!important;transition:none!important}
+ .hero-copy .home-library-entry,.hero-copy .home-library-books img,.hero-ctas>a.button:not(.secondary),main .hero-grid .journal-vitrine{animation:none!important;transition:none!important}
  .hero-copy>.home-library-entry.home-accent-entered .home-library-books img{animation:none!important}
 }
 
