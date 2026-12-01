@@ -1,0 +1,145 @@
+name: Pinterest recipe media migration 2026-12-01 (one shot)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/pinterest-recipe-media-migration-20261201.yml'
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: journal-mirror-production
+  cancel-in-progress: false
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Download exact approved existing assets and compact to JPEG
+        run: |
+          python -m pip install --quiet Pillow
+          python - <<'PY'
+          from pathlib import Path
+          from io import BytesIO
+          from urllib.request import Request, urlopen
+          from urllib.parse import urlparse
+          from xml.sax.saxutils import escape
+          import xml.etree.ElementTree as ET
+          import re, hashlib, concurrent.futures
+          from PIL import Image, ImageOps
+
+          feed=Path("pinterest-recipes.xml")
+          raw=feed.read_text(encoding="utf-8")
+          domain="https://xn--c1ajamhiblrj0b.online"
+          media=Path("media/pinterest")
+          ns={"media":"http://search.yahoo.com/mrss/"}
+          items=re.findall(r"<item>.*?</item>",raw,re.S)
+          assert len(items)==110,"Unexpected feed count; no modifications"
+          def parse(item):
+              return ET.fromstring(item.replace("<item>",'<item xmlns:media="http://search.yahoo.com/mrss/">',1))
+          numbers=[int(parse(item).findtext("guid").rsplit("-",1)[1]) for item in items]
+          assert numbers==list(range(11,121))
+          targets={10:"https://img.tailwindapp.net/images/6915/2e44/9a08/5f5207c23ae118c00eb6.png"}
+          for i,item in zip(numbers,items):
+              data=parse(item)
+              link=urlparse(data.findtext("link"))
+              assert link.netloc==urlparse(domain).netloc and link.path.startswith("/roulette/recipes/"), (i,link)
+              assert Path(link.path.lstrip("/")).is_file(), (i,link.path)
+              image=data.find("media:content",ns).get("url")
+              if i<=30:
+                  assert urlparse(image).scheme=="https" and urlparse(image).netloc=="img.tailwindapp.net", i
+                  targets[i]=image
+              else:
+                  assert image==f"{domain}/media/pinterest/{i:03}.jpg" and (media/f"{i:03}.jpg").is_file(),i
+                  with Image.open(media/f"{i:03}.jpg") as im:
+                      im.verify()
+          assert len(targets)==21 and len(set(targets.values()))==21
+          assert Path("roulette/recipes/u-banitsa.html").is_file()
+          def download(pair):
+              i,url=pair
+              req=Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; RecipeMediaMigration/1.0)"})
+              with urlopen(req,timeout=25) as resp:
+                  assert urlparse(resp.geturl()).netloc=="img.tailwindapp.net",i
+                  body=resp.read(12*1024*1024+1)
+              assert len(body)<=12*1024*1024,i
+              with Image.open(BytesIO(body)) as source:
+                  source.load()
+                  im=ImageOps.exif_transpose(source)
+                  assert im.height>im.width and im.width>=600,i
+                  if im.mode in ("RGBA","LA") or "transparency" in im.info:
+                      rgba=im.convert("RGBA")
+                      back=Image.new("RGBA",rgba.size,"white")
+                      back.alpha_composite(rgba)
+                      im=back.convert("RGB")
+                  else:
+                      im=im.convert("RGB")
+                  im.thumbnail((1000,1800),Image.Resampling.LANCZOS)
+                  for quality in (87,84,81,78):
+                      out=BytesIO()
+                      im.save(out,format="JPEG",quality=quality,optimize=True,progressive=True)
+                      result=out.getvalue()
+                      if len(result)<=500000:
+                          break
+                  assert len(result)<=700000,i
+                  with Image.open(BytesIO(result)) as chk:
+                      chk.verify()
+                  return i,result
+          with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+              images=dict(pool.map(download,targets.items()))
+          assert len(images)==21 and len({hashlib.sha256(b).hexdigest() for b in images.values()})==21
+          def tags(i):
+              url=f"{domain}/media/pinterest/{i:03}.jpg"
+              return f'<enclosure url="{url}" type="image/jpeg" length="{len(images[i])}" />\n      <media:content url="{url}" type="image/jpeg" medium="image" />'
+          # Preserve the already-published articles feed, original recipe GUIDs and dates.
+          for i,item in zip(numbers,items):
+              if i>30: continue
+              fixed=re.sub(r"<(?:media:content|enclosure)\b[^>]*?\s*/>", "", item)
+              fixed=re.sub(r"\s*</item>", "\n      "+tags(i)+"\n    </item>", fixed)
+              raw=raw.replace(item,fixed,1)
+          banitsa="""<item>
+                <title>Баница — болгарский пирог с брынзой</title>
+                <link>https://xn--c1ajamhiblrj0b.online/roulette/recipes/u-banitsa.html?utm_source=pinterest&amp;utm_medium=organic&amp;utm_campaign=roulette</link>
+                <guid isPermaLink="false">natalya-roulette-pin-010</guid>
+                <description>Тесто фило с брынзой, яйцами и йогуртом, запечённое до румяной корочки. Пошаговый рецепт и пересчёт порций — в рулетке Натальи Черновой. Больше о питании в MAX: https://max.ru/id450400447149_biz Рулетка рецептов: https://xn--c1ajamhiblrj0b.online/roulette/</description>
+                <pubDate>Sun, 29 Nov 2026 18:04:00 GMT</pubDate>
+                """+tags(10)+"""
+              </item>
+              """
+          raw=raw.replace("<item>",banitsa+"<item>",1)
+          root=ET.fromstring(raw)
+          final=root.findall("./channel/item")
+          assert len(final)==111
+          assert len({i.findtext("guid") for i in final})==111
+          assert len({i.findtext("link") for i in final})==111
+          assert "img.tailwindapp.net" not in raw
+          for i in final:
+              n=int(i.findtext("guid").rsplit("-",1)[1])
+              expected=f"{domain}/media/pinterest/{n:03}.jpg"
+              assert i.find("media:content",ns).get("url")==expected
+              assert i.find("enclosure").get("url")==expected
+          for i,body in sorted(images.items()):
+              target=media/f"{i:03}.jpg"
+              assert not target.exists(),i
+              target.write_bytes(body)
+              print(f"VERIFIED {i:03} {len(body)} bytes")
+          feed.write_text(raw,encoding="utf-8")
+          print("VERIFIED: 111 unique RSS items, all images on own domain")
+          PY
+      - name: Commit only the 21 assets and recipe RSS
+        run: |
+          set -euo pipefail
+          git config user.name "Recipe media migration"
+          git config user.email "recipe-media-migration@users.noreply.github.com"
+          git add pinterest-recipes.xml
+          for n in $(seq -w 10 30); do git add "media/pinterest/0${n}.jpg"; done
+          git diff --cached --stat
+          git commit -m "Complete native Pinterest recipe RSS with 111 locally hosted cards"
+          git pull --rebase origin main
+          git push origin HEAD:refs/heads/main
+      - name: Request Pages build for verified media
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
