@@ -27,6 +27,14 @@ jobs:
         with:
           # Serialized mirror jobs must start from the current public branch, not an older event SHA.
           ref: main
+      - name: Check confirmed journal and request one independent recovery build when needed
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        env:
+          JOURNAL_FALLBACK_READ_TOKEN: ${{ secrets.JOURNAL_FALLBACK_READ_TOKEN }}
+          JOURNAL_FALLBACK_PAGES_TOKEN: ${{ secrets.JOURNAL_FALLBACK_PAGES_TOKEN }}
+          JOURNAL_FALLBACK_ACCOUNT_ID: ${{ vars.JOURNAL_FALLBACK_ACCOUNT_ID }}
+        run: python3 .github/scripts/journal_fallback.py
       - run: python3 .github/scripts/journal_mirror_sync.py
       - name: Save verified public release
         run: |
