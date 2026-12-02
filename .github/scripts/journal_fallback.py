@@ -16,7 +16,7 @@ LOCAL = timezone(timedelta(hours=5))
 
 def request(url, headers=None, data=None, missing=False):
     try:
-        with urlopen(Request(url, headers=headers or {}, data=data), timeout=12) as response:
+        with urlopen(Request(url, headers={"User-Agent": "NatalyaJournalFallback/1.0", **(headers or {})}, data=data), timeout=12) as response:
             return response.read()
     except HTTPError as error:
         if missing and error.code == 404:
