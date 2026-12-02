@@ -729,6 +729,74 @@ main .hc-slide[data-guide="GUIDE-020"] .book-model-title{font-size:10.5cqw}
 @media(max-width:740px){main .hc-library .home-library-copy strong{font-size:clamp(20px,5.75vw,26px)}main .hero-copy>.hc-library{padding-block:9px;row-gap:7px}main .hc-library .home-library-desc{font-size:13px}}
 @media(max-width:350px){main .hc-library .home-library-copy strong{font-size:19px}main .hc-library .hc-carousel{font-size:10px}main .hc-library .home-library-desc{font-size:12px}}
 
+
+/* HOME-ACCENTS-V7: coordinated lower-page surfaces, typography and CTAs. */
+main .sec:not(.contact),main .social-section{background:linear-gradient(180deg,#fff9f5 0%,#f8e9e9 52%,#fff9f5 100%);border-top:1px solid #e6d0c74d;padding-block:clamp(38px,6vw,78px)}
+main .sec.white-section{background:radial-gradient(ellipse at 92% 10%,#f1d8da65,transparent 65%),linear-gradient(180deg,#fffaf6,#fdf3ef 65%,#fff9f5)}
+main .trust-strip{background:linear-gradient(180deg,#fff9f5,#f8e9e9);border-color:#e6d0c7}
+main .trust-icon,main .eyebrow,main .problem-num{color:#987043}
+main .trust-row strong,main .about-metrics b,main .section-intro h2,main .section-title,main .rules-wrap h2{color:#713149}
+main .trust-row small,main .about-metrics small,main .section-intro p,main .about-text,main .rules-wrap .blurb{color:#614c55}
+main .section-intro h2,main .section-title,main .rules-wrap h2{font-weight:500;line-height:1.13}
+main .problem,main .article,main .price-card,main .step,main .rule,main .faq,main .contact-panel,main .social-card,main .journal-latest-grid>a{
+ background:radial-gradient(ellipse at 92% 3%,#fae7d36b,transparent 68%),linear-gradient(145deg,#fffdfa,#f6e5e5);border:1px solid #d5b698;border-radius:17px;box-shadow:inset 0 0 0 1px #fffaf3,0 5px 16px #80536714
+}
+main .problem h3,main .article h3,main .price-card h3,main .step h3,main .contact-panel h3{font-family:var(--serif);font-weight:500;color:#713149}
+main .problem p,main .article p,main .step p,main .rule p,main .faq p,main .contact-panel p,main .contact-panel small,main .social-card .social-label>span{color:#614c55}
+main .price-card{padding:clamp(18px,3vw,30px);min-height:0}
+main .price-card .price-head{margin-bottom:13px}
+main .price-card h3{line-height:1.15}
+main .price-card .price-amount{color:#713149;font-weight:500;font-size:clamp(34px,4.4vw,47px);margin-bottom:15px}
+main .price-card ul{margin-bottom:16px}
+main .price-card li,main .price-card.featured li{color:#59454e;line-height:1.5;padding-block:5px}
+main .price-card li::before,main .price-card.featured li::before{color:#a37a43}
+main .price-card .price-badge{color:#784d39;background:#fff2df;border:1px solid #d9b78c}
+main .price-credit-hint{background:#fff7ea;border:1px solid #dec29f;color:#614c55}
+main .price-card .button,main .price-card .button.secondary,main .price-card.featured .button,main .contact-panel .button:not(.secondary),main #rules .button{
+ background:var(--home-button);color:#fff8ee;border:1px solid #c9a477;border-radius:12px;box-shadow:inset 0 1px 0 #fff0d06b,0 4px 11px #69283d30;font-size:15px;font-weight:700;min-height:44px;text-align:center
+}
+main .price-card .button:hover,main .contact-panel .button:not(.secondary):hover,main #rules .button:hover{background:linear-gradient(145deg,#8b304b,#60182e);color:#fff8ee}
+main .price-card .button{width:100%;align-self:stretch}
+main .price-card.featured{color:#59454e;background:radial-gradient(ellipse at 95% 0%,#ebc4cd80,transparent 72%),linear-gradient(145deg,#fff9f0,#f1dce0);border-color:#c49b71}
+main .price-card.featured h3,main .price-card.featured .price-amount{color:#713149}
+main .price-card--month .price-period,main .month-credit-explain,main .month-credit-explain strong{color:#61434f}
+main .month-credit-step{background:#fff9f2;border-color:#d4b28e;color:#61434f}
+main .month-credit-step--balance{background:linear-gradient(145deg,#fff2df,#f0d7d0);color:#713149;border-color:#cda779}
+main .month-credit-plus{color:#a37a43}
+main .prices-note{color:#614c55}
+main .step-number{color:#b18a58}
+main .rule summary,main .faq summary{color:#713149}
+main .rule summary::after,main .faq summary::after{color:#a37a43}
+main .rule[open],main .faq[open]{border-color:#b58a54}
+main .rule[open] p,main .faq[open] p{animation:home-v7-reveal .38s ease-out both}
+@keyframes home-v7-reveal{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+main .text-link,main .social-card .social-action{color:#713149;text-decoration-color:#c59c69}
+main .contact{background:radial-gradient(ellipse at 10% 12%,#f7d8d980,transparent 70%),linear-gradient(180deg,#fff9f5,#f0dce1 65%,#f9eae9);color:#59454e;padding-block:clamp(38px,6vw,78px)}
+main .contact h2,main .contact .eyebrow,main .contact-lines a{color:#713149}
+main .contact-lead{color:#614c55}
+main .contact-lines a{border-bottom-color:#b58a54}
+main .contact-panel .button.secondary{color:#713149;background:linear-gradient(145deg,#fffaf5,#f7e7e5);border-color:#cba581;font-size:15px;font-weight:700}
+body footer{background:linear-gradient(180deg,#f9eae9,#ead3db);color:#61434f;border-top:1px solid #d5b698}
+body footer .brand,body footer .footer-links a{color:#713149}
+@media(max-width:740px){
+ main .sec:not(.contact),main .social-section,main .contact{padding-block:32px}
+ main .section-intro{margin-bottom:18px}
+ main .section-intro h2,main .section-title,main .rules-wrap h2,main .contact h2{font-size:clamp(30px,8.4vw,42px);margin-top:8px;line-height:1.13}
+ main .section-intro p{margin-top:9px}
+ main .prices-grid,main .problems,main .steps,main .faq-list,main .social-cards{gap:12px}
+ main .price-card{padding:18px 17px}
+ main .price-card h3{font-size:24px}
+ main .price-card .price-amount{font-size:36px}
+ main .price-card li{font-size:14px;line-height:1.5}
+ main .price-card--month .price-amount{font-size:36px}
+ main .price-card--month .month-details li{padding-block:5px}
+ main .step{padding:17px;min-height:0}
+ main .rule summary,main .faq summary{padding-block:15px}
+ main .contact-panel{padding:19px}
+ body footer{padding-bottom:95px}
+}
+@media(prefers-reduced-motion:reduce){main .rule[open] p,main .faq[open] p{animation:none}}
+
 </style>
   <!-- Yandex.Metrika: сохранён исходный счётчик владельца -->
   <script>
@@ -738,7 +806,7 @@ main .hc-slide[data-guide="GUIDE-020"] .book-model-title{font-size:10.5cqw}
   })(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=106963668','ym');
   ym(106963668,'init',{ssr:true,webvisor:true,clickmap:true,ecommerce:'dataLayer',referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
   </script>
-<meta name="home-accents-build" content="HOME-ACCENTS-V6-2026-12-01">
+<meta name="home-accents-build" content="HOME-ACCENTS-V7-2026-12-02">
 </head>
 <body>
   <noscript><div><img src="https://mc.yandex.ru/watch/106963668" alt="" style="position:absolute;left:-9999px"></div></noscript>
