@@ -56,12 +56,39 @@ def homepage_design_version(html):
         raise RuntimeError("Ambiguous homepage design version")
     return int(markers[0]) if markers else 0
 
+def guard_roulette_placement(html):
+    from html.parser import HTMLParser
+    class Sections(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.sections=[]
+            self.hero_closed=False
+            self.roulette_count=0
+            self.placement_ok=False
+        def handle_starttag(self,tag,attrs):
+            if tag!="section": return
+            ident=dict(attrs).get("id","")
+            if ident=="roulette-showcase":
+                self.roulette_count+=1
+                self.placement_ok=self.hero_closed and "top" not in self.sections
+            self.sections.append(ident)
+        def handle_endtag(self,tag):
+            if tag=="section" and self.sections:
+                if self.sections.pop()=="top": self.hero_closed=True
+    parser=Sections()
+    parser.feed(html)
+    parser.close()
+    if parser.roulette_count!=1 or not parser.placement_ok:
+        raise RuntimeError("Roulette showcase must appear once after the complete homepage hero")
+
 def guard_homepage(local,incoming):
     local_html=local.decode('utf-8'); incoming_html=incoming.decode('utf-8')
     current=homepage_contract(local_html); candidate=homepage_contract(incoming_html)
     local_design=homepage_design_version(local_html); incoming_design=homepage_design_version(incoming_html)
     if incoming_design<local_design:
         raise RuntimeError('Journal homepage design would regress: V'+str(local_design)+' -> V'+str(incoming_design)+'. Release the canonical homepage first.')
+    if incoming_design>=7:
+        guard_roulette_placement(incoming_html)
     required={'home_menu','home_hero','home_bottom','home_footer'}
     if current[0]!=candidate[0] or not required<=candidate[1]:
         raise RuntimeError('Journal homepage is stale: price or OK links differ. Rebuild source before mirroring.')
