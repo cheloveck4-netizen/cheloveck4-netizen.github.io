@@ -81,6 +81,17 @@ def guard_roulette_placement(html):
     if parser.roulette_count!=1 or not parser.placement_ok:
         raise RuntimeError("Roulette showcase must appear once after the complete homepage hero")
 
+def check_roulette_placement_guard():
+    hero='<section id="top"><section>library</section><div class="proof-line">experience</div></section>'
+    roulette='<section id="roulette-showcase"></section>'
+    guard_roulette_placement(hero+roulette)
+    for invalid in (hero.replace('</section><div', '</section>'+roulette+'<div',1), hero, hero+roulette+roulette):
+        try:
+            guard_roulette_placement(invalid)
+        except RuntimeError:
+            continue
+        raise RuntimeError("Roulette placement guard accepted invalid fixture")
+
 def guard_homepage(local,incoming):
     local_html=local.decode('utf-8'); incoming_html=incoming.decode('utf-8')
     current=homepage_contract(local_html); candidate=homepage_contract(incoming_html)
@@ -88,6 +99,7 @@ def guard_homepage(local,incoming):
     if incoming_design<local_design:
         raise RuntimeError('Journal homepage design would regress: V'+str(local_design)+' -> V'+str(incoming_design)+'. Release the canonical homepage first.')
     if incoming_design>=7:
+        check_roulette_placement_guard()
         guard_roulette_placement(incoming_html)
     required={'home_menu','home_hero','home_bottom','home_footer'}
     if current[0]!=candidate[0] or not required<=candidate[1]:
