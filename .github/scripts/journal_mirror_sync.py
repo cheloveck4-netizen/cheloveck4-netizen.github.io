@@ -50,8 +50,18 @@ def homepage_contract(html):
     placements=set(re.findall(r'href="https://ok\.ru/group/70000060759517"\s+data-social-click="ok"\s+data-placement="(home_menu|home_hero|home_bottom|home_footer)"',html))
     return re.sub(r'\s+','',price[0]),placements
 
+def homepage_design_version(html):
+    markers=re.findall(r'<meta\s+name="home-accents-build"\s+content="HOME-ACCENTS-V(\d+)-\d{4}-\d{2}-\d{2}"\s*/?>',html)
+    if len(markers)>1:
+        raise RuntimeError("Ambiguous homepage design version")
+    return int(markers[0]) if markers else 0
+
 def guard_homepage(local,incoming):
-    current=homepage_contract(local.decode('utf-8')); candidate=homepage_contract(incoming.decode('utf-8'))
+    local_html=local.decode('utf-8'); incoming_html=incoming.decode('utf-8')
+    current=homepage_contract(local_html); candidate=homepage_contract(incoming_html)
+    local_design=homepage_design_version(local_html); incoming_design=homepage_design_version(incoming_html)
+    if incoming_design<local_design:
+        raise RuntimeError('Journal homepage design would regress: V'+str(local_design)+' -> V'+str(incoming_design)+'. Release the canonical homepage first.')
     required={'home_menu','home_hero','home_bottom','home_footer'}
     if current[0]!=candidate[0] or not required<=candidate[1]:
         raise RuntimeError('Journal homepage is stale: price or OK links differ. Rebuild source before mirroring.')
