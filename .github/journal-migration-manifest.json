@@ -1,5 +1,5 @@
 {
- "release": "631ada9231eae3d44c965c3e87a3289c5a32ae922cd358136610c0bddb03abbc",
+ "release": "05f3450c1815a9dccc0702af6a4200a9686b8f7d86ac3806d2ea99681a21cead",
  "files": [
   {
    "path": "CNAME",
@@ -738,8 +738,8 @@
   },
   {
    "path": "index.html",
-   "sha": "7bfbbaa4996932b7ac195541715bab1d36f9529e",
-   "size": 250457
+   "sha": "75cadcd6059bf396512217b0365d2ef371fe6639",
+   "size": 249873
   },
   {
    "path": "max.html",
