@@ -729,6 +729,74 @@ main .hc-slide[data-guide="GUIDE-020"] .book-model-title{font-size:10.5cqw}
 @media(max-width:740px){main .hc-library .home-library-copy strong{font-size:clamp(20px,5.75vw,26px)}main .hero-copy>.hc-library{padding-block:9px;row-gap:7px}main .hc-library .home-library-desc{font-size:13px}}
 @media(max-width:350px){main .hc-library .home-library-copy strong{font-size:19px}main .hc-library .hc-carousel{font-size:10px}main .hc-library .home-library-desc{font-size:12px}}
 
+
+/* HOME-ACCENTS-V7: coordinated lower-page surfaces, typography and CTAs. */
+main .sec:not(.contact),main .social-section{background:linear-gradient(180deg,#fff9f5 0%,#f8e9e9 52%,#fff9f5 100%);border-top:1px solid #e6d0c74d;padding-block:clamp(38px,6vw,78px)}
+main .sec.white-section{background:radial-gradient(ellipse at 92% 10%,#f1d8da65,transparent 65%),linear-gradient(180deg,#fffaf6,#fdf3ef 65%,#fff9f5)}
+main .trust-strip{background:linear-gradient(180deg,#fff9f5,#f8e9e9);border-color:#e6d0c7}
+main .trust-icon,main .eyebrow,main .problem-num{color:#987043}
+main .trust-row strong,main .about-metrics b,main .section-intro h2,main .section-title,main .rules-wrap h2{color:#713149}
+main .trust-row small,main .about-metrics small,main .section-intro p,main .about-text,main .rules-wrap .blurb{color:#614c55}
+main .section-intro h2,main .section-title,main .rules-wrap h2{font-weight:500;line-height:1.13}
+main .problem,main .article,main .price-card,main .step,main .rule,main .faq,main .contact-panel,main .social-card,main .journal-latest-grid>a{
+ background:radial-gradient(ellipse at 92% 3%,#fae7d36b,transparent 68%),linear-gradient(145deg,#fffdfa,#f6e5e5);border:1px solid #d5b698;border-radius:17px;box-shadow:inset 0 0 0 1px #fffaf3,0 5px 16px #80536714
+}
+main .problem h3,main .article h3,main .price-card h3,main .step h3,main .contact-panel h3{font-family:var(--serif);font-weight:500;color:#713149}
+main .problem p,main .article p,main .step p,main .rule p,main .faq p,main .contact-panel p,main .contact-panel small,main .social-card .social-label>span{color:#614c55}
+main .price-card{padding:clamp(18px,3vw,30px);min-height:0}
+main .price-card .price-head{margin-bottom:13px}
+main .price-card h3{line-height:1.15}
+main .price-card .price-amount{color:#713149;font-weight:500;font-size:clamp(34px,4.4vw,47px);margin-bottom:15px}
+main .price-card ul{margin-bottom:16px}
+main .price-card li,main .price-card.featured li{color:#59454e;line-height:1.5;padding-block:5px}
+main .price-card li::before,main .price-card.featured li::before{color:#a37a43}
+main .price-card .price-badge{color:#784d39;background:#fff2df;border:1px solid #d9b78c}
+main .price-credit-hint{background:#fff7ea;border:1px solid #dec29f;color:#614c55}
+main .price-card .button,main .price-card .button.secondary,main .price-card.featured .button,main .contact-panel .button:not(.secondary),main #rules .button{
+ background:var(--home-button);color:#fff8ee;border:1px solid #c9a477;border-radius:12px;box-shadow:inset 0 1px 0 #fff0d06b,0 4px 11px #69283d30;font-size:15px;font-weight:700;min-height:44px;text-align:center
+}
+main .price-card .button:hover,main .contact-panel .button:not(.secondary):hover,main #rules .button:hover{background:linear-gradient(145deg,#8b304b,#60182e);color:#fff8ee}
+main .price-card .button{width:100%;align-self:stretch}
+main .price-card.featured{color:#59454e;background:radial-gradient(ellipse at 95% 0%,#ebc4cd80,transparent 72%),linear-gradient(145deg,#fff9f0,#f1dce0);border-color:#c49b71}
+main .price-card.featured h3,main .price-card.featured .price-amount{color:#713149}
+main .price-card--month .price-period,main .month-credit-explain,main .month-credit-explain strong{color:#61434f}
+main .month-credit-step{background:#fff9f2;border-color:#d4b28e;color:#61434f}
+main .month-credit-step--balance{background:linear-gradient(145deg,#fff2df,#f0d7d0);color:#713149;border-color:#cda779}
+main .month-credit-plus{color:#a37a43}
+main .prices-note{color:#614c55}
+main .step-number{color:#b18a58}
+main .rule summary,main .faq summary{color:#713149}
+main .rule summary::after,main .faq summary::after{color:#a37a43}
+main .rule[open],main .faq[open]{border-color:#b58a54}
+main .rule[open] p,main .faq[open] p{animation:home-v7-reveal .38s ease-out both}
+@keyframes home-v7-reveal{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+main .text-link,main .social-card .social-action{color:#713149;text-decoration-color:#c59c69}
+main .contact{background:radial-gradient(ellipse at 10% 12%,#f7d8d980,transparent 70%),linear-gradient(180deg,#fff9f5,#f0dce1 65%,#f9eae9);color:#59454e;padding-block:clamp(38px,6vw,78px)}
+main .contact h2,main .contact .eyebrow,main .contact-lines a{color:#713149}
+main .contact-lead{color:#614c55}
+main .contact-lines a{border-bottom-color:#b58a54}
+main .contact-panel .button.secondary{color:#713149;background:linear-gradient(145deg,#fffaf5,#f7e7e5);border-color:#cba581;font-size:15px;font-weight:700}
+body footer{background:linear-gradient(180deg,#f9eae9,#ead3db);color:#61434f;border-top:1px solid #d5b698}
+body footer .brand,body footer .footer-links a{color:#713149}
+@media(max-width:740px){
+ main .sec:not(.contact),main .social-section,main .contact{padding-block:32px}
+ main .section-intro{margin-bottom:18px}
+ main .section-intro h2,main .section-title,main .rules-wrap h2,main .contact h2{font-size:clamp(30px,8.4vw,42px);margin-top:8px;line-height:1.13}
+ main .section-intro p{margin-top:9px}
+ main .prices-grid,main .problems,main .steps,main .faq-list,main .social-cards{gap:12px}
+ main .price-card{padding:18px 17px}
+ main .price-card h3{font-size:24px}
+ main .price-card .price-amount{font-size:36px}
+ main .price-card li{font-size:14px;line-height:1.5}
+ main .price-card--month .price-amount{font-size:36px}
+ main .price-card--month .month-details li{padding-block:5px}
+ main .step{padding:17px;min-height:0}
+ main .rule summary,main .faq summary{padding-block:15px}
+ main .contact-panel{padding:19px}
+ body footer{padding-bottom:95px}
+}
+@media(prefers-reduced-motion:reduce){main .rule[open] p,main .faq[open] p{animation:none}}
+
 </style>
   <!-- Yandex.Metrika: сохранён исходный счётчик владельца -->
   <script>
@@ -738,7 +806,7 @@ main .hc-slide[data-guide="GUIDE-020"] .book-model-title{font-size:10.5cqw}
   })(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=106963668','ym');
   ym(106963668,'init',{ssr:true,webvisor:true,clickmap:true,ecommerce:'dataLayer',referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
   </script>
-<meta name="home-accents-build" content="HOME-ACCENTS-V6-2026-12-01">
+<meta name="home-accents-build" content="HOME-ACCENTS-V7-2026-12-02">
 <link rel="stylesheet" href="/assets/journal-home.css">
 <!-- roulette-v11:begin --><link rel="stylesheet" href="/roulette/showcase.css?v=15"><script type="module" src="/roulette/showcase.mjs?v=14"></script><!-- roulette-v11:end --><meta property="og:url" content="https://xn--c1ajamhiblrj0b.online/">
 <meta property="og:image:type" content="image/png">
@@ -795,7 +863,7 @@ main .hc-slide[data-guide="GUIDE-020"] .book-model-title{font-size:10.5cqw}
 <div class="hc-slide" data-guide="GUIDE-017" data-title="Лабораторные показатели в нутрициологии" data-short-title="Лабораторные показатели" data-pos="off" aria-hidden="true"><span class="book-model" aria-hidden="true"><span class="book-spine"></span><span class="book-front"><span class="book-author">Наталья Чернова</span><span class="book-model-title">Лабораторные<br/>показатели</span><svg class="book-photo" aria-hidden="true" viewBox="80 1065 610 195" preserveAspectRatio="xMidYMid slice"><image href="/images/journal/ustalost-i-analizy-na-zhelezo.jpg" width="1080" height="1440"/></svg><span class="book-foot">КЛИНИЧЕСКАЯ НУТРИЦИОЛОГИЯ</span></span></span></div>
 <div class="hc-slide" data-guide="GUIDE-018" data-title="Пищевые дефициты" data-short-title="Пищевые дефициты" data-pos="off" aria-hidden="true"><span class="book-model" aria-hidden="true"><span class="book-spine"></span><span class="book-front"><span class="book-author">Наталья Чернова</span><span class="book-model-title">Пищевые<br/>дефициты</span><svg class="book-photo" aria-hidden="true" viewBox="160 500 510 480" preserveAspectRatio="xMidYMid slice"><image href="/images/journal/produktovaya-korzina-na-nedelyu.jpg" width="1101" height="1376"/></svg><span class="book-foot">КЛИНИЧЕСКАЯ НУТРИЦИОЛОГИЯ</span></span></span></div>
 <div class="hc-slide" data-guide="GUIDE-019" data-title="Саркопения: мышцы, сила и подвижность с возрастом" data-short-title="Саркопения: мышцы и сила" data-pos="off" aria-hidden="true"><span class="book-model" aria-hidden="true"><span class="book-spine"></span><span class="book-front"><span class="book-author">Наталья Чернова</span><span class="book-model-title">Саркопения:<br/>мышцы и сила</span><svg class="book-photo" aria-hidden="true" viewBox="735 450 345 770" preserveAspectRatio="xMidYMid slice"><image href="/images/journal/kak-vybrat-obsledovaniya.jpg" width="1080" height="1440"/></svg><span class="book-foot">КЛИНИЧЕСКАЯ НУТРИЦИОЛОГИЯ</span></span></span></div>
-<div class="hc-slide" data-guide="GUIDE-020" data-title="Спортивная нутрициология: набор мышечной массы, сила и восстановление" data-short-title="Спортивная нутрициология" data-pos="prev" aria-hidden="true"><span class="book-model" aria-hidden="true"><span class="book-spine"></span><span class="book-front"><span class="book-author">Наталья Чернова</span><span class="book-model-title">Спортивная<br/>нутрициология</span><svg class="book-photo" aria-hidden="true" viewBox="225 760 690 350" preserveAspectRatio="xMidYMid slice"><image href="/images/journal/belkovyy-zavtrak-bez-proteina.jpg" width="1101" height="1376"/></svg><span class="book-foot">КЛИНИЧЕСКАЯ НУТРИЦИОЛОГИЯ</span></span></span></div></div><div class="hc-caption" aria-live="off" title="Инсулинорезистентность и питание"><span class="hc-caption-text">Инсулинорезистентность и питание</span></div></div><a class="home-library-action" href="/library/">Выбрать гайд <b aria-hidden="true">→</b></a></section><!-- roulette-v11:begin --><section id="roulette-showcase" class="wrap" aria-label="Рулетка рецептов"><p class="roulette-mini-hook">Надоело готовить одно и то же?</p><a class="roulette-mini" href="/roulette/?from=home"><span class="roulette-mini-media" aria-hidden="true" data-photos="[{&quot;src&quot;:&quot;/roulette/mini-photos/u-guacamole.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-horiatiki-salata.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-pierogi-ruskie.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-chipa.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-gazpacho.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-koettbullar.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-kama.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-tarator.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-aji-de-gallina.webp&quot;,&quot;focus&quot;:[50,50]}]"><img src="/roulette/mini-photos/u-guacamole.webp" style="object-position:50% 50%" alt="" width="88" height="88" decoding="async"><img alt="" width="88" height="88" decoding="async" hidden></span><span class="roulette-mini-label"><span class="roulette-mini-meals"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 19h18M5 17a7 7 0 0 1 14 0ZM12 10V7M10 7h4"/></svg>Завтрак • Обед • Ужин</span><strong id="roulette-show-title">Рулетка рецептов</strong><em>Что сегодня едим?</em><span class="roulette-mini-promise">Крути рулетку — 300 блюд со всего мира</span></span><span class="roulette-mini-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h13m-5-5 5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></section><!-- roulette-v11:end --><!-- library-v68:end -->
+<div class="hc-slide" data-guide="GUIDE-020" data-title="Спортивная нутрициология: набор мышечной массы, сила и восстановление" data-short-title="Спортивная нутрициология" data-pos="prev" aria-hidden="true"><span class="book-model" aria-hidden="true"><span class="book-spine"></span><span class="book-front"><span class="book-author">Наталья Чернова</span><span class="book-model-title">Спортивная<br/>нутрициология</span><svg class="book-photo" aria-hidden="true" viewBox="225 760 690 350" preserveAspectRatio="xMidYMid slice"><image href="/images/journal/belkovyy-zavtrak-bez-proteina.jpg" width="1101" height="1376"/></svg><span class="book-foot">КЛИНИЧЕСКАЯ НУТРИЦИОЛОГИЯ</span></span></span></div></div><div class="hc-caption" aria-live="off" title="Инсулинорезистентность и питание"><span class="hc-caption-text">Инсулинорезистентность и питание</span></div></div><a class="home-library-action" href="/library/">Выбрать гайд <b aria-hidden="true">→</b></a></section><!-- library-v68:end -->
           <div class="proof-line" aria-label="Опыт работы">
             <div class="proof-item"><strong>10+ лет</strong><span>медицинской практики</span></div><div class="proof-sep" aria-hidden="true"></div>
             <div class="proof-item"><strong>500+</strong><span>клиентов — по данным практики</span></div><div class="picture-note"><strong>Можно без строгих диет.</strong><span>Мягкие перемены. Понятный план. Забота.</span><svg class="proof-botanical" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 61C25 49 39 29 49 4M26 46C14 47 7 39 8 31c11 1 17 6 18 15ZM34 35c12 1 21-5 23-14-12-1-20 5-23 14ZM42 23c-10-2-14-10-11-18 9 4 13 10 11 18ZM49 7c7 0 11-2 14-6"/></svg></div>
@@ -813,14 +881,14 @@ main .hc-slide[data-guide="GUIDE-020"] .book-model-title{font-size:10.5cqw}
               <strong>Записки нутрициолога</strong>
               <span class="vitrine-action">Читать журнал <span aria-hidden="true">→</span></span>
             </span>
-            <span class="vitrine-covers" aria-hidden="true"><img src="/images/journal/max-2026-12-01-evening.jpg" alt="" width="1080" height="1440" decoding="async"><img src="/images/journal/max-2026-12-01-morning.jpg" alt="" width="1080" height="1440" decoding="async"></span>
+            <span class="vitrine-covers" aria-hidden="true"><img src="/images/journal/max-2026-12-02-morning.jpg" alt="" width="1080" height="1440" decoding="async"><img src="/images/journal/max-2026-12-01-evening.jpg" alt="" width="1080" height="1440" decoding="async"></span>
           </a>
           <div class="social-intro" aria-label="Мои блоги о питании"><span class="social-intro-title">Мои блоги · выбирайте, где вам удобнее читать</span><div class="social-row"><a class="social-link social-max" href="https://max.ru/channel_id450400447149_biz" data-max-invite="home_hero" target="_blank" rel="noopener noreferrer" aria-label="MAX — канал Натальи Черновой (новая вкладка)"><span class="social-symbol max-symbol" aria-hidden="true">M</span><span class="social-label"><strong>MAX</strong></span></a><a class="social-link social-telegram" href="https://t.me/Nata_nutrix" data-social-click="telegram" data-placement="home_hero" target="_blank" rel="noopener noreferrer" aria-label="Telegram — канал Натальи Черновой (новая вкладка)"><span class="social-symbol telegram-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.8 4.2 3.7 10.8c-1.1.5-1.1 1.1-.2 1.4l4.4 1.4 1.7 5.2c.2.6.1.8.8.8.5 0 .7-.2.9-.4l2.2-2.1 4.5 3.3c.8.5 1.4.2 1.6-.7l2.9-14c.3-1.2-.5-1.7-1.7-1.5ZM9 13.3l9.4-6c.5-.3.9-.1.5.3l-7.8 7-.3 3.2L9 13.3Z"/></svg></span><span class="social-label"><strong>Telegram</strong></span></a><a class="social-link social-dzen" href="https://dzen.ru/id/6b058953aed0cd64824d3a5b" data-social-click="dzen" data-placement="home_hero" target="_blank" rel="noopener noreferrer" aria-label="Дзен — канал Натальи Черновой (новая вкладка)"><span class="social-symbol dzen-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1c1.3 7.6 3.4 9.7 11 11-7.6 1.3-9.7 3.4-11 11C10.7 15.4 8.6 13.3 1 12 8.6 10.7 10.7 8.6 12 1Z"/></svg></span><span class="social-label"><strong>Дзен</strong></span></a><a class="social-link social-ok" href="https://ok.ru/group/70000060759517" data-social-click="ok" data-placement="home_hero" target="_blank" rel="noopener noreferrer" aria-label="Одноклассники — группа Натальи Черновой (новая вкладка)"><span class="social-symbol ok-symbol" aria-hidden="true">ОК</span><span class="social-label"><strong>ОК</strong></span></a></div></div>
 
           
         </div>
       </div>
-    </section>
+    </section><!-- roulette-v11:begin --><section id="roulette-showcase" class="wrap" aria-label="Рулетка рецептов"><p class="roulette-mini-hook">Надоело готовить одно и то же?</p><a class="roulette-mini" href="/roulette/?from=home"><span class="roulette-mini-media" aria-hidden="true" data-photos="[{&quot;src&quot;:&quot;/roulette/mini-photos/u-guacamole.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-horiatiki-salata.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-pierogi-ruskie.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-chipa.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-gazpacho.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-koettbullar.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-kama.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-tarator.webp&quot;,&quot;focus&quot;:[50,50]},{&quot;src&quot;:&quot;/roulette/mini-photos/u-aji-de-gallina.webp&quot;,&quot;focus&quot;:[50,50]}]"><img src="/roulette/mini-photos/u-guacamole.webp" style="object-position:50% 50%" alt="" width="88" height="88" decoding="async"><img alt="" width="88" height="88" decoding="async" hidden></span><span class="roulette-mini-label"><span class="roulette-mini-meals"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 19h18M5 17a7 7 0 0 1 14 0ZM12 10V7M10 7h4"/></svg>Завтрак • Обед • Ужин</span><strong id="roulette-show-title">Рулетка рецептов</strong><em>Что сегодня едим?</em><span class="roulette-mini-promise">Крути рулетку — 300 блюд со всего мира</span></span><span class="roulette-mini-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h13m-5-5 5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></section><!-- roulette-v11:end -->
     <div class="trust-strip">
       <div class="wrap trust-row">
         <div><span class="trust-icon" aria-hidden="true">✧</span><span><strong>Высшее медицинское образование</strong><small>Клинический взгляд на питание и здоровье</small></span></div>
@@ -894,13 +962,13 @@ main .hc-slide[data-guide="GUIDE-020"] .book-model-title{font-size:10.5cqw}
     </section>
 <section class="wrap journal-latest" aria-labelledby="journal-latest-title">
     <h2 id="journal-latest-title">Свежие публикации</h2>
-    <div class="journal-latest-grid"><a href="/articles/max-2026-12-01-evening.html">
+    <div class="journal-latest-grid"><a href="/articles/max-2026-12-02-morning.html">
+      <img src="/images/journal/max-2026-12-02-morning.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <span><strong>Ребёнок пришёл из школы голодным. А как же обед?</strong><span class="journal-latest-summary">🎒 РЕБЁНОК ПРИШЁЛ ИЗ ШКОЛЫ ГОЛОДНЫМ. А как же обед?! — Сынок, ты в школе обедал? — Да. — А что ел? — Хлеб. — А остальное? — Остальное было невкусное. Вот и завершилось наше гастрономическое расследование! 😁 Но давайте разберёмся, почему между школьным меню и содержимым детского желудка иногда лежит целая пропасть. 🔍 1️⃣ Почему ребёнок не ест в школе? Причин может…</span></span></a><a href="/articles/max-2026-12-01-evening.html">
       <img src="/images/journal/max-2026-12-01-evening.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
       <span><strong>После шести есть можно. Часы тут ни при чём</strong><span class="journal-latest-summary">🌙 ПОСЛЕ ШЕСТИ ЕСТЬ МОЖНО! Но есть несколько хитростей… — Дорогая, будешь картошку с рыбкой? — Ты на часы смотрел?! Уже семь вечера! — А картошка об этом знает? 😂 Удивительное дело: после шести вечера многие начинают бояться собственной кухни. Хотя гораздо больше вопросов у меня вызывает то, что происходило на этой кухне до шести! 🧬 1️⃣ А что происходит с…</span></span></a><a href="/articles/max-2026-12-01-morning.html">
       <img src="/images/journal/max-2026-12-01-morning.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
-      <span><strong>Мандарины: сколько можно и при чём тут витамин C</strong><span class="journal-latest-summary">Мандарины: сколько можно съесть и правда ли они спасают от простуды? Первое декабря! И вот он — этот запах. Стоит очистить мандарин, и в доме сразу появляется ощущение приближающегося Нового года. Даже если за окном обычные сугробы, а до праздника ещё целый месяц. 🍊 Но вместе с мандаринами каждый год возвращается вопрос: «А сколько их вообще можно съесть?»…</span></span></a><a href="/articles/max-2026-11-30-evening.html">
-      <img src="/images/journal/max-2026-11-30-evening.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
-      <span><strong>«Почти ничего не ем, а вес стоит». Почему так бывает?</strong><span class="journal-latest-summary">Вес стоит на месте. Неужели обмен веществ сломался? «Я стараюсь! Сладкое сократила, больше хожу, питание изменила. А весы вторую неделю показывают одно и то же!» Знакомая ситуация? И вот здесь обычно появляются два соблазна. Первый — ещё сильнее сократить еду. Второй — купить что-нибудь для «разгона метаболизма». Но остановка снижения веса не означает, что…</span></span></a></div>
+      <span><strong>Мандарины: сколько можно и при чём тут витамин C</strong><span class="journal-latest-summary">Мандарины: сколько можно съесть и правда ли они спасают от простуды? Первое декабря! И вот он — этот запах. Стоит очистить мандарин, и в доме сразу появляется ощущение приближающегося Нового года. Даже если за окном обычные сугробы, а до праздника ещё целый месяц. 🍊 Но вместе с мандаринами каждый год возвращается вопрос: «А сколько их вообще можно съесть?»…</span></span></a></div>
   </section>
     <section class="sec" id="process" aria-labelledby="process-h">
       <div class="wrap"><div class="section-intro"><div><div class="eyebrow">Шаг за шагом</div><h2 id="process-h">Как проходит работа</h2></div>
