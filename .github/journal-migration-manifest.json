@@ -1,5 +1,5 @@
 {
- "release": "05f3450c1815a9dccc0702af6a4200a9686b8f7d86ac3806d2ea99681a21cead",
+ "release": "7a20836d000788e618cd0b87fa3f77e411e81adc915a368a5ccaec5bdbb0f6b9",
  "files": [
   {
    "path": "CNAME",
@@ -8,28 +8,28 @@
   },
   {
    "path": "articles/archive/2026/index.html",
-   "sha": "25d9ab5e3d2168d8a967a343fbb6a0176d772433",
-   "size": 20506
+   "sha": "6796087eb1b516398b794c93aebc5042aee45aeb",
+   "size": 20428
   },
   {
    "path": "articles/archive/2026/page-2.html",
-   "sha": "11d138873f895d3638fd68de4e9501e648e3d20c",
-   "size": 17907
+   "sha": "cf5d1b59442de28cd725b23fb353c303c49ba376",
+   "size": 19194
   },
   {
    "path": "articles/archive/2026/page-3.html",
-   "sha": "8057053c60fa1f2092dc34ea2d32c279e9c7e768",
-   "size": 19758
+   "sha": "5f6f8f6b0e7b192dbd5e2874237c1231feadc57b",
+   "size": 18809
   },
   {
    "path": "articles/archive/2026/page-4.html",
-   "sha": "33e389b709dc596cb243290c07290ed7fd8cb6dc",
-   "size": 6721
+   "sha": "fa53476d25425766646be8f27f77044f60f5d813",
+   "size": 12042
   },
   {
    "path": "articles/belkovyy-zavtrak-bez-proteina.html",
-   "sha": "961dec8f2432bf4c0423398b7c6909c6e3a7b9f2",
-   "size": 14496
+   "sha": "8f8e27f90a27ced8ef999d3977c565697324128d",
+   "size": 14540
   },
   {
    "path": "articles/category/doctor/index.html",
@@ -43,13 +43,18 @@
   },
   {
    "path": "articles/category/habits/index.html",
-   "sha": "119f138ba4a37d7dda8cc52632b9814d8e5be6a7",
-   "size": 7492
+   "sha": "5f554eee85011b558a7d1e7a7cf7f332d2b6a3cc",
+   "size": 8917
   },
   {
    "path": "articles/category/nutrition/index.html",
-   "sha": "b3bdeddb1b8beb3ff6efbf1b0079b7605215cb7f",
-   "size": 18613
+   "sha": "73067a7850a12657d16b4e2ea382753395c0c83a",
+   "size": 20170
+  },
+  {
+   "path": "articles/category/nutrition/page-2.html",
+   "sha": "b496abbf747c39c919f5d917ccfcfcd9613c7126",
+   "size": 5467
   },
   {
    "path": "articles/category/recipes/index.html",
@@ -58,8 +63,8 @@
   },
   {
    "path": "articles/category/vitamins/index.html",
-   "sha": "303e604d1b725d548ce910f34212c12369b36acd",
-   "size": 6060
+   "sha": "7ce3d57684f75b12cce51edf1c34e1fb9988305e",
+   "size": 7467
   },
   {
    "path": "articles/category/weight/index.html",
@@ -68,168 +73,188 @@
   },
   {
    "path": "articles/chto-obsudit-pri-vysokom-holesterine.html",
-   "sha": "c6e37f2e049736b069b1297f9371308108f50a6a",
-   "size": 14982
+   "sha": "ff82f4fbb6bc7ae1cccf4f4ba6e3ccbe942c6985",
+   "size": 15018
   },
   {
    "path": "articles/dva-zavtraka-iz-gotovyh-produktov.html",
-   "sha": "75f567ec78f1fe0b6b797d12a35b983d592dce3e",
-   "size": 14383
+   "sha": "e2c05bc4fab84d884190cb3b7f6cce8780923053",
+   "size": 14427
   },
   {
    "path": "articles/hrap-i-pauzy-dyhaniya-vo-sne.html",
-   "sha": "3b9b01594bdefaa76e4c326f913ac2621c4719b6",
-   "size": 14599
+   "sha": "6c5dfcd230f40f0b2f8d6cb5fcbf993c93dd7556",
+   "size": 14635
   },
   {
    "path": "articles/index.html",
-   "sha": "1bf10a2be80c7e3de695eb968faa017e47a3c458",
-   "size": 32987
+   "sha": "db3aa89c012e40ae7ed25f284e6ac8492755d30f",
+   "size": 32947
   },
   {
    "path": "articles/kak-izmeryat-davlenie-doma.html",
-   "sha": "c9531f5b8d27cc084483644ecf24ccac9fb09d5e",
-   "size": 15147
+   "sha": "3f49012150ff3fc6aab733dd044d85bcf094f1b7",
+   "size": 15183
   },
   {
    "path": "articles/kak-vybrat-obsledovaniya.html",
-   "sha": "9736aa0843a7b3d99a1755979e1455c15f034f2b",
-   "size": 18620
+   "sha": "bb43466c5ab40bcfad074e21bbab2e807e7fd40d",
+   "size": 18656
   },
   {
    "path": "articles/max-2026-11-15-evening.html",
-   "sha": "64868f5dd0495435fe77907a6fc57f375e8c6f43",
-   "size": 15269
+   "sha": "d2172b7327cbe62745c36a3d94169e2df8e9cd1c",
+   "size": 15349
   },
   {
    "path": "articles/max-2026-11-19-evening.html",
-   "sha": "28fe1918df82427931fdd388a7199d5ec35406b6",
-   "size": 14883
+   "sha": "5a51e77d9cae2a29e11dba6ce987cb08b9e6abf2",
+   "size": 14963
   },
   {
    "path": "articles/max-2026-11-19-heating-makeup.html",
-   "sha": "02cf27c1af9ad511096f3ab8fa37cc5820c5978c",
-   "size": 16621
+   "sha": "ec3eca5e023ac5230a9d204016deb767be13ed07",
+   "size": 16657
   },
   {
    "path": "articles/max-2026-11-25-promo.html",
-   "sha": "33ba95d1c5517cc1c9bc12a78c8412aaabb4f548",
-   "size": 15451
+   "sha": "6c885f6157c77e40bf6fc5653bc6031907ddb543",
+   "size": 15487
   },
   {
    "path": "articles/max-2026-11-26-evening.html",
-   "sha": "3ca1bc2067b2d2891efc801aa0e0fb35ab6ff4b1",
-   "size": 19849
+   "sha": "e3ae7ce67be0230c71fa48165c16fc07bfe2f9d2",
+   "size": 19845
   },
   {
    "path": "articles/max-2026-11-26-morning.html",
-   "sha": "e0606afe999651053f26d208e9d03b7d376beb99",
-   "size": 14142
+   "sha": "601bd518a60dab2a03e1372328c4b1e77a9ef06c",
+   "size": 14203
   },
   {
    "path": "articles/max-2026-11-27-evening.html",
-   "sha": "95f5ea6db419ecce1e7e7d31bc2951000837c284",
-   "size": 20179
+   "sha": "4e141b39d538fb95ad8bcbfbb6a56d459a3f7d0c",
+   "size": 20259
   },
   {
    "path": "articles/max-2026-11-27-morning.html",
-   "sha": "f7b3723fb3eb15d6f20a205a8f0953961b563525",
-   "size": 20065
+   "sha": "77996db40426ceb93dff0104a846d055c553b60f",
+   "size": 20145
   },
   {
    "path": "articles/max-2026-11-28-evening.html",
-   "sha": "2d17f081bb19ea49312e60148a6b448b1934b9ce",
-   "size": 17985
+   "sha": "4503d5192104fc93c1609a3b94b3cfe6592ddb78",
+   "size": 18065
   },
   {
    "path": "articles/max-2026-11-28-morning.html",
-   "sha": "555630596b65a0b79cdcc195311e31793953f9d6",
-   "size": 14663
+   "sha": "82fc55046005c4e2ce7e69f28af4cb67fbbca92e",
+   "size": 14743
   },
   {
    "path": "articles/max-2026-11-29-evening.html",
-   "sha": "beca40b376416092bf0add5c8b2b23fb94a46614",
-   "size": 18375
-  },
-  {
-   "path": "articles/max-2026-11-29-morning.html",
-   "sha": "a7582d70055ffb75412678e83f6999d7ecad0ea9",
-   "size": 14844
-  },
-  {
-   "path": "articles/max-2026-11-30-evening.html",
-   "sha": "36d208fa53216d2bc7fe00b0ea75a6c2ab0ed7db",
-   "size": 19924
-  },
-  {
-   "path": "articles/max-2026-11-30-morning.html",
-   "sha": "723342a473bbd3049ddc9e13225f88e68c29e972",
+   "sha": "baf811ba8bece47793f5f7d083f15bf845de2b9a",
    "size": 18414
   },
   {
+   "path": "articles/max-2026-11-29-morning.html",
+   "sha": "5880af78060b5d89feccabc45fcb9887b1eacb16",
+   "size": 14972
+  },
+  {
+   "path": "articles/max-2026-11-30-evening.html",
+   "sha": "305dc89551f2a7f0b2f9759c2b66d1f5057b5479",
+   "size": 20004
+  },
+  {
+   "path": "articles/max-2026-11-30-morning.html",
+   "sha": "57627d6269da1bcdf4838900345d2b3901b47656",
+   "size": 18919
+  },
+  {
    "path": "articles/max-2026-12-01-evening.html",
-   "sha": "1d4997b51f02bfcee4148fb93499b9f392ff7485",
-   "size": 18850
+   "sha": "ad1cd9d31cf6404af9b341ae4f11962ae69c08f1",
+   "size": 18846
   },
   {
    "path": "articles/max-2026-12-01-morning.html",
-   "sha": "f1966b207505efbc2215fc935f162f23acb96a37",
-   "size": 18598
+   "sha": "ed5df38a01c928764cb00b2785582a798b800769",
+   "size": 18660
+  },
+  {
+   "path": "articles/max-2026-12-02-evening.html",
+   "sha": "64d9355d55f447744d6c37a4c110dfda88999856",
+   "size": 18154
   },
   {
    "path": "articles/max-2026-12-02-morning.html",
-   "sha": "0f510993face51783097e08f1890184cd6840df5",
-   "size": 18037
+   "sha": "18a6b4b3c823b2d4527c8a29689c4b83976f6bb4",
+   "size": 18098
+  },
+  {
+   "path": "articles/max-2026-12-03-evening.html",
+   "sha": "9ce426bcc9c19b1a15ef907bc107848c45fe0675",
+   "size": 19362
+  },
+  {
+   "path": "articles/max-2026-12-03-morning.html",
+   "sha": "999c2bf6898a40295209ca44ee64fe45ce1979b5",
+   "size": 18581
+  },
+  {
+   "path": "articles/max-2026-12-04-morning.html",
+   "sha": "42a99df3f1d073495a626095df5e32a200d5a88a",
+   "size": 16809
   },
   {
    "path": "articles/obychnye-produkty-vmesto-superfudov.html",
-   "sha": "6ab7ebb68e32875e6e1d9c52353edeb87450b019",
-   "size": 18479
+   "sha": "3ae635adbf6af62e45ac22dada49474084da71f9",
+   "size": 18460
   },
   {
    "path": "articles/omega-3-epa-dha-etiketka.html",
-   "sha": "04ea3817a13e05feddef6d5f8fcfe36035a0a297",
-   "size": 17791
+   "sha": "1347a9afe31d3eb478dac37b7e96bc4b0e9d3476",
+   "size": 17871
   },
   {
    "path": "articles/page-2.html",
-   "sha": "7fd951ba438b619e6eeff5363e9ea023f64cff7f",
-   "size": 18050
+   "sha": "f4156d1fdfb003178413fa53eea71f72982bb281",
+   "size": 19337
   },
   {
    "path": "articles/page-3.html",
-   "sha": "aa91f4a25a8b20e4b441a4f7ebf80746cc0c582d",
-   "size": 19901
+   "sha": "74f9ca78771fcc9b7fa1bdbb84ebf307e0d625dd",
+   "size": 18952
   },
   {
    "path": "articles/page-4.html",
-   "sha": "8c6671a2a03a61b8dc3f076f118666d5de9ca0c3",
-   "size": 6877
+   "sha": "90e6706a215e4e33bd388475d38aaf2efed38d8c",
+   "size": 12198
   },
   {
    "path": "articles/perlotto-s-kuricey-i-shampinonami.html",
-   "sha": "7652a6207b4133a546a0d933a992233e25854ed4",
-   "size": 15245
+   "sha": "ef66e03d2afae6c388469dddff194a07421ffa6a",
+   "size": 15289
   },
   {
    "path": "articles/pochemu-posle-obeda-snova-golod.html",
-   "sha": "e0431d780475daab8f0480ec8484b4f83b08e8b2",
-   "size": 18685
+   "sha": "7a766871ec6dfc6243bb3a5c3c5e23b9f15a9a21",
+   "size": 19190
   },
   {
    "path": "articles/pochemu-postoyanno-myornesh.html",
-   "sha": "41e3c857d5b13ec90d344d11383bedc738f2feb9",
-   "size": 18897
+   "sha": "1dffb3ffe534bd7675ef5bed27d6df76dd1da695",
+   "size": 18933
   },
   {
    "path": "articles/prediabet-kak-proveryayut.html",
-   "sha": "024ee046e73377a5d3d826f5226cf6abab05c488",
-   "size": 14978
+   "sha": "4211268b05643c8a7c35312c3440d32a7f6a198f",
+   "size": 15014
   },
   {
    "path": "articles/produktovaya-korzina-na-nedelyu.html",
-   "sha": "45e0452026f9bd15a1e9b5c78d92a8094bc81cf3",
-   "size": 14023
+   "sha": "b1316dc83ec7ce615832585330b7b022a5cdf92d",
+   "size": 14084
   },
   {
    "path": "articles/search.html",
@@ -238,43 +263,43 @@
   },
   {
    "path": "articles/sladkoe-posle-edy.html",
-   "sha": "6b661a106c7dab10532b55e6e627a5f630ba6ba0",
-   "size": 18468
+   "sha": "459abd21b255673ef8ec38382b1e5de7c880f6b9",
+   "size": 18544
   },
   {
    "path": "articles/steatoz-pecheni-v-zaklyuchenii-uzi.html",
-   "sha": "745a715c184ed44324b0aa6de1f032a4994095b9",
-   "size": 20005
+   "sha": "f82e09be32d7314ac2d9126cb5dc8bfe38ae80d3",
+   "size": 20041
   },
   {
    "path": "articles/sytnyy-zavtrak-na-vyhodnye.html",
-   "sha": "5633ed0b351c7e6b2ae0e5593462714d9b8a9a69",
-   "size": 16977
+   "sha": "9895276400cecbd4b86061c338a127200c6ad867",
+   "size": 17021
   },
   {
    "path": "articles/ustalost-i-analizy-na-zhelezo.html",
-   "sha": "fb694ebd59303e16200f25bd040343dbedf5eed1",
-   "size": 14895
+   "sha": "6c970ad8856ec8662eab663e7706ec13fe89b5b1",
+   "size": 14931
   },
   {
    "path": "articles/yogurt-fitnes.html",
-   "sha": "38bca7ebfe82d92c4b306d303ea0d07860441e78",
-   "size": 17838
+   "sha": "2c4b8ce592f365e05897eb61e0b30211e367afea",
+   "size": 17904
   },
   {
    "path": "articles/zapory-chto-obsudit-s-vrachom.html",
-   "sha": "7b0f2d37c23a2a881e2f18e83cd74fbd16e87dea",
-   "size": 19823
+   "sha": "6513ac56aa82800d915e673b800d8fd543c033b6",
+   "size": 19859
   },
   {
    "path": "articles/zavtrak-s-soboy-na-rabotu.html",
-   "sha": "a696effa1a875a6fdf47d018c1643470e2d0eb14",
-   "size": 13757
+   "sha": "8ab6847f06e4f93c195bb293ef38a22eb3783cda",
+   "size": 13801
   },
   {
    "path": "articles/zavtrak-za-10-minut.html",
-   "sha": "f06d7e6650eeac572d37b09b55eb381750ab817c",
-   "size": 13772
+   "sha": "e180d0f35a9a9f1f12334d37fab486563c0c871b",
+   "size": 13816
   },
   {
    "path": "assets/journal-fonts/manrope.OFL.txt",
@@ -303,8 +328,8 @@
   },
   {
    "path": "assets/journal-index.json",
-   "sha": "52834c5be37c1d4e54f71a5896d87480fac2d415",
-   "size": 32179
+   "sha": "98fba048fc78c41e9527d71fba16b820fce1b2cd",
+   "size": 36102
   },
   {
    "path": "assets/journal-search.js",
@@ -617,9 +642,29 @@
    "size": 1057949
   },
   {
+   "path": "images/journal/max-2026-12-02-evening.jpg",
+   "sha": "a21bf70d870cd22b7d5e6748e644414266ef3551",
+   "size": 403830
+  },
+  {
    "path": "images/journal/max-2026-12-02-morning.jpg",
    "sha": "8ada56655f4675b667f4de798fdaafc5281620e1",
    "size": 819921
+  },
+  {
+   "path": "images/journal/max-2026-12-03-evening.jpg",
+   "sha": "54eedb2b340357fb3f6c5c1785c627fb094e4bcc",
+   "size": 316638
+  },
+  {
+   "path": "images/journal/max-2026-12-03-morning.jpg",
+   "sha": "2c47c5b906c19f0d7dca04965f9e5dd47f35c9f4",
+   "size": 801877
+  },
+  {
+   "path": "images/journal/max-2026-12-04-morning.jpg",
+   "sha": "15c0dcf51fc13efe2160646e71e23c1d04e50636",
+   "size": 451438
   },
   {
    "path": "images/journal/obychnye-produkty-vmesto-superfudov.jpg",
@@ -738,8 +783,8 @@
   },
   {
    "path": "index.html",
-   "sha": "75cadcd6059bf396512217b0365d2ef371fe6639",
-   "size": 249873
+   "sha": "6ce10121bf28923244b5c23633c5a4b326c5d464",
+   "size": 249909
   },
   {
    "path": "max.html",
@@ -753,8 +798,8 @@
   },
   {
    "path": "pinterest.xml",
-   "sha": "fe45927d2fdaca0c34c379b0badb66e7adeab0d2",
-   "size": 49480
+   "sha": "a69e3844a052f8dbdd89fb49b42de998a43e35ef",
+   "size": 54933
   },
   {
    "path": "robots.txt",
@@ -3948,8 +3993,8 @@
   },
   {
    "path": "sitemap.xml",
-   "sha": "fe7096bde6956342c4493bc154ec09509b5f9905",
-   "size": 37336
+   "sha": "5ecd24db22ed723477ebc5fa934fb11e9ae63d84",
+   "size": 38050
   },
   {
    "path": "vk-posts/2026-11-29-evening.html",
@@ -4012,6 +4057,16 @@
    "size": 1057949
   },
   {
+   "path": "vk-posts/2026-12-02-evening.html",
+   "sha": "198b04d02cde0f15e5b761741d3a33521f905213",
+   "size": 7261
+  },
+  {
+   "path": "vk-posts/2026-12-02-evening.jpg",
+   "sha": "a21bf70d870cd22b7d5e6748e644414266ef3551",
+   "size": 403830
+  },
+  {
    "path": "vk-posts/2026-12-02-morning.html",
    "sha": "e3646874c072d2edf01070850d907ae165b5e210",
    "size": 7087
@@ -4022,9 +4077,39 @@
    "size": 819921
   },
   {
+   "path": "vk-posts/2026-12-03-evening.html",
+   "sha": "99d5a7ac88d5517798cae062a1311847b1debb75",
+   "size": 7897
+  },
+  {
+   "path": "vk-posts/2026-12-03-evening.jpg",
+   "sha": "54eedb2b340357fb3f6c5c1785c627fb094e4bcc",
+   "size": 316638
+  },
+  {
+   "path": "vk-posts/2026-12-03-morning.html",
+   "sha": "a0a2c87ab551c3b76efd542cc87985ad7b02aa6e",
+   "size": 7107
+  },
+  {
+   "path": "vk-posts/2026-12-03-morning.jpg",
+   "sha": "2c47c5b906c19f0d7dca04965f9e5dd47f35c9f4",
+   "size": 801877
+  },
+  {
+   "path": "vk-posts/2026-12-04-morning.html",
+   "sha": "f0174caf33a3385cddbb14c66aac083976fc8ba0",
+   "size": 5377
+  },
+  {
+   "path": "vk-posts/2026-12-04-morning.jpg",
+   "sha": "15c0dcf51fc13efe2160646e71e23c1d04e50636",
+   "size": 451438
+  },
+  {
    "path": "vk.xml",
-   "sha": "0c6c0f8d04355d3c956cb741a1be6b9c6b10242b",
-   "size": 113307
+   "sha": "3903387e8699289efec2bae76919da0477e7f52e",
+   "size": 169010
   }
  ]
 }
