@@ -54,7 +54,24 @@ def confirmed_paths(data, release):
     return paths
 
 
-def absent_release(now, read, public, published):
+def registered_slots(registry, legacy, published):
+    articles = registry.get("articles")
+    if registry.get("version") != 1 or not isinstance(articles, dict):
+        raise ValueError("Invalid journal article registry")
+    if not isinstance(legacy, list):
+        raise ValueError("Invalid archive registry")
+    current = {
+        slot for slot, entry in articles.items()
+        if entry.get("status") == "exported"
+        and entry.get("record", {}).get("path", "").removeprefix("/") in published
+    }
+    return current | {
+        entry["sourceSlot"] for entry in legacy
+        if entry.get("sourceSlot") and entry.get("path", "").removeprefix("/") in published
+    }
+
+
+def absent_release(now, read, public, published, registered=()):
     """Find a due, authorised, confirmed MAX receipt across the entire queue."""
     local = now.astimezone(LOCAL).date().isoformat()
     manifest = read("queue/manifest.json")
@@ -69,7 +86,7 @@ def absent_release(now, read, public, published):
             continue
         for post in read(batch["posts"]):
             slot = post["id"]
-            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}_(morning|evening)", slot) or post["date"] != slot[:10]:
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}_(morning|evening|promo)", slot) or post["date"] != slot[:10]:
                 continue
             if not batch["from"] <= post["date"] <= min(local, batch["through"]):
                 continue
@@ -78,11 +95,11 @@ def absent_release(now, read, public, published):
             if batch.get("legacy"):
                 if "journal" not in batch.get("channels", []):
                     continue
-            elif post.get("status") != "approved" or "journal" not in post.get("channels", []):
+            elif post.get("status") != "approved" or not {"max", "journal"} <= set(post.get("channels", [])):
                 continue
             when = datetime.fromisoformat(post["publish_at"])
             article = "articles/max-" + slot.replace("_", "-") + ".html"
-            if when <= now - timedelta(minutes=25) and article not in published:
+            if when <= now - timedelta(minutes=25) and slot not in registered and article not in published:
                 candidates.append((when, slot, article))
     for _, slot, article in sorted(candidates, reverse=True):
         receipt = read("state/" + slot + ".json", True)
@@ -140,9 +157,14 @@ def main():
     if not re.fullmatch(r"[a-f0-9]{64}", release):
         raise ValueError("Invalid origin release marker")
     published = confirmed_paths(public("journal-mirror.json"), release)
-    target = absent_release(now, lambda name, missing=False: github(MAX, name, read_token, missing=missing), public, published)
+    directory = "pending" if release == first.get("pending") else "confirmed"
+    registry = github(JOURNAL, directory + "/registry.json", read_token, "journal-state")
+    legacy = github(JOURNAL, "journal/legacy.json", read_token)
+    published_slots = registered_slots(registry, legacy, published)
+    target = absent_release(now, lambda name, missing=False: github(MAX, name, read_token, missing=missing),
+                            public, published, published_slots)
     if target is None and first.get("pending") is None:
-        print("Confirmed origin has no missing eligible regular articles.")
+        print("Confirmed origin has no missing eligible articles.")
         return
     decision = action(deploys(), datetime.now(timezone.utc))
     if decision != "start":

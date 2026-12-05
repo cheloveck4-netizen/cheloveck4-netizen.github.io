@@ -2,7 +2,7 @@ from datetime import datetime, timedelta, timezone
 import json
 import unittest
 
-from journal_fallback import absent_release, action, confirmed_paths, near_primary
+from journal_fallback import absent_release, action, confirmed_paths, near_primary, registered_slots
 
 
 class JournalFallbackTests(unittest.TestCase):
@@ -24,8 +24,8 @@ class JournalFallbackTests(unittest.TestCase):
         return {"id": slot, "date": slot[:10], "status": "approved",
                 "channels": ["max", "journal"], "publish_at": f"{slot[:10]}T{time}:00+05:00"}
 
-    def scan(self, public=lambda _: None, published=()):
-        return absent_release(self.now, self.files.get, public, published)
+    def scan(self, public=lambda _: None, published=(), registered=()):
+        return absent_release(self.now, self.files.get, public, published, registered)
 
     def test_delayed_github_run_recovers_old_backlog_across_local_midnight(self):
         self.assertFalse(near_primary(self.now))
@@ -65,6 +65,19 @@ class JournalFallbackTests(unittest.TestCase):
         data["files"].clear()
         with self.assertRaises(ValueError):
             confirmed_paths(json.dumps(data), "known")
+
+    def test_published_custom_slug_does_not_trigger_a_perpetual_rebuild(self):
+        path = "articles/approved-custom-slug.html"
+        registry = {"version": 1, "articles": {self.last["id"]: {"status": "exported", "record": {"path": "/" + path}}}}
+        self.assertEqual(self.scan(registered=registered_slots(registry, [], {path})), self.first["id"])
+        self.assertEqual(self.scan(registered=registered_slots(registry, [], set())), self.last["id"])
+
+    def test_existing_archive_sources_are_counted_only_when_the_path_is_published(self):
+        path = "articles/legacy-article.html"
+        registry = {"version": 1, "articles": {}}
+        legacy = [{"sourceSlot": self.last["id"], "path": "/" + path}]
+        self.assertEqual(self.scan(registered=registered_slots(registry, legacy, {path})), self.first["id"])
+        self.assertEqual(self.scan(registered=registered_slots(registry, legacy, set())), self.last["id"])
 
     def test_build_and_clock_guards_are_bounded(self):
         def row(at, status, name="deploy", trigger="ad_hoc"):
