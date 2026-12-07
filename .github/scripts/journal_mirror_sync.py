@@ -1,5 +1,6 @@
 """Synchronize only already-public, hash-verified files from the journal origin."""
 import concurrent.futures
+import datetime
 import hashlib
 import json
 import pathlib
@@ -12,6 +13,9 @@ ROOT=pathlib.Path.cwd()
 ORIGIN="https://natalya-journal-site.cheloveck4.workers.dev"
 MANIFEST=ROOT/".github/journal-migration-manifest.json"
 MARKER="journal-release.txt"
+ORDER="journal-release-order.json"
+RELEASE=re.compile(r"[a-f0-9]{64}")
+INDEPENDENT_ROOTS={"library","media/pinterest"}
 REQUIRED={"index.html","articles/index.html","roulette/index.html","sitemap.xml","pinterest.xml","robots.txt","CNAME"}
 
 def get(path, limit, release="manifest"):
@@ -35,7 +39,8 @@ def validate(m):
         path=entry["path"]
         p=pathlib.PurePosixPath(path)
         if (p.is_absolute() or p.as_posix()!=path or any(x.startswith(".") for x in p.parts)
-                or path in (MARKER,"journal-mirror.json") or "\\" in path
+                or path in (MARKER,ORDER,"journal-mirror.json","pinterest-recipes.xml")
+                or any(path == root or path.startswith(root + "/") for root in INDEPENDENT_ROOTS) or "\\" in path
                 or path in paths or not re.fullmatch(r"[a-f0-9]{40}",entry["sha"])
                 or not isinstance(entry["size"],int) or not 0<=entry["size"]<=25*1024**2):
             raise ValueError("Unsafe manifest entry: "+path)
@@ -43,6 +48,55 @@ def validate(m):
     if not REQUIRED<=paths:raise ValueError("Required website paths missing")
     if sum(e["size"] for e in m["files"])>900*1024**2:raise ValueError("Pages site size limit")
     return paths
+
+def ancestry(manifest):
+    order = manifest.get("order")
+    if order is None:
+        return None
+    if (not isinstance(order, dict) or order.get("release") != manifest["release"]
+            or not isinstance(order.get("ancestors"), list)):
+        raise ValueError("Invalid journal release order")
+    chain = order["ancestors"]
+    if (any(not isinstance(item, str) or not RELEASE.fullmatch(item) for item in chain)
+            or len(set(chain)) != len(chain) or manifest["release"] in chain):
+        raise ValueError("Invalid journal release ancestry")
+    try:
+        created = datetime.datetime.fromisoformat(order["created_at"])
+        if created.utcoffset() != datetime.timedelta(0):
+            raise ValueError
+    except (KeyError, TypeError, ValueError):
+        raise ValueError("Invalid journal release date") from None
+    return chain
+
+
+def guard_order(old, current, expected=""):
+    old_chain, new_chain = ancestry(old), ancestry(current)
+    if expected and (not RELEASE.fullmatch(expected) or
+                     (current["release"] != expected and expected not in (new_chain or []))):
+        raise RuntimeError("Origin does not contain the requested release")
+    if current["release"] == old["release"]:
+        if old.get("order") != current.get("order"):
+            raise RuntimeError("Release order changed under the same ID")
+        return
+    if new_chain is None or old["release"] not in new_chain:
+        raise RuntimeError("Origin is older than or unrelated to the public journal release")
+    if old_chain is not None and new_chain[:len(old_chain) + 1] != old_chain + [old["release"]]:
+        raise RuntimeError("Origin history diverges from the public journal release")
+
+
+def guard_local_roulette(root, old, incoming):
+    """Stop a journal sync if the public roulette was edited outside its source."""
+    recorded = {e["path"]: e["sha"] for e in old["files"] if e["path"].startswith("roulette/")}
+    current = {p.relative_to(root).as_posix(): p for p in (root / "roulette").rglob("*")
+               if p.is_file() or p.is_symlink()}
+    wanted = {e["path"] for e in incoming["files"] if e["path"].startswith("roulette/")}
+    if (recorded.keys() - current.keys() or recorded.keys() - wanted
+            or (current.keys() - recorded.keys()) & wanted or any(
+                current[name].is_symlink() or sha(current[name].read_bytes()) != digest
+                for name, digest in recorded.items())):
+        raise RuntimeError("Public roulette differs from the last mirrored snapshot; reconcile its source first")
+
+
 
 def homepage_contract(html):
     price=re.findall(r'<h3>Экспресс-программа</h3>\s*</div>\s*<div class="price-amount">([^<]+)</div>',html)
@@ -264,12 +318,21 @@ def vk_feed():
     (ROOT/"vk.xml").write_bytes(data)
     print("VK RSS: verified published articles",min(30,len(selected)))
 
-def sync():
+def sync(expected=""):
     old=json.loads(MANIFEST.read_text())
     oldpaths=validate(old)
     current=json.loads(get("journal-mirror.json",8*1024**2))
     paths=validate(current)
+    guard_order(old,current,expected)
+    if (ROOT / MARKER).read_text().strip() != old["release"]:
+        raise RuntimeError("Public release marker disagrees with the previous manifest")
+    guard_local_roulette(ROOT, old, current)
     release=current["release"]
+    order_data = None
+    if current.get("order") is not None:
+        order_data = get(ORDER,8*1024**2,release)
+        if json.loads(order_data) != current["order"]:
+            raise RuntimeError("Origin order differs from its manifest")
     def marker():
         if get(MARKER,128,release).decode().strip()!=release:raise RuntimeError("Source release changed")
     def copy(entry):
@@ -323,12 +386,16 @@ def sync():
         print("VK RSS: using independent confirmed MAX export",len(ids))
     else:
         vk_feed()
+    if order_data is not None:
+        (ROOT/ORDER).write_bytes(order_data)
     (ROOT/MARKER).write_text(release+"\n")
     (ROOT/".nojekyll").touch()
     MANIFEST.write_text(json.dumps(current,ensure_ascii=False,indent=1)+"\n")
     print("Verified",len(results),"files; copied",results.count("copied"),"reused",results.count("reused"),"release",release)
 
-if __name__=="__main__":sync()
+if __name__=="__main__":
+    import os
+    sync(os.environ.get("EXPECTED_JOURNAL_RELEASE", ""))
 
 # 2026-11-28: sync owner-authorized recipe photo repair.
 
