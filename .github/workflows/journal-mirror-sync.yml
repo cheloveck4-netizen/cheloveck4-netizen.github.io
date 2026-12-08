@@ -18,6 +18,28 @@ concurrency:
   group: journal-mirror-production
   cancel-in-progress: false
 jobs:
+  indexnow:
+    name: Optional IndexNow notification
+    needs: sync
+    if: github.ref == 'refs/heads/main' && vars.INDEXNOW_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    continue-on-error: true
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Verify public articles and notify IndexNow
+        shell: bash
+        run: |
+          set -o pipefail
+          echo '### IndexNow' >> "$GITHUB_STEP_SUMMARY"
+          if ! python3 -B .github/scripts/indexnow_journal.py --apply 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"; then
+            echo '::warning::IndexNow deferred or failed. Journal delivery has already completed.'
+            exit 1
+          fi
   sync:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
