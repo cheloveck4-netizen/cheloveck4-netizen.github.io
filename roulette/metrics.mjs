@@ -18,6 +18,20 @@ export function analyticsPage(url) {
   return page.href;
 }
 
+// Clean internal links avoid creating crawlable duplicate URLs. Keep legacy tracking
+// and distinguish homepage traffic using same-origin referrers for clean URLs.
+export function isHomeEntry(url, referrer = '') {
+  const from = url.searchParams.get('from');
+  if (from) return ['home', 'home-menu'].includes(from);
+  if (url.searchParams.has('utm_source') || !referrer) return false;
+  try {
+    const source = new URL(referrer);
+    return source.origin === url.origin && ['/', '/index.html'].includes(source.pathname);
+  } catch {
+    return false;
+  }
+}
+
 export function startMetrics() {
   if (location.protocol !== 'https:' || location.hostname !== hostname ||
       document.body.dataset.rouletteMetrics !== '1') return;
@@ -33,7 +47,7 @@ export function startMetrics() {
   });
   window.ym(counter, 'hit', analyticsPage(new URL(location.href)), { referer:'' });
   goal('roulette_open');
-  if (['home', 'home-menu'].includes(new URLSearchParams(location.search).get('from'))) goal('roulette_from_home');
+  if (isHomeEntry(new URL(location.href), document.referrer)) goal('roulette_from_home');
 }
 
 export function goal(event) {
